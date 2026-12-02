@@ -268,6 +268,7 @@ final class Settings: NSWindowController, NSTextFieldDelegate, NSWindowDelegate 
         speed.widthAnchor.constraint(equalToConstant: 165).isActive = true
         updateSpeedLabel(speed)
         row("Speed", NSStackView(views: [speed, speedValue]))
+        row("Skip text", button("Edit Skip List…", #selector(editReadingSkipList)))
 
     }
 
@@ -509,6 +510,50 @@ final class Settings: NSWindowController, NSTextFieldDelegate, NSWindowDelegate 
         library.select(voice)
         catalog.selectItem(withTag: Int(voice.rawValue))
         refresh()
+    }
+
+    @objc private func editReadingSkipList() {
+        guard let window else { return }
+        let rules = ReadingFilter.settings(in: prefs)
+        let characters = NSTextField(string: rules.characters)
+        characters.placeholderString = "For example: • # ★"
+        characters.setAccessibilityLabel("Characters to skip")
+        let scroll = NSTextView.scrollableTextView()
+        scroll.borderType = .bezelBorder
+        let terms = scroll.documentView as! NSTextView
+        terms.string = rules.terms
+        terms.font = .systemFont(ofSize: NSFont.systemFontSize)
+        terms.isRichText = false
+        terms.isAutomaticQuoteSubstitutionEnabled = false
+        terms.isAutomaticDashSubstitutionEnabled = false
+        terms.isAutomaticTextReplacementEnabled = false
+        terms.setAccessibilityLabel("Words and phrases to skip")
+        let fields = NSStackView(views: [
+            NSTextField(labelWithString: "Characters to skip"), characters,
+            NSTextField(labelWithString: "Words and phrases to skip (one per line)"), scroll
+        ])
+        fields.orientation = .vertical
+        fields.alignment = .leading
+        fields.spacing = 6
+        fields.setCustomSpacing(12, after: characters)
+        characters.widthAnchor.constraint(equalToConstant: 360).isActive = true
+        scroll.widthAnchor.constraint(equalTo: characters.widthAnchor).isActive = true
+        scroll.heightAnchor.constraint(equalToConstant: 92).isActive = true
+        fields.frame.size = fields.fittingSize
+
+        let alert = NSAlert()
+        alert.messageText = "Skip text when reading aloud"
+        alert.informativeText = "Characters are skipped anywhere. Words and phrases match whole words, ignoring case."
+        alert.accessoryView = fields
+        alert.addButton(withTitle: "Save")
+        alert.addButton(withTitle: "Cancel")
+        alert.layout()
+        alert.window.initialFirstResponder = characters
+        alert.beginSheetModal(for: window) { [prefs] response in
+            guard response == .alertFirstButtonReturn else { return }
+            alert.window.endEditing(for: nil)
+            ReadingFilter.save(characters: characters.stringValue, terms: terms.string, in: prefs)
+        }
     }
 
     @objc private func previewVoiceClicked() {

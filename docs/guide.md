@@ -8,6 +8,12 @@ Select text in another app, open the capsule, and click the speaker or press **C
 
 In **Follow Along**, click a passage to seek, or drag the timeline. **Edit Draft** opens the editable draft during playback. **Compact Playback** keeps the transport controls visible with less screen space.
 
+### Skip text when reading aloud
+
+Open **Settings → Speech → Edit Skip List**. Enter the individual characters to skip, such as `• # ★`, or add one whole word or phrase per line. Terms ignore case. For example, `subscribe` skips “Subscribe” but keeps “subscriber.”
+
+The list applies to new readings from an external selection, the draft, or transcript review. Follow Along shows the filtered text. Editing, copying, and inserting still use the original text. If a selection contains only skipped text, Amapoani reports that there is nothing to read. Clear both fields and save to turn filtering off.
+
 ## Dictate and review
 
 1. To dictate into another app, place the caret in its text field before opening the capsule. For a draft only, start from the capsule’s editor.
@@ -37,7 +43,7 @@ Use **Settings → Shortcuts** to choose the global shortcut, switch the shared 
 | --- | --- |
 | **Capsule** | Theme, app icon, starting position, preferred expansion and model idle timeout |
 | **Shortcuts** | Global shortcut, microphone-key setup, shared modifier and action letters |
-| **Speech** | Language, English and Spanish voices, voice previews, speed, pauses and session limits |
+| **Speech** | Language, English and Spanish voices, voice previews, speed, pauses, the skip list and session limits |
 | **Models** | One-time speech setup, shared model folder, search paths, and model downloads and removal |
 | **Access** | Browser Accessibility, clipboard access, and the optional microphone check |
 

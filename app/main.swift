@@ -580,9 +580,9 @@ final class App: NSObject, NSApplicationDelegate, NSWindowDelegate {
             readRequest = nil
             guard session.state.visible, session.state.phase == "standard" else { return }
             if case let .text(text) = selection, !text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
-                startRead(text, from: .selection, language: language)
+                if let failure = startRead(text, from: .selection, language: language) { inform(failure) }
             } else if !draft.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
-                startRead(draft, from: .draft, language: language)
+                if let failure = startRead(draft, from: .draft, language: language) { inform(failure) }
             } else if case .permissionRequired = selection {
                 inform("Allow Amapoani in Privacy & Security to read selected text.")
             } else {
@@ -603,19 +603,9 @@ final class App: NSObject, NSApplicationDelegate, NSWindowDelegate {
             error?.pointee = "Finish recording before reading a selection."
             return
         }
-        let language = SpeechLanguage.preference.forReading(text)
-        guard let selected = voices.selected(for: language) else {
-            error?.pointee = "Add a \(language == .spanish ? "Spanish" : "English") reading voice in Amapoani Settings." as NSString
-            return
+        if let failure = startRead(text, from: .selection, revealCapsule: true) {
+            error?.pointee = failure as NSString
         }
-        guard !models.candidates(for: .reading, separateVoice: voices.standalone(selected) != nil).isEmpty else {
-            error?.pointee = missingReadingAssets(for: selected) as NSString
-            return
-        }
-        readRequest = nil
-        if session.state.reading { cancel() }
-        reveal(place: !session.state.visible)
-        startRead(text, from: .selection, voice: selected)
     }
 
     private func previewReadingVoice(_ voice: ReadingVoice) -> String? {
@@ -630,14 +620,15 @@ final class App: NSObject, NSApplicationDelegate, NSWindowDelegate {
         }
         let sample = voice.sample
         if voices.enabled.contains(voice), !models.candidates(for: .reading, separateVoice: voices.standalone(voice) != nil).isEmpty {
-            startRead(sample, from: .preview, voice: voice)
-            return nil
+            let failure = startRead(sample, from: .preview, voice: voice)
+            if failure != nil { restoreAfterPreview() }
+            return failure
         }
         do {
             let data = try Self.sampleAudio(voice)
-            guard let task = beginReading(sample, from: .preview, language: voice.language), let track else { return nil }
             let range = NSRange(sample.startIndex..., in: sample)
-            phrases = [ReadingPhrase(text: sample, range: range, endsParagraph: false)]
+            let passage = ReadingPhrase(text: sample, range: range, endsParagraph: false)
+            guard let task = beginReading(sample, from: .preview, passages: [passage]), let track else { return nil }
             guard try track.append(data: data, range: range, cap: readingCap) else {
                 throw ModelError("This voice sample could not be decoded.")
             }
@@ -671,19 +662,28 @@ final class App: NSObject, NSApplicationDelegate, NSWindowDelegate {
     }
 
     private func startRead(_ text: String, from source: ReadingSource, voice: ReadingVoice? = nil,
-                           language: SpeechLanguage = .preference) {
-        let spokenLanguage = voice?.language ?? language.forReading(text)
+                           language: SpeechLanguage = .preference, revealCapsule: Bool = false) -> String? {
+        let rules = ReadingFilter.settings()
+        let prepared = ReadingFilter(characters: rules.characters, terms: rules.terms).apply(to: text)
+        let spokenLanguage = voice?.language ?? language.forReading(prepared)
+        let passages = ReadingPhrase.split(prepared, language: spokenLanguage)
+        guard !passages.isEmpty else { return "There’s no text to read after applying your skip list." }
         guard let chosen = voice ?? voices.selected(for: spokenLanguage) else {
-            inform(spokenLanguage == .spanish ? "Add a Spanish reading voice in Settings." :
-                   "Add an English reading voice in Settings.")
-            return
+            return spokenLanguage == .spanish ? "Add a Spanish reading voice in Settings." :
+                "Add an English reading voice in Settings."
         }
-        guard let worker = worker(.reading, voice: chosen) else {
-            inform(missingReadingAssets(for: chosen))
-            return
+        guard !models.candidates(for: .reading, separateVoice: voices.standalone(chosen) != nil).isEmpty,
+              models.runtime.libraryDirectory != nil else { return missingReadingAssets(for: chosen) }
+        if revealCapsule {
+            readRequest = nil
+            if session.state.reading { cancel() }
+            reveal(place: !session.state.visible, preload: false)
         }
-        guard let task = beginReading(text, from: source, language: spokenLanguage) else { return }
-        generate(0, task: task, worker: worker, options: ReadingOptions(voice: chosen))
+        guard let worker = worker(.reading, voice: chosen) else { return missingReadingAssets(for: chosen) }
+        if let task = beginReading(prepared, from: source, passages: passages) {
+            generate(0, task: task, worker: worker, options: ReadingOptions(voice: chosen))
+        }
+        return nil
     }
 
     private func missingReadingAssets(for voice: ReadingVoice) -> String {
@@ -694,7 +694,7 @@ final class App: NSObject, NSApplicationDelegate, NSWindowDelegate {
         return "Download Kokoro in Amapoani Settings."
     }
 
-    private func beginReading(_ text: String, from source: ReadingSource, language: SpeechLanguage) -> UInt64? {
+    private func beginReading(_ text: String, from source: ReadingSource, passages: [ReadingPhrase]) -> UInt64? {
         notice = ""
         let state = session.apply("read", ["source": text])
         guard state.snapshot != nil else { render(); return nil }
@@ -704,7 +704,7 @@ final class App: NSObject, NSApplicationDelegate, NSWindowDelegate {
         playback.onEnd = { [weak self] in self?.finishReading(state.task) }
         readingCap = Double(UserDefaults.standard.integer(forKey: Preference.reading) * 60)
         pendingSeek = nil
-        phrases = ReadingPhrase.split(text, language: language)
+        phrases = passages
         render()
         pulse()
         return state.task
@@ -974,7 +974,7 @@ final class App: NSObject, NSApplicationDelegate, NSWindowDelegate {
         guard let text = readyTranscript, !text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { return }
         editingTranscript = false
         focusCapsule()
-        startRead(text, from: .transcript)
+        if let failure = startRead(text, from: .transcript) { inform(failure) }
     }
 
     private func insertTranscript() {
