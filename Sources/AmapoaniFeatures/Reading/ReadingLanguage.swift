@@ -16,6 +16,9 @@ enum ReadingLanguageFailure: Error, Equatable {
 enum ReadingLanguageDetector {
     static func primary(in text: String) throws -> CoreSpeechLanguage {
         if let code = clearUnsupportedCode(in: text) {
+            if let language = clearSentenceLanguage(in: text) {
+                return language
+            }
             throw ReadingLanguageFailure.unsupported(code)
         }
         return spokenLanguage(in: text, previous: nil)
@@ -66,6 +69,32 @@ enum ReadingLanguageDetector {
             && spanish < 0.10
             && !looksLikeNamesOrAddress(text)
         return clear ? topCode : nil
+    }
+
+    static func clearSentenceLanguage(in text: String) -> CoreSpeechLanguage? {
+        let sample = String(text.prefix(4_096))
+        let tokenizer = NLTokenizer(unit: .sentence)
+        tokenizer.string = sample
+        let recognizer = NLLanguageRecognizer()
+        var english = 0
+        var spanish = 0
+        tokenizer.enumerateTokens(in: sample.startIndex..<sample.endIndex) { range, _ in
+            let sentence = String(sample[range])
+            let words = letterWordCount(in: sentence)
+            guard words >= 4, !looksLikeNamesOrAddress(sentence, share: 0.5) else { return true }
+            recognizer.reset()
+            recognizer.processString(sentence)
+            let hypotheses = recognizer.languageHypotheses(withMaximum: 8)
+            if hypotheses[.english] ?? 0 >= 0.85 {
+                english += words
+            } else if hypotheses[.spanish] ?? 0 >= 0.85 {
+                spanish += words
+            }
+            return true
+        }
+        let supported = english + spanish
+        guard supported > 0, supported * 2 >= letterWordCount(in: sample) else { return nil }
+        return spanish > english ? .spanish : .english
     }
 
     static func spokenLanguage(
@@ -121,7 +150,7 @@ enum ReadingLanguageDetector {
         return count
     }
 
-    static func looksLikeNamesOrAddress(_ text: String) -> Bool {
+    static func looksLikeNamesOrAddress(_ text: String, share: Double = 0.6) -> Bool {
         let words = text.split(whereSeparator: \.isWhitespace).filter { token in
             token.unicodeScalars.contains { CharacterSet.letters.contains($0) }
         }
@@ -131,7 +160,7 @@ enum ReadingLanguageDetector {
                 CharacterSet.uppercaseLetters.contains($0)
             } ?? false
         }
-        return Double(capitalized.count) / Double(words.count) >= 0.6
+        return Double(capitalized.count) / Double(words.count) >= share
     }
 }
 

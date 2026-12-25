@@ -33,9 +33,33 @@ struct MinimalAssetSetTests {
         #expect(
             KokoroSpeechSynthesizer.requiredAssetPaths()
                 == KokoroSpeechSynthesizer.requiredAssetPaths(foldedGenerator: false))
-        #expect(
-            KokoroSpeechSynthesizer.requiredAssetPaths()
-                != KokoroSpeechSynthesizer.requiredAssetPaths(foldedGenerator: true))
+    }
+
+    static func entries(foldedGenerator: Bool, macOSMajorVersion: Int) -> [String] {
+        KokoroAssets.requiredEntries(
+            languages: [.english, .spanish],
+            voices: ["af_heart"],
+            foldedGenerator: foldedGenerator,
+            macOSMajorVersion: macOSMajorVersion)
+    }
+
+    @Test("Asking for the folded generator changes nothing before macOS 27", arguments: [15, 26])
+    func foldedGeneratorIsIgnoredBeforeMacOS27(version: Int) {
+        let base = Self.entries(foldedGenerator: false, macOSMajorVersion: version)
+        #expect(base == Self.entries(foldedGenerator: true, macOSMajorVersion: version))
+        #expect(base.contains { $0.hasSuffix("/fast/KokoroSourceGenerator.mlmodelc") })
+        #expect(!base.contains { $0.contains("/fold/") })
+    }
+
+    @Test("The folded generator is added only when asked for from macOS 27", arguments: [27, 28])
+    func foldedGeneratorIsOptInFromMacOS27(version: Int) {
+        let base = Self.entries(foldedGenerator: false, macOSMajorVersion: version)
+        let folded = Self.entries(foldedGenerator: true, macOSMajorVersion: version)
+        #expect(base != folded)
+        #expect(!base.contains { $0.contains("/fold/") })
+        #expect(folded.contains { $0.contains("/fold/") })
+        #expect(!base.contains { $0.hasSuffix("/fast/KokoroSourceGenerator.mlmodelc") })
+        #expect(!folded.contains { $0.hasSuffix("/fast/KokoroSourceGenerator.mlmodelc") })
     }
 
     @Test("Manifests list only compiled models and loose files with sizes and hashes")

@@ -32,6 +32,56 @@ struct ReadingLanguageTests {
         }
     }
 
+    @Test("One foreign sentence does not stop an English or Spanish text")
+    func oneForeignSentenceIsAccepted() throws {
+        let english =
+            "The ferry was already pulling away when Clara reached the pier. She stood there for a moment and laughed at herself. Der Zug ist heute leider schon abgefahren. The harbor was quiet that morning, and nobody else was waiting for the next boat."
+        #expect(try ReadingLanguageDetector.primary(in: english) == .english)
+        let spanish =
+            "Cuando Lucía llegó a la estación, el tren ya se había marchado. Se quedó mirando las vías durante un momento. Le train est déjà parti ce matin. Después sonrió y fue a buscar un café para esperar el siguiente con tranquilidad."
+        #expect(try ReadingLanguageDetector.primary(in: spanish) == .spanish)
+    }
+
+    @Test(
+        "German and French texts are still refused",
+        arguments: [
+            ("de", "Als Klara am Bahnhof ankam, war der Zug schon abgefahren. Sie musste lachen und setzte sich auf ihren Koffer. Dann wartete sie geduldig auf den nächsten Zug."),
+            ("fr", "Quand Lucie arriva à la gare, le train était déjà parti. Elle resta un moment à regarder les voies. Puis elle alla chercher un café en attendant le suivant."),
+            ("de", "Gestern Abend haben wir im Kino den Film The Last Station gesehen. Die Geschichte hat uns wirklich sehr gut gefallen. Danach sind wir noch lange durch die Stadt spaziert."),
+            ("de", "Unser neuer Kollege Michael Johnson beginnt am Montag in der Abteilung. Er wird sich zuerst um die Planung der nächsten Wochen kümmern. Bitte helft ihm bei den ersten Fragen."),
+        ])
+    func foreignTextsAreStillRefused(code: String, text: String) {
+        do {
+            let language = try ReadingLanguageDetector.primary(in: text)
+            Issue.record("accepted as \(language): \(text)")
+        } catch let failure as ReadingLanguageFailure {
+            #expect(failure.code == code)
+        } catch {
+            Issue.record("wrong error: \(error)")
+        }
+    }
+
+    @Test(
+        "A mostly German text with one English sentence is still refused",
+        arguments: [
+            "The ferry was already pulling away when Clara reached the pier.",
+            "The old man and the sea.",
+        ])
+    func mostlyGermanTextIsStillRefused(sentence: String) {
+        let text =
+            "Als Klara am Bahnhof ankam, war der Zug schon abgefahren. Sie musste lachen und setzte sich auf ihren Koffer. "
+            + sentence
+            + " Dann wartete sie geduldig auf den nächsten Zug nach Hause. Am Abend erzählte sie ihrer Familie die ganze Geschichte."
+        do {
+            let language = try ReadingLanguageDetector.primary(in: text)
+            Issue.record("accepted as \(language): \(text)")
+        } catch let failure as ReadingLanguageFailure {
+            #expect(failure.code == "de")
+        } catch {
+            Issue.record("wrong error: \(error)")
+        }
+    }
+
     @Test("A short phrase inherits the previous language")
     func shortPhraseInherits() {
         #expect(ReadingLanguageDetector.phrase("Sí.", previous: .spanish, primary: .english) == .spanish)
