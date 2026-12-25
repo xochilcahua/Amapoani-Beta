@@ -1,0 +1,200 @@
+◇ Test case passing 1 argument closing → ";" to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test automaticUnloadDoesNotRunWhileVisible() started.
+◇ Test previewTextIsSeparateFromDraftThroughEditsCopyAndUndo() started.
+◇ Test case passing 1 argument closing → ":" to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test compactDictationPreviewAndSegmentsShowWithoutTouchingDraft() started.
+◇ Test emptySpeechResultIsNotAFailure() started.
+◇ Test fixtureStoredByCurrentAppReadsBackTheSame() started.
+◇ Test failedDeliveryLandsInExpandedDraft(outcome:) started.
+◇ Test case passing 1 argument closing → "!" to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test unverifiedDestinationLandsInExpandedDraft() started.
+◇ Test readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 1 argument closing → ")" to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test case passing 1 argument closing → "?" to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test shortcutDefaultsMatchTheRegressionCases() started.
+◇ Test case passing 1 argument closing → "]" to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test verifiedDestinationCompactDeliveryReturnsToIdle() started.
+◇ Test case passing 1 argument closing → "}" to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test restoredDraftResumesSameReading() started.
+◇ Test case passing 1 argument closing → "”" to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test offsetsAndRangeEndsSnapToGraphemeBoundaries() started.
+◇ Test expandingCompactDictationPreventsAutoInsert() started.
+◇ Test unkeptFailureReturnsToNoActivityAndRetryIsRefused() started.
+◇ Test case passing 1 argument closing → "»" to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test case passing 1 argument closing → "’" to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test capsuleOriginRoundTripsAndClears() started.
+◇ Test case passing 1 argument closing → "…" to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test matchingInvocationCapturedUpdatesSelectionAndDestination() started.
+◇ Test pasteDraftReplacesAllAndOneUndoRestores() started.
+◇ Test expandedDictationAddsOnlyRemainingTextOnce() started.
+◇ Test case passing 1 argument closing → "—" to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test enabledVoicesDecodeStoredRawValues() started.
+◇ Test decomposedAccentSentenceMapsEveryWordExactly() started.
+◇ Test shortcutKeysAreStoredUnderCurrentKeys() started.
+◇ Test destinationResolvedUpdatesAnActiveDictation() started.
+◇ Test editingDraftDuringSelectionReadingNeverDisturbsIt() started.
+◇ Test oneUndoRemovesWholeSegmentedDictation() started.
+◇ Test draftReadingClickThenEditThenPlayRequestsFreshDraftReading() started.
+◇ Test clearedDraftAfterButtonPauseReportsNothingToRead() started.
+◇ Test readingFilterStoresUnderCurrentKeys() started.
+◇ Test userEditBetweenDictationSegmentsIsItsOwnUndoStep() started.
+◇ Test automaticUnloadDoesNotRunWhileBusy() started.
+◇ Test randomSequencesWithOnlyIdleAndDraftEventsStayConsistent() started.
+◇ Test dictationFailureWhileRecordingKeepsPendingTextOrOffersRetry() started.
+◇ Test staleDictationEventsAreRefused() started.
+◇ Test transitionTableCoversEveryStatePhaseAndEvent() started.
+◇ Test case passing 1 argument outcome → .unavailable to failedDeliveryLandsInExpandedDraft(outcome:) started.
+◇ Test case passing 1 argument outcome → .uncertain to failedDeliveryLandsInExpandedDraft(outcome:) started.
+✔ Test insertDictationUsesCursorOrEnd() passed after 0.008 seconds.
+✔ Test insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) with 14 test cases passed after 0.008 seconds.
+◇ Test case passing 4 arguments source → "  Keep  this 
+
+exact. ", characters → "", terms → "", expected → "  Keep  this 
+
+exact. " to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "Keep ★ # this •", characters → "★ # •", terms → "", expected → "Keep this" to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "Sun★rise. 🧑🏽‍💻 Done", characters → "★🧑🏽‍💻", terms → "", expected → "Sun rise. Done" to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 1 argument outcome → .failed(message: "Blocked") to failedDeliveryLandsInExpandedDraft(outcome:) started.
+◇ Test case passing 4 arguments source → "Apple apples pineapple Apple_1", characters → "", terms → " apple 
+
+", expected → "apples pineapple Apple_1" to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "Newsletter: Subscribe NOW
+
+Next section.", characters → "", terms → "subscribe now", expected → "Newsletter: 
+
+Next section." to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "Keep C++ but drop only x. [tip]", characters → "", terms → "[tip]
+x", expected → "Keep C++ but drop only ." to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "C++ ★", characters → "+★", terms → "c++", expected → "" to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "Ignore ★ me and ignore AD me.", characters → "★", terms → "ignore me
+ad", expected → "and ." to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "CAFÉ and cafe and café", characters → "", terms → "café", expected → "and cafe and" to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "The se­cret is out.", characters → "", terms → "secret", expected → "The is out." to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "Some digits A1 1 and symbols 2", characters → "1", terms → "2", expected → "Some digits A and symbols" to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "click here and click
+here", characters → "", terms → "click here", expected → "and click
+here" to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "like	subscribe", characters → "", terms → "like subscribe", expected → "" to readingFilterApply(source:characters:terms:expected:) started.
+✔ Test insertDictationHandlesEmojiAndPastEndOffsets() passed after 0.013 seconds.
+✔ Test insertDictationAddsOneSpaceBeforeFollowingWord() passed after 0.013 seconds.
+✔ Test insertDictationAvoidsDoubleSpaces() passed after 0.013 seconds.
+✔ Test readingVoiceRawValuesAreUnchanged() passed after 0.013 seconds.
+✔ Test clampedOffsetsAndRangesStayInTheUTF16Bounds() passed after 0.013 seconds.
+✔ Test filteredReadingRangesStayInOriginalBounds() passed after 0.013 seconds.
+✔ Test decomposedAccentsMapToWholeSourceRange() passed after 0.013 seconds.
+✔ Test filteredReadingRangesPointBackToOriginalCharacters() passed after 0.013 seconds.
+✔ Test insertReplacingSelectionInsertsAndReplaces() passed after 0.013 seconds.
+✔ Test textEditingClampsOffsetsInsideCombiningAndSurrogateBoundaries() passed after 0.013 seconds.
+✔ Test undoHistoryIsBoundedForLargeDrafts() passed after 0.013 seconds.
+✔ Test newUserDefaultsAreHeartAndAlex() passed after 0.013 seconds.
+✔ Test filteredReadingTextDefaultsToIdentity() passed after 0.012 seconds.
+✔ Test everyKeyHandlesMissingKey() passed after 0.013 seconds.
+✔ Test filteredReadingRangesPointBackAfterTermRemoval() passed after 0.013 seconds.
+✔ Test shortcutRejectsInvalidKeyAndKeepsLowercaseMatching() passed after 0.013 seconds.
+✔ Test emptyReadingRequestIsRefused() passed after 0.013 seconds.
+✔ Test verifiedDestinationAlreadyPresentReturnsToIdle() passed after 0.013 seconds.
+✔ Test cancelWhileDeliveringKeepsTextAndIgnoresLateDelivery() passed after 0.013 seconds.
+✔ Test discardAfterSecondFailureKeepsDraftSegments() passed after 0.013 seconds.
+✔ Test readingFilterApply(source:characters:terms:expected:) with 13 test cases passed after 0.012 seconds.
+✔ Test movingCursorEndsTypingCoalescing() passed after 0.013 seconds.
+✔ Test automaticUnloadWaitsWhileKeepLoaded() passed after 0.013 seconds.
+✔ Test storedDoraStaysDora() passed after 0.013 seconds.
+✔ Test capsuleActionsAndViewStateExposeManualReadingViewAndSource() passed after 0.013 seconds.
+✔ Test shortcutDefaultsMatchTheRegressionCases() passed after 0.012 seconds.
+✔ Test offsetsAndRangeEndsSnapToGraphemeBoundaries() passed after 0.012 seconds.
+✔ Test staleReadingEventsAreRefused() passed after 0.013 seconds.
+✔ Test shortcutStoredBindingsAreReadAndConflictChecked() passed after 0.013 seconds.
+✔ Test shortcutOptionModifierAndRemapping() passed after 0.013 seconds.
+✔ Test shortcutResetRestoresDefaults() passed after 0.013 seconds.
+✔ Test readingFilterSettingsRoundTrip() passed after 0.013 seconds.
+✔ Test decomposedAccentSentenceMapsEveryWordExactly() passed after 0.012 seconds.
+✔ Test expandAndCollapseDuringDeliveryLeaveDraftCorrect() passed after 0.013 seconds.
+✔ Test expandedDictationLandsInDraftEvenWithVerifiedDestination() passed after 0.013 seconds.
+✔ Test readingFinishedLeavesExpandedDraftViewWhenItStartedExpanded() passed after 0.013 seconds.
+✔ Test compactDictationKeepsPendingSegmentsWhenRemainingTextIsEmpty() passed after 0.013 seconds.
+✔ Test readingProgressSeekSpeedFinishFailStopAndRestart() passed after 0.013 seconds.
+✔ Test copyDraftCopiesTheDraftText() passed after 0.013 seconds.
+✔ Test hideDuringSpeechDoesNotStartUnloadClock() passed after 0.013 seconds.
+✔ Test storeNotifiesObserversAndStopsAfterRemoval() passed after 0.013 seconds.
+✔ Test policyClockOnlyRestartsWhenKeepLoadedTurnsOff() passed after 0.013 seconds.
+✔ Test neverHiddenDoesNotStartTheClock() passed after 0.013 seconds.
+✔ Test cancelAndStopStayAvailableWhileFinishingAndDelivering() passed after 0.013 seconds.
+✔ Test editsDuringDictationAreNeverOverwritten() passed after 0.013 seconds.
+✔ Test firstKeptFailureRetriesAutomaticallyWithoutMessage() passed after 0.013 seconds.
+✔ Test noDestinationLandsInExpandedDraft() passed after 0.013 seconds.
+✔ Test cancelDuringDeliveryAfterExpandOrCollapseKeepsTextExactlyOnce() passed after 0.013 seconds.
+✔ Test compactDictationDeliversPendingSegmentsAndRemainingOnce() passed after 0.013 seconds.
+✔ Test selectionReadingExpandsIntoDraftAndKeepsDraftSeparate() passed after 0.013 seconds.
+✔ Test pauseButtonKeepsFollowAlongOnScreenAndResumesAnywhere() passed after 0.013 seconds.
+✔ Test automaticUnloadClockRestartsOnEveryHide() passed after 0.013 seconds.
+✔ Test automaticUnloadRunsAfterTheIntervalWhenHidden() passed after 0.013 seconds.
+✔ Test durationRangesMatchSettings() passed after 0.013 seconds.
+✔ Test enabledVoicesDecodeStoredRawValues() passed after 0.015 seconds.
+✔ Test capsuleOriginRoundTripsAndClears() passed after 0.015 seconds.
+✔ Test shortcutKeysAreStoredUnderCurrentKeys() passed after 0.015 seconds.
+✔ Test readingFilterStoresUnderCurrentKeys() passed after 0.015 seconds.
+✔ Test everyKeyHandlesWrongType() passed after 0.018 seconds.
+✔ Test preferencesRoundTripWrites() passed after 0.018 seconds.
+✔ Test readingPreferencesWritesNothing() passed after 0.018 seconds.
+✔ Test fixtureStoredByCurrentAppReadsBackTheSame() passed after 0.017 seconds.
+✔ Test everyKeyHandlesMinusOneZeroAndNineNinetyNine() passed after 0.023 seconds.
+✔ Test randomWordsWithDecomposedAccentsMapExactly() passed after 0.131 seconds.
+✔ Test randomDraftSequencesMatchIndependentModel() passed after 0.146 seconds.
+✔ Test manualViewSwitchDoesNotPauseDraftReading() passed after 0.147 seconds.
+✔ Test readingFilterMatchesReferenceOn500RandomInputs() passed after 0.640 seconds.
+✔ Test tenThousandRandomSequencesNeverReachInvalidState() passed after 4.445 seconds.
+✔ Test expandingCompactDictationUsesItsInsertionPoint() passed after 4.445 seconds.
+✔ Test draftReadingStartsInFollowAlongAndClickPausesIntoDraftEditing() passed after 4.445 seconds.
+✔ Test selectionReadingPauseAndPlayResumeTheSameReadingAfterEdits() passed after 4.445 seconds.
+✔ Test cancelWhileFinishingKeepsRecognisedTextInDraft() passed after 4.445 seconds.
+✔ Test draftReadingComparesDraftNotFilteredReadingText() passed after 4.445 seconds.
+✔ Test repeatedShowsProduceDistinctInvocationIDs() passed after 4.445 seconds.
+✔ Test pasteAtCursorInsertsAndOneUndoRestores() passed after 4.445 seconds.
+✔ Test staleAndWrongTaskIDsAreRefusedInEveryState() passed after 4.447 seconds.
+✔ Test editingOffsetsInsideEmojiAndPastEndStayConsistent() passed after 4.447 seconds.
+✔ Test disappearingActivitiesAlwaysStopOrCancelCoordinatorWork() passed after 4.451 seconds.
+✔ Test showFollowAlongAndShowDraftSwitchSelectionViewsByHand() passed after 4.451 seconds.
+✔ Test clickingSelectionReadingTextNeverPausesOrCopiesTextIntoDraft() passed after 4.451 seconds.
+✔ Test pasteOverSelectionReplacesItAndOneUndoRestores() passed after 4.451 seconds.
+✔ Test showClearsHiddenClockUntilNextHide() passed after 4.451 seconds.
+✔ Test manualRetryIsOneAttemptAndDiscardEndsFailure() passed after 4.451 seconds.
+✔ Test dictationResultIntoDraftCanBeUndoneOnce() passed after 4.451 seconds.
+✔ Test draftOperationsStayUnderOneMillisecondInRelease() passed after 4.451 seconds.
+✔ Test changedDraftAfterButtonPauseRequestsFreshReading() passed after 4.451 seconds.
+✔ Test compactDictationKeepsPendingSegmentsAndRemainingInDraft() passed after 4.451 seconds.
+✔ Test setMessageClearsWithNil() passed after 4.451 seconds.
+✔ Test expandingCompactDictationMovesPendingTextIntoDraftInOrder() passed after 4.451 seconds.
+✔ Test enabledControlsMatchEveryState() passed after 4.451 seconds.
+✔ Test dictationInsertsAtCursorAndAtEnd() passed after 4.451 seconds.
+✔ Test cancelWhileRecordingDiscardsAsToday() passed after 4.451 seconds.
+✔ Test dictationTimeUpdatesWhileRecordingAndPausing() passed after 4.451 seconds.
+✔ Test automaticUnloadDoesNotRunWhileVisible() passed after 4.451 seconds.
+✔ Test previewTextIsSeparateFromDraftThroughEditsCopyAndUndo() passed after 4.451 seconds.
+✔ Test compactDictationPreviewAndSegmentsShowWithoutTouchingDraft() passed after 4.451 seconds.
+✔ Test emptySpeechResultIsNotAFailure() passed after 4.451 seconds.
+✔ Test unverifiedDestinationLandsInExpandedDraft() passed after 4.451 seconds.
+✔ Test failedDeliveryLandsInExpandedDraft(outcome:) with 3 test cases passed after 4.451 seconds.
+✔ Test verifiedDestinationCompactDeliveryReturnsToIdle() passed after 4.451 seconds.
+✔ Test restoredDraftResumesSameReading() passed after 4.451 seconds.
+✔ Test expandingCompactDictationPreventsAutoInsert() passed after 4.451 seconds.
+✔ Test unkeptFailureReturnsToNoActivityAndRetryIsRefused() passed after 4.451 seconds.
+✔ Test matchingInvocationCapturedUpdatesSelectionAndDestination() passed after 4.451 seconds.
+✔ Test expandedDictationAddsOnlyRemainingTextOnce() passed after 4.451 seconds.
+✔ Test pasteDraftReplacesAllAndOneUndoRestores() passed after 4.451 seconds.
+✔ Test editingDraftDuringSelectionReadingNeverDisturbsIt() passed after 4.450 seconds.
+✔ Test destinationResolvedUpdatesAnActiveDictation() passed after 4.451 seconds.
+✔ Test oneUndoRemovesWholeSegmentedDictation() passed after 4.450 seconds.
+✔ Test draftReadingClickThenEditThenPlayRequestsFreshDraftReading() passed after 4.450 seconds.
+✔ Test clearedDraftAfterButtonPauseReportsNothingToRead() passed after 4.451 seconds.
+✔ Test userEditBetweenDictationSegmentsIsItsOwnUndoStep() passed after 4.450 seconds.
+✔ Test automaticUnloadDoesNotRunWhileBusy() passed after 4.450 seconds.
+✔ Test randomSequencesWithOnlyIdleAndDraftEventsStayConsistent() passed after 4.939 seconds.
+✔ Test dictationFailureWhileRecordingKeepsPendingTextOrOffersRetry() passed after 4.939 seconds.
+✔ Test staleDictationEventsAreRefused() passed after 4.939 seconds.
+✔ Test transitionTableCoversEveryStatePhaseAndEvent() passed after 4.946 seconds.
+✔ Test run with 119 tests in 0 suites passed after 4.948 seconds.
+...............................................
+----------------------------------------------------------------------
+Ran 47 tests in 4.163s
+
+OK

@@ -1,0 +1,27 @@
+| Fault | Target | Expected failing test | Caught |
+| --- | --- | --- | --- |
+| F1-drop-idle-reschedule | `AppShell.swift` | `automaticUnloadCountsSleepAndReschedulesEarlyTick` | YES |
+| F2-allow-service-during-dictation | `AppShell.swift` | `serviceReadRejectsEmptyAndActiveDictationIncludingDelivery` | YES |
+| F3-drop-invocation-guard-on-paste | `AppShell.swift` | `pasteWhileHiddenAndReopenedDiscardsStaleInvocation` | YES |
+| F4-skip-mic-key-release-on-quit | `AppShell.swift` | `microphoneKeyConfigurationAndQuitReleaseCleanly` | YES |
+| F5-drop-handoff-retries | `LaunchHandoff.swift` | `transientPortRaceRetriesAndSucceeds` | YES |
+| F6-skip-mic-shortcut-rollback | `AppShell.swift` | `failedMicrophoneKeyConfigurationUnbindsShortcut` | YES |
+| F7-preview-runs-mic-key | `AppShell.swift` | `previewBesideInstalledAppLeavesMicrophoneKeyCompletelyAlone` | YES |
+| F8-mic-key-double-wait-and-late-set | `MicrophoneKey.swift` | `releaseOnQuitWhileConfigureIsReadingPreventsSetAndDoubleQuitDoesNotDoubleWait` | YES |
+| F9-focus-before-capture | `AppShell.swift` | `captureCompletesBeforeFocusAndHiddenInvocationNeverFocuses` | YES |
+| F10-editing-only-focuses-panel | `AppShell.swift` | `focusPolicyEditingOnlyNeverFocusesInIdleOrCompact` | YES |
+| F11-destination-owner-no-cache | `InvocationDestinationOwner.swift` | `invocationDestinationOwnerCachesAndClearsAcrossInvocations` | YES |
+| F12-shell-ignores-end-invocation | `AppShell.swift` | `startDictationDoesNotPerformLateShellDestinationCapture` | YES |
+| F13-capsule-panel-ignores-non-editing-focus | `CapsulePanel.swift` | `panelNeverTakesFocusInIdleOrCompactAndOnlyForInlineEditing` | YES |
+| F14-dictation-keeps-stale-dest-when-not-key | `AppShell.swift` | `startDictationStartsImmediatelyWithoutWaitingWhenNotKey` | YES |
+| F15-late-end-erases-newer-invocation | `InvocationDestinationOwner.swift` | `invocationDestinationOwnerHandlesLateEndAndKeyboardFocus` | YES |
+| F16-expanded-capsule-skips-editor-focus | `AppShell.swift` | `expandedCapsuleShownAgainFocusesEditorInBothPolicies` | YES |
+| F17-second-release-on-quit-returns-early | `MicrophoneKey.swift` | `concurrentSecondReleaseOnQuitSharesFirstDeadlineAndDoesNotReturnEarly` | YES |
+| F18-owner-ignores-keyboard-focus | `InvocationDestinationOwner.swift` | `destinationOwnerDecidesByCapsuleKeyboardFocusWithoutForceRefresh` | YES |
+| F19-capture-timeout-disabled | `InvocationDestinationOwner.swift` | `destinationCaptureTimesOutWithinOneSecond` | YES |
+| F20-sigterm-handler-fires-twice | `TerminationSignalHandler.swift` | `terminationSignalHandlerCallsTerminateOnceAndCancels` | YES |
+| F21-next-launch-skips-stale-mic-repair | `AppShell.swift` | `nextLaunchRepairsOwnedMicrophoneKeyWhenShortcutOffOrOnAndSkipsPreviewBesideInstalled` | YES |
+| F22-selection-timeout-too-short | `AppShell.swift` | `slowSelectionAt2400msSucceedsAndRestoresClipboardWithoutCancelling` | YES |
+| F23-selection-timeout-cancels-worker | `AppShell.swift` | `timedOutSelectionIsNeverCancelledAndRestoresClipboardAndDeduplicatesReadAloud` | YES |
+| F24-read-aloud-not-deduplicated | `AppShell.swift` | `timedOutSelectionIsNeverCancelledAndRestoresClipboardAndDeduplicatesReadAloud` | YES |
+| F25-owner-ignores-focus-loss-count | `InvocationDestinationOwner.swift` | `destinationOwnerInvalidatesHeldCaptureAfterCapsuleLosesKeyFocus` | YES |

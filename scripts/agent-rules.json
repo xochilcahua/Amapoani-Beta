@@ -1,0 +1,18 @@
+{
+  "allow_commands": [
+    "ls", "pwd", "cat", "head", "tail", "wc", "grep", "rg", "sort", "uniq", "cut", "diff", "mkdir", "cp", "echo",
+    "true", "cd", "find", "sed", "file", "stat", "test", "[", "sleep", "which", "basename", "dirname", "tr", "cmp",
+    "jq", "du", "df", "printf", "touch", "date",
+    "git status", "git diff", "git log", "git show", "git add", "git commit", "git rev-parse", "git ls-files",
+    "git blame", "git merge-base", "git branch --show-current", "git restore --staged", "git revert",
+    "swift build", "swift test", "swift package", "swiftc", "python3", "bash scripts/build.sh",
+    "bash scripts/package-dmg.sh", "codesign --verify", "afconvert", "shasum",
+    "python3 {scripts}/jobs.py", "python3 scripts/jobs.py"
+  ],
+  "deny_commands": [
+    "git push", "gh", "sudo", "opencode", "security", "osascript", "open",
+    "find * -delete", "find * -exec", "find * -execdir", "find * -ok",
+    "codesign --sign", "codesign -s", "codesign --force"
+  ],
+  "deny_reads": ["*.env", "*.env.*"]
+}

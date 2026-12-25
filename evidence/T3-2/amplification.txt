@@ -1,0 +1,6 @@
+commit: 9d9984b
+command: swift test --filter quietClipAmplificationMeasurement
+loadavg: { 5.94 6.83 6.34 }
+AMP SUMMARY group=0.005_to_0.02 clips=38 referenceWords=848 rawErrors=37 amplifiedErrors=39 rawWER=0.0436 amplifiedWER=0.0460
+AMP SUMMARY group=0.02_to_0.25 clips=15 referenceWords=309 rawErrors=42 amplifiedErrors=43 rawWER=0.1359 amplifiedWER=0.1392
+AMP SUMMARY group=below_0.005 clips=18 referenceWords=341 rawErrors=18 amplifiedErrors=16 rawWER=0.0528 amplifiedWER=0.0469

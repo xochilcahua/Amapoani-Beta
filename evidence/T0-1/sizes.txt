@@ -1,0 +1,4 @@
+| FluidAudio traits | ahampo-speech bytes | AHAMPO bytes |
+| --- | ---: | ---: |
+| TTS + NemoTextProcessing | 21415520 | 21424648 |
+| TTS + NemoTextProcessing + Diarizer | 23240272 | 23249368 |

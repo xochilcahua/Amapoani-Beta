@@ -28,7 +28,16 @@ fi
 mkdir -p "$root/work"
 "$cargo" build --locked --offline --release --manifest-path core/Cargo.toml
 stage="$(mktemp -d "$root/work/amapoani-build.XXXXXX")"
-trap 'rmdir "$stage" 2>/dev/null || true' EXIT
+cleanup() {
+    local code=$?
+    if [[ -n "${stage:-}" ]]; then
+        rm -rf "$stage"
+    fi
+    exit "$code"
+}
+trap cleanup EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
 bundle="$stage/Amapoani.app"
 mac="$bundle/Contents/MacOS"
 frameworks="$bundle/Contents/Frameworks"

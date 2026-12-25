@@ -1,0 +1,5 @@
+skip-model-block-check: CAUGHT (exit 1)
+skip-unload-before-remove: CAUGHT (exit 1)
+allow-active-mic-key-when-off: CAUGHT (exit 1)
+skip-stop-voice-preview-on-read: CAUGHT (exit 1)
+ignore-configured-reading-language: CAUGHT (exit 1)

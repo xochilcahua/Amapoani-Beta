@@ -1,0 +1,10 @@
+| Fault | Failing test | Exit |
+| --- | --- | ---: |
+| bottom edge moves on expand | bottomEdgeDoesNotMoveOnExpandAndCollapse | 1 |
+| panel can become key in compact states | panelNeverTakesFocusInIdleOrCompactAndOnlyForInlineEditing | 1 |
+| marked text composition is overwritten by store update | typingKeepsCursorAndScrollAndProtectsMarkedText | 1 |
+| follow along leaves unspoken words at full opacity | followAlongDimsUnspokenWordsAndAdvancesSpokenPrefix | 1 |
+| context menu drops Settings | contextMenuContentsComeAsDataAndEmitActions | 1 |
+| scrubber fractions clamp to half the track | scrubberFailurePathsAndAccessibility | 1 |
+| preview drawing no longer reflows following text | previewInMiddleMovesFollowingTextInDrawingAndMapsClicks | 1 |
+| button palette change does not request redraw | buttonRedrawIsRequestedWhenDrawingChanges | 1 |

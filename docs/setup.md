@@ -1,50 +1,35 @@
 # Install and set up Amapoani
 
-Amapoani runs on Apple Silicon Macs with macOS 14 or later. Internet access is required to download the app, runtime and models. Reading and dictation then run locally.
+Version 2.0 needs an Apple Silicon Mac with macOS 15 or later. Internet access is needed once, to download the speech models. Reading and dictation then run on your Mac.
 
-## Install from the disk image
+## Install
 
-Download the current `Amapoani-macos-arm64.dmg` from [GitHub Releases](https://github.com/xochilcahua/Amapoani-Beta/releases). Open it and drag **Amapoani** to **Applications**. Eject the disk image and open Amapoani from Applications.
+[Build version 2.0 from source](build.md), then copy `Amapoani.app` to **Applications**. The disk images under [Releases](https://github.com/xochilcahua/Amapoani-Beta/releases) are older betas of version 1.
 
-```mermaid
-flowchart LR
-    A[Open the disk image] --> B[Drag Amapoani into Applications]
-    B --> C[Open the installed app]
-    C --> D[Set Up Speech in Models]
-```
+Builds are not notarized by Apple. If macOS cannot check the app, open **System Settings → Privacy & Security** and choose **Open Anyway** next to Amapoani. [Apple’s instructions](https://support.apple.com/en-us/102445)
 
-## Approve the first launch
+## Get the speech models
 
-Public beta builds are ad hoc signed. Apple notarization for individual developers requires a paid Developer Program membership. macOS may say it cannot check Amapoani for malicious software.
+On first launch, Amapoani opens **Settings → Models**. Download both:
 
-If you downloaded the beta from the release linked above and choose to approve it, dismiss the first alert. In **System Settings → Privacy & Security**, scroll to **Security** and choose **Open Anyway** next to **Amapoani.app**. Confirm **Open** in Apple's prompt and authenticate if requested. If the button has expired, try opening the installed copy once to bring it back. [Apple’s per-app approval instructions](https://support.apple.com/en-us/102445)
+| Model | Used for | Size |
+| --- | --- | --- |
+| Kokoro v3 | Reading aloud | about 250 MB |
+| Parakeet Ultra | Dictation | about 600 MB |
 
-New ad hoc builds can require approval again. A warning that the app is **damaged** or **will damage your computer** is a different message. Use the official release checksum to check the download and report the exact message if it persists.
+The first preparation takes a while, because macOS adapts the models to your Mac. They are kept in `~/Library/Application Support/Local Speech Models`, which you can change in Settings.
 
-## Set up speech
+## Permissions
 
-When the speech runtime is missing, Amapoani opens Settings directly to **Models**. Choose **Set Up Speech**. The app checks the runtime download and gets the missing models. If Settings is closed, open **Settings** from the Amapoani menu-bar icon, then select **Models**.
+- **Accessibility** lets Amapoani read the selected text and insert dictated words. **Settings → Access** shows the status.
+- **Microphone** is asked for on your first dictation.
 
-![Amapoani Models settings with Set Up Speech at the top](images/settings-models.png)
-
-- **Kokoro · EN / ES** reads English and Spanish.
-- **Whisper multilingual** is the recommended dictation model for both languages. Whisper can recognize other languages in Auto. The beta exposes and tests English and Spanish.
-- **Whisper English-only** remains available for older installations that already use it. One Whisper model is sufficient.
-
-The default shared model folder is `~/Library/Application Support/Local Speech Models`. Use **Choose Folder** to change it or **Add Search Location** to reuse a compatible model. The downloaded runtime lives under `~/Library/Application Support/Amapoani/Speech Runtime`.
-
-## Enable browser integration
-
-**Settings → Access** shows the authorization status for the installed app. Use **Allow Access** when macOS blocks selection reading or external dictation. For apps that use clipboard-based insertion, also follow **Set Up Clipboard Access**. This lets Amapoani verify selected text or insert a reviewed transcript where supported. The internal draft remains available for pasting and dictating.
-
-![Amapoani Access settings for Accessibility, clipboard and microphone setup](images/settings-access.png)
-
-For recording, macOS requests microphone access when you dictate or run the optional microphone check. Set it under **System Settings → Privacy & Security → Microphone** if you declined the prompt.
+macOS ties these permissions to the app’s signature. A build without a fixed certificate can ask again after each update; see [build and test](build.md).
 
 ## Update or remove
 
-Quit Amapoani from its menu-bar icon, then drag the new copy to **Applications** and confirm the replacement. Settings and supported shared models carry over. macOS may ask you to authorize the newly installed copy.
+Quit Amapoani from its menu-bar icon, then replace the copy in **Applications**. Settings and models stay.
 
-To uninstall, quit Amapoani and move **Amapoani.app** from Applications to Trash. You can also remove `~/Library/Application Support/Amapoani` if you want to delete its downloaded runtime. The shared model folder can contain files used by other apps. Delete individual Amapoani-managed models from **Settings → Models** if you no longer need them.
+To remove it, quit it and move **Amapoani.app** to the Trash. The models folder can be deleted too, unless another app uses it.
 
-Next, see the [user guide](guide.md) for the capsule controls.
+Next: [using Amapoani](guide.md).

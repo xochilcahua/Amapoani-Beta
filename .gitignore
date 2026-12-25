@@ -1,6 +1,10 @@
 /build/
 /work/
 /core/target/
+/.build/
+/.swiftpm/
+/.worktrees/
+/.agent-jobs/
 .DS_Store
 __pycache__/
 *.p12

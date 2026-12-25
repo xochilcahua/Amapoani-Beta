@@ -1,0 +1,32 @@
+commit: 47caae55de9c23b72867c940dfd904c375626e74
+load average: { 9.89 7.40 5.94 }
+sandbox profile: (version 1)(allow default)(deny network*)(allow network-bind (local ip "localhost:*"))(allow network-inbound (local ip "localhost:*"))(allow network-outbound (remote ip "localhost:*"))
+network probe inside sandbox: blocked
+◇ Suite "Voice samples and catalog models" started.
+◇ Test "Voice conversion matches the existing FluidAudio voice packs byte for byte" started.
+✔ Test "Voice conversion matches the existing FluidAudio voice packs byte for byte" passed after 0.320 seconds.
+◇ Test "Library downloads published sources, compiles, converts and all six voices speak" started.
+✔ Test "Library downloads published sources, compiles, converts and all six voices speak" passed after 24.399 seconds.
+✔ Suite "Voice samples and catalog models" passed after 24.756 seconds.
+✔ Test run with 56 tests in 7 suites passed after 29.911 seconds.
+== proof metrics ==
+catalog reading files: 56
+catalog reading bytes: 178807964
+catalog dictation files: 18
+catalog dictation bytes: 632162964
+catalog total bytes: 810970928
+server served bytes: 165409239
+server served requests: 51
+disk bytes after prepare: 263204372
+disk files after prepare: 89
+== bundled samples ==
+total 624
+-rw-r--r--@ 1 owner  staff  51835 Dec 23 06:57 af_bella.m4a
+-rw-r--r--@ 1 owner  staff  47615 Dec 23 06:57 af_heart.m4a
+-rw-r--r--@ 1 owner  staff  55948 Dec 23 06:57 am_michael.m4a
+-rw-r--r--@ 1 owner  staff  51137 Dec 23 06:57 bf_emma.m4a
+-rw-r--r--@ 1 owner  staff  50935 Dec 23 06:57 ef_dora.m4a
+-rw-r--r--@ 1 owner  staff  52511 Dec 23 06:57 em_alex.m4a
+== catalog check ==
+99 catalog files match the saved lists
+load average: { 6.63 6.87 5.81 }

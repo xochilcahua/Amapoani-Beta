@@ -1,0 +1,76 @@
+commit: 5a47ec3da2ca3af83286927038dc0d906b9b7a70
+load average: { 5.49 4.44 4.63 }
+== swift package clean ==
+== swift build ==
+[392 / 407] AHAMPO-product
+[394 / 407] FluidAudio
+[394 / 407] AmapoaniSpeech
+[397 / 407] FluidAudio
+[403 / 407] AmapoaniFeatures-product
+[403 / 407] ahampo-speech-product
+[407 / 407] AHAMPO-product
+Build complete! (13.66 sec)
+== swift test ==
+✔ Test cancelAndStopStayAvailableWhileFinishingAndDelivering() passed after 4.934 seconds.
+✔ Test expandAndCollapseDuringDeliveryLeaveDraftCorrect() passed after 4.934 seconds.
+✔ Test expandedDictationAddsOnlyRemainingTextOnce() passed after 4.934 seconds.
+✔ Test draftOperationsStayUnderOneMillisecondInRelease() passed after 4.934 seconds.
+✔ Test previewTextIsSeparateFromDraftThroughEditsCopyAndUndo() passed after 4.934 seconds.
+✔ Test expandingCompactDictationMovesPendingTextIntoDraftInOrder() passed after 4.934 seconds.
+✔ Test disappearingActivitiesAlwaysStopOrCancelCoordinatorWork() passed after 4.938 seconds.
+✔ Test enabledControlsMatchEveryState() passed after 4.938 seconds.
+✔ Test expandingCompactDictationPreventsAutoInsert() passed after 4.938 seconds.
+✔ Test selectionReadingPauseAndPlayResumeTheSameReadingAfterEdits() passed after 4.938 seconds.
+✔ Test repeatedShowsProduceDistinctInvocationIDs() passed after 4.938 seconds.
+✔ Test expandedDictationLandsInDraftEvenWithVerifiedDestination() passed after 4.938 seconds.
+✔ Test hideDuringSpeechDoesNotStartUnloadClock() passed after 4.938 seconds.
+✔ Test pasteOverSelectionReplacesItAndOneUndoRestores() passed after 4.938 seconds.
+✔ Test automaticUnloadDoesNotRunWhileVisible() passed after 4.938 seconds.
+✔ Test manualViewSwitchDoesNotPauseDraftReading() passed after 4.938 seconds.
+✔ Test automaticUnloadWaitsWhileKeepLoaded() passed after 4.938 seconds.
+✔ Test pasteDraftReplacesAllAndOneUndoRestores() passed after 4.938 seconds.
+✔ Test automaticUnloadDoesNotRunWhileBusy() passed after 5.078 seconds.
+✔ Test randomDraftSequencesMatchIndependentModel() passed after 5.078 seconds.
+✔ Test draftReadingStartsInFollowAlongAndClickPausesIntoDraftEditing() passed after 5.078 seconds.
+✔ Test manualRetryIsOneAttemptAndDiscardEndsFailure() passed after 5.078 seconds.
+✔ Test policyClockOnlyRestartsWhenKeepLoadedTurnsOff() passed after 5.078 seconds.
+✔ Test destinationResolvedUpdatesAnActiveDictation() passed after 5.078 seconds.
+✔ Test cancelWhileDeliveringKeepsTextAndIgnoresLateDelivery() passed after 5.078 seconds.
+✔ Test compactDictationKeepsPendingSegmentsWhenRemainingTextIsEmpty() passed after 5.078 seconds.
+✔ Test editingOffsetsInsideEmojiAndPastEndStayConsistent() passed after 5.078 seconds.
+✔ Test editsDuringDictationAreNeverOverwritten() passed after 5.077 seconds.
+✔ Test editingDraftDuringSelectionReadingNeverDisturbsIt() passed after 5.077 seconds.
+✔ Test run with 119 tests in 0 suites passed after 5.080 seconds.
+== swift test --filter ModelLibraryTests ==
+◇ Test "Removing during preparation is refused, then works in order" started.
+✔ Test "Removing during preparation is refused, then works in order" passed after 0.032 seconds.
+◇ Test "An already cancelled prepare does not start work" started.
+✔ Test "An already cancelled prepare does not start work" passed after 0.017 seconds.
+◇ Test "Preparation errors become actionable failed states" started.
+✔ Test "Preparation errors become actionable failed states" passed after 0.016 seconds.
+✔ Suite "Model library downloads and preparation" passed after 2.806 seconds.
+✔ Test run with 57 tests in 7 suites passed after 2.807 seconds.
+== swift test --sanitize=thread --filter ModelLibraryTests ==
+◇ Test "An already cancelled prepare does not start work" started.
+✔ Test "Not found, disk full, no connection and unexpected page have different reasons" passed after 0.044 seconds.
+◇ Test "Own staging leftovers are cleaned on prepare and remove while partials resume" started.
+✔ Test "An already cancelled prepare does not start work" passed after 0.019 seconds.
+◇ Test "Preparation errors become actionable failed states" started.
+✔ Test "Preparation errors become actionable failed states" passed after 0.024 seconds.
+✔ Suite "Model library downloads and preparation" passed after 2.901 seconds.
+✔ Test "Own staging leftovers are cleaned on prepare and remove while partials resume" passed after 0.069 seconds.
+◇ Test "Generated index files decode with FluidAudio's decoder" started.
+✔ Test "Generated index files decode with FluidAudio's decoder" passed after 0.054 seconds.
+✔ Suite "Model library review fixes" passed after 2.993 seconds.
+✔ Test run with 57 tests in 7 suites passed after 2.994 seconds.
+== python3 -m unittest discover -s tests/scripts ==
+......................................................
+----------------------------------------------------------------------
+Ran 54 tests in 4.459s
+
+OK
+== python3 scripts/check-model-catalog.py ==
+99 catalog files match the saved lists
+== python3 scripts/check-no-comments.py --changed main ==
+0 violations
+load average: { 12.01 8.10 6.10 }

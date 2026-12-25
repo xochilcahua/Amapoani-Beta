@@ -1,0 +1,12 @@
+{
+  "title": "Amapoani Worker",
+  "allow_models": [
+    "opencode-go/deepseek-v4.1-flash",
+    "opencode/*-free",
+    "openrouter/*:free",
+    "nvidia/*"
+  ],
+  "free_to_paid": {
+    "opencode/deepseek-v4.1-flash-free": "opencode-go/deepseek-v4.1-flash"
+  }
+}

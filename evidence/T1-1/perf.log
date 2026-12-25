@@ -1,0 +1,78 @@
+Building for production...
+[Computing dependencies]
+[Pre-planning 1 / 882]
+[Planning deferred tasks]
+[17 / 390] SettingsTests-product
+[180 / 390]
+[184 / 392] MachTaskSelfWrapper
+[195 / 405]
+[208 / 440] AmapoaniCore
+[222 / 475]
+[229 / 475]
+[238 / 475]
+[240 / 475]
+[248 / 475]
+[253 / 475]
+[258 / 475]
+[264 / 475]
+[268 / 475]
+[270 / 475]
+[272 / 475] LuxTtsG2pResources
+[279 / 476] FluidAudio
+[300 / 517]
+[306 / 517]
+[314 / 517]
+[317 / 517]
+[320 / 517]
+[321 / 517] AmapoaniCore
+[333 / 520] AmapoaniUI
+[346 / 534]
+[363 / 536]
+[364 / 536] CapsuleLayoutTests-product
+[368 / 538] CapsuleLayoutTests-product
+[379 / 538] CapsuleLayoutTests-product
+[387 / 538] AmapoaniDesktop
+[397 / 539] AmapoaniDesktopTests-product
+[400 / 542]
+/Users/owner/Amapoani_2_0/Amapoani-Beta-main/.worktrees/T1-1/tests/AmapoaniDesktopTests/ClipboardTests.swift:77:9: warning: initialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]
+ 75 |     let pasteboard = FakePasteboard(snapshot: original, changeCount: 5)
+ 76 |     let owner = ClipboardOwner(pasteboard: pasteboard, clock: FakeClock())
+ 77 |     let result = await owner.enqueueTemporaryText("Temporary", whileFocused: { true }) { owns in
+    |         `- warning: initialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]
+ 78 |         let ownedBefore = await owns()
+ 79 |         pasteboard.replaceExternally(with: outside)
+
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+[401 / 542] AmapoaniDesktopTests-product
+[406 / 542] AmapoaniDesktopTests-product
+[408 / 542] AmapoaniDesktopTests-product
+[410 / 542] AmapoaniCoreTests-product
+[415 / 542] AmapoaniCoreTests-product
+[419 / 542] FluidAudio
+[426 / 543] AmapoaniSpeech
+[431 / 549]
+[433 / 549] AmapoaniSpeech
+[461 / 556] AmapoaniFeatures
+[480 / 560] AmapoaniFeatures-product
+[480 / 560] AppShellTests-product
+[486 / 563] ahampo-speech-product
+[494 / 566] AmapoaniSpeechTests-product
+[515 / 569] AHAMPO-product
+[531 / 569] AudioEngineTests-product
+[533 / 569] AppShellTests-product
+[537 / 569] ReadingTests-product
+[546 / 569] AudioEngineTests-product
+[546 / 569] ahampo-speech-product
+[547 / 569] AppShellTests-product
+[557 / 569] AudioEngineTests-product
+[560 / 569] AmapoaniSpeechTests-product
+[565 / 569] AmapoaniSpeechTests-product
+[567 / 569] AmapoaniSpeechTests-product
+Build complete! (76.22 sec)
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Test draftOperationsStayUnderOneMillisecondInRelease() started.
+T1-1 perf ms keystroke=0.004 progress=0.000166 viewState=0.000291 clamp=0.00025
+✔ Test draftOperationsStayUnderOneMillisecondInRelease() passed after 0.004 seconds.
+✔ Test run with 1 test in 0 suites passed after 0.005 seconds.

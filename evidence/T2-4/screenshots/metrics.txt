@@ -1,0 +1,39 @@
+kind	key	value
+color	light.background	FFFFFF
+color	light.foreground	111318
+color	light.mutedForeground	6B7280
+color	light.border	C8CBD0
+color	light.divider	E5E7EB
+color	light.hover	F3F4F6
+color	light.active	E5E7EB
+color	light.red	D93829
+color	light.blue	2563EB
+color	light.blueTrack	E5E7EB
+color	light.scrollThumb	D1D5DB
+metric	light.unspokenOpacity	0.4
+metric	light.cornerRadius	6.0
+metric	light.borderWidth	1.0
+metric	light.compactHeight	38.0
+color	dark.background	15171B
+color	dark.foreground	F4F5F7
+color	dark.mutedForeground	8E95A2
+color	dark.border	3C3F46
+color	dark.divider	272A30
+color	dark.hover	22252B
+color	dark.active	2C3038
+color	dark.red	F05246
+color	dark.blue	60A5FA
+color	dark.blueTrack	272A30
+color	dark.scrollThumb	3F434D
+metric	dark.unspokenOpacity	0.4
+metric	dark.cornerRadius	6.0
+metric	dark.borderWidth	1.0
+metric	dark.compactHeight	38.0
+size	idle	116x38
+size	compactDictation	210x38
+size	expandedDictation	360x103
+size	compactPlayback	256x38
+size	expandedText	360x111
+message	one-line	1 lines 210x20
+message	two-lines	2 lines 360x34
+message	three-lines	3 lines 360x48

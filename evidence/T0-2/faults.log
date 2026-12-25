@@ -1,0 +1,4 @@
+caught: push removed from the shared deny list (FAILED (failures=8))
+caught: oc-task puts denials before allowances (FAILED (failures=11))
+caught: agy-task passes wildcards through literally (FAILED (failures=10))
+caught: agy-task ignores deny-rule refusals (FAILED (failures=1))

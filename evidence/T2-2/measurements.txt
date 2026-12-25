@@ -1,0 +1,40 @@
+commit: 9edcfb42e5c537670f770c4e9d3e11e346e328bd
+load_average_start: { 9.11 10.17 8.13 }
+[288 / 294] AHAMPO-product
+[289 / 294] ahampo-speech-product
+[291 / 294] ahampo-speech-product
+[293 / 294] ahampo-speech-product
+Build complete! (74.34 sec)
+worker: /Users/owner/Amapoani_2_0/Amapoani-Beta-main/.worktrees/T2-2/.build/release/ahampo-speech
+load_average: { 9.58 9.75 8.14 }
+| Engine | Memory while ready (MB) | Memory after unload (MB) | First load (ms) | Reload median (ms) | Reload runs (ms) | Exit status | Pid alive after unload |
+| --- | ---: | ---: | ---: | ---: | --- | ---: | --- |
+| reading | 697.2 | 0.0 | 1813.3 | 1138.4 | 1087.2, 1138.4, 1145.8, 1165.7, 1097.3 | 0 | False |
+| dictation | 42.6 | 0.0 | 233.3 | 90.0 | 89.6, 90.0, 89.4, 91.6, 95.6 | 0 | False |
+| both | 739.8 | 0.0 | | | | | |
+MEASURE hung_worker_stop_median_ms=114.8 hung_worker_stop_max_ms=127.4
+✔ Test "Measure hung worker stop latency" passed after 1.353 seconds.
+MEASURE first_sound_direct_median_ms=98.4 first_sound_worker_median_ms=94.9 process_boundary_overhead_median_ms=-3.5
+✔ Test "Measure first sound process boundary latency" passed after 6.118 seconds.
+✔ Suite "Worker timing measurements" passed after 7.471 seconds.
+✔ Test run with 2 tests in 1 suite passed after 7.471 seconds.
+MEASURE sixty_minute_dictation_client_rss_mb=268.4 sixty_minute_dictation_worker_peak_rss_mb=624.4
+✔ Test "sixty minutes of fake dictation streams in audio frames and measures memory" passed after 1.667 seconds.
+✔ Suite "Review regression faults" passed after 1.667 seconds.
+✔ Test run with 1 test in 1 suite passed after 1.667 seconds.
+MEASURE backpressure_client_delta_mb=3.2 backpressure_worker_delta_mb=2.0
+✔ Test "back-pressure bounds buffered audio and drops no chunks" passed after 2.870 seconds.
+✔ Suite "Review regression faults" passed after 2.870 seconds.
+✔ Test run with 1 test in 1 suite passed after 2.870 seconds.
+label: final
+worker: /Users/owner/Amapoani_2_0/Amapoani-Beta-main/.worktrees/T2-2/.build/release/ahampo-speech
+load_average: { 9.45 9.47 8.24 }
+| Measure | Result |
+| --- | ---: |
+| First sound median (ms), 5 runs | 116.1 |
+| Total synthesis median (ms), 5 runs | 2826.2 |
+| Chunks per passage | 25 |
+| 100k held consumer first chunk (ms) | 6.3 |
+| 100k held worker RSS delta, 400 chunks (MB) | 11.0 |
+| 100k held worker RSS delta, 4000 chunks (MB) | 10.8 |
+load_average_end: { 9.45 9.47 8.24 }

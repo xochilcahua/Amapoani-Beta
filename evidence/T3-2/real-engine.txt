@@ -1,0 +1,78 @@
+commit: 08ba5e478f3457fff3a1b01a4d2693a13963f3d7
+== realEngineStopToDeliveredTextLatency ==
+loadavg: { 5.64 5.62 6.24 }
+METRIC stop_to_delivered_runs=0.052,0.054,0.056,0.056,0.056,0.062,0.063,0.068,0.096 stop_to_delivered_median_s=0.056
+✔ Test "Real engine stop to delivered text stays under 500 ms for a 10 second recording" passed after 1.005 seconds.
+✔ Test run with 1 test in 0 suites passed after 1.005 seconds.
+exit: 0
+loadavg: { 8.99 7.62 7.00 }
+== realEngineSegmentationMatchesWholeRecording ==
+loadavg: { 8.99 7.62 7.00 }
+METRIC segmentation_cut name=en-pause cut=0 at=4.020 inside_word=up. before=[pyramids are lit up] after=[many people don t] levels=0.00004,0.00002,0.00003,0.00003,0.00003,0.00004,0.00002,0.00003,0.00006,0.00004,0.00003,0.00003,0.00005,0.00005,0.00005,0.00005,0.00004,0.00003,0.00004,0.00003
+METRIC segmentation_cut name=en-pause cut=1 at=4.620 inside_word=- before=[feathers and can fly] after=[-] levels=0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000
+METRIC segmentation_cut name=en-continuous cut=0 at=4.020 inside_word=up. before=[pyramids are lit up] after=[many people don t] levels=0.00004,0.00002,0.00003,0.00003,0.00003,0.00004,0.00002,0.00003,0.00006,0.00004,0.00003,0.00003,0.00005,0.00005,0.00005,0.00005,0.00004,0.00003,0.00004,0.00003
+METRIC segmentation_cut name=es-pause cut=0 at=4.580 inside_word=homenaje. before=[también le rindieron homenaje] after=[solo queda preguntarse qué] levels=0.00057,0.00037,0.00038,0.00043,0.00034,0.00050,0.00034,0.00035,0.00036,0.00043,0.00040,0.00027,0.00037,0.00040,0.00052,0.00040,0.00040,0.00032,0.00034,0.00043
+METRIC segmentation_cut name=es-pause cut=1 at=5.940 inside_word=- before=[surja algo más nuevo] after=[-] levels=0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000
+METRIC segmentation_cut name=es-pause cut=2 at=11.260 inside_word=nuevo. before=[-] after=[-] levels=0.00412,0.00284,0.00336,0.00339,0.00452,0.00519,0.00455,0.00462,0.00421,0.00567,0.00417,0.00479,0.00317,0.00329,0.00396,0.00630,0.00342,0.00275,0.00520,0.00345
+METRIC segmentation_cut name=es-continuous cut=0 at=4.580 inside_word=homenaje. before=[también le rindieron homenaje] after=[solo queda preguntarse qué] levels=0.00057,0.00037,0.00038,0.00043,0.00034,0.00050,0.00034,0.00035,0.00036,0.00043,0.00040,0.00027,0.00037,0.00040,0.00052,0.00040,0.00040,0.00032,0.00034,0.00043
+METRIC segmentation_cut name=es-continuous cut=1 at=10.660 inside_word=nuevo. before=[surja algo más nuevo] after=[imagínese la pista de] levels=0.00412,0.00284,0.00336,0.00339,0.00452,0.00519,0.00455,0.00462,0.00421,0.00567,0.00417,0.00479,0.00317,0.00329,0.00396,0.00630,0.00342,0.00275,0.00520,0.00345
+METRIC segmentation_cut name=es-continuous cut=2 at=11.640 inside_word=- before=[una ruta de senderismo] after=[los luchadores compañeros de] levels=0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00038,0.00343,0.00171,0.00041,0.00053,0.00057,0.00078
+METRIC segmentation_cut name=es-continuous cut=3 at=15.720 inside_word=senderismo. before=[también le rindieron homenaje] after=[-] levels=0.00026,0.00023,0.00025,0.00022,0.00029,0.00029,0.00026,0.00032,0.00030,0.00030,0.00035,0.00035,0.00037,0.00034,0.00038,0.00026,0.00028,0.00022,0.00027,0.00023
+METRIC segmentation_cut name=es-continuous cut=4 at=17.640 inside_word=Los before=[-] after=[-] levels=0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00040,0.00366,0.00111,0.00075,0.00058,0.00064,0.00056
+METRIC segmentation_cut name=es-continuous cut=5 at=21.980 inside_word=- before=[-] after=[-] levels=0.00045,0.00049,0.00028,0.00036,0.00028,0.00032,0.00042,0.00037,0.00034,0.00037,0.00021,0.00033,0.00034,0.00027,0.00039,0.00034,0.00041,0.00030,0.00017,0.00025
+METRIC segmentation_recordings_measured=4 segmentation_indels=0 segmentation_substitutions=1
+✔ Test "Real engine segmented transcription matches the whole recording without lost or doubled words" passed after 1.740 seconds.
+✔ Test run with 1 test in 0 suites passed after 1.740 seconds.
+exit: 0
+loadavg: { 8.67 7.58 6.99 }
+== realEngineWordLatency ==
+loadavg: { 8.67 7.58 6.99 }
+METRIC word_latency_samples=51 word_latency_median_s=0.027 word_latency_p95_s=0.972 word_latency_worst_s=1.132
+✔ Test "Real engine shows words within one and a quarter seconds of speech in English and Spanish" passed after 23.360 seconds.
+✔ Test run with 1 test in 0 suites passed after 23.360 seconds.
+exit: 0
+loadavg: { 7.61 7.40 6.94 }
+== realEngineLiveTextEnglish ==
+loadavg: { 7.61 7.40 6.94 }
+METRIC language=en empty_example lower=5.16 upper=6.00 rms=0.00005 words=["officers"] again=""
+METRIC language=en empty_example lower=5.16 upper=6.30 rms=0.00004 words=["officers"] again=""
+METRIC language=en empty_example lower=5.16 upper=6.60 rms=0.00005 words=["officers"] again=""
+METRIC language=en empty_example lower=5.16 upper=6.90 rms=0.00006 words=["officers"] again=""
+METRIC language=en empty_example lower=5.16 upper=7.20 rms=0.00006 words=["officers"] again=""
+METRIC language=en clips=90 clips_with_preview=88 clip_share=0.978 settled_previews=1999 empty_previews=202 empty_with_content=27 compared_words=16051 differing_words=866 word_share=0.0540
+METRIC language=en difference=the->- count=97
+METRIC language=en difference=a->- count=31
+METRIC language=en difference=in->- count=30
+METRIC language=en difference=of->- count=28
+METRIC language=en difference=is->- count=26
+METRIC language=en difference=fifty->- count=25
+METRIC language=en difference=three->53 count=21
+METRIC language=en difference=and->- count=18
+METRIC language=en difference=first->- count=17
+METRIC language=en difference=very->- count=16
+✔ Test "Real engine live English text stays within ten percent of the final text of its range" passed after 177.918 seconds.
+✔ Test run with 1 test in 0 suites passed after 177.918 seconds.
+exit: 0
+loadavg: { 38.76 26.46 15.21 }
+== realEngineLiveTextSpanish ==
+loadavg: { 38.76 26.46 15.21 }
+METRIC language=es empty_example lower=6.88 upper=7.80 rms=0.00250 words=["cierto"] again=""
+METRIC language=es empty_example lower=6.88 upper=8.10 rms=0.00248 words=["cierto"] again=""
+METRIC language=es empty_example lower=6.88 upper=8.40 rms=0.00245 words=["cierto"] again=""
+METRIC language=es empty_example lower=16.78 upper=18.00 rms=0.00304 words=["vecinos"] again=""
+METRIC language=es empty_example lower=16.78 upper=18.30 rms=0.00308 words=["vecinos"] again=""
+METRIC language=es clips=90 clips_with_preview=90 clip_share=1.000 settled_previews=3169 empty_previews=601 empty_with_content=99 compared_words=18296 differing_words=1616 word_share=0.0883
+METRIC language=es difference=la->- count=252
+METRIC language=es difference=de->- count=172
+METRIC language=es difference=el->- count=88
+METRIC language=es difference=que->- count=66
+METRIC language=es difference=a->- count=59
+METRIC language=es difference=un->- count=54
+METRIC language=es difference=y->- count=54
+METRIC language=es difference=se->- count=53
+METRIC language=es difference=fue->- count=44
+METRIC language=es difference=en->- count=43
+✔ Test "Real engine live Spanish text stays within ten percent of the final text of its range" passed after 162.351 seconds.
+✔ Test run with 1 test in 0 suites passed after 162.351 seconds.
+exit: 0
+loadavg: { 16.41 22.65 15.67 }

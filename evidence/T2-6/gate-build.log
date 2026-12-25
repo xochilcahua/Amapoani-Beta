@@ -1,0 +1,62 @@
+Building for debugging...
+[Constructing description]
+[Planning 273 / 552]
+[Planning deferred tasks]
+[81 / 187] FluidAudio_LuxTtsG2pResources
+[107 / 187]
+[111 / 189] MachTaskSelfWrapper
+[121 / 202]
+[124 / 202] LuxTtsG2pResources
+[144 / 288] FastClusterWrapper
+[154 / 288]
+[162 / 288]
+[165 / 288]
+[172 / 288]
+[178 / 288]
+[186 / 288]
+[189 / 288]
+[193 / 288]
+[195 / 288]
+[211 / 288] LuxTtsG2pResources
+[213 / 288] LuxTtsG2pResources
+[230 / 291] AmapoaniCore
+[232 / 291] AmapoaniCore
+[233 / 291] AmapoaniDesktop
+[249 / 346]
+[255 / 346]
+[259 / 346]
+[273 / 390]
+[277 / 390]
+[285 / 390]
+[300 / 390] AmapoaniUI
+[303 / 390] AmapoaniUI
+[305 / 390] AmapoaniDesktop
+[310 / 390] AmapoaniDesktop
+[321 / 390] FluidAudio
+[321 / 390] AmapoaniUI
+[332 / 390] FluidAudio
+[333 / 390] FluidAudio
+[340 / 390] FluidAudio
+[345 / 390] FluidAudio-product
+[348 / 390] AmapoaniSpeech
+[350 / 390] AmapoaniDesktop
+[353 / 391]
+[356 / 391]
+[357 / 391] FluidAudio
+[361 / 411]
+[362 / 411] FluidAudio
+[371 / 411] AmapoaniSpeech
+[373 / 411] AmapoaniSpeech
+[377 / 411] AmapoaniSpeech
+[386 / 412] ahampo-speech-product
+[399 / 416] AmapoaniSpeech
+[399 / 416] FluidAudio
+[406 / 423] AmapoaniSpeech
+[409 / 423] ahampo-speech-product
+[410 / 423] FluidAudio
+[412 / 423] FluidAudio
+[412 / 423] AmapoaniSpeech
+[419 / 423] AmapoaniSpeech-product
+[419 / 423] ahampo-speech-product
+[422 / 423] AHAMPO-product
+Build complete! (14.18 sec)

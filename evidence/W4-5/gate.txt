@@ -1,0 +1,2003 @@
+Building for debugging...
+[Provisioning 18 / 20]
+[Pre-planning 1 / 552]
+[Planning deferred tasks]
+[108 / 192] FluidAudio
+[112 / 192]
+[116 / 194] MachTaskSelfWrapper
+[126 / 207]
+[129 / 207] LuxTtsG2pResources
+[149 / 293]
+[156 / 293]
+[166 / 293]
+[170 / 293]
+[178 / 293]
+[183 / 293]
+[188 / 293]
+[194 / 293]
+[198 / 293]
+[200 / 293]
+[215 / 293] AmapoaniCore
+[218 / 293] AmapoaniCore
+[235 / 296] AmapoaniCore
+[238 / 296] AmapoaniDesktop
+[254 / 351]
+[259 / 351]
+[264 / 351]
+[279 / 397]
+[282 / 397]
+[290 / 397]
+[292 / 397]
+[306 / 397]
+[308 / 397] AmapoaniUI
+[311 / 397]
+[325 / 397] FluidAudio
+[334 / 397] FluidAudio
+[335 / 397] FluidAudio
+[336 / 397] FluidAudio
+[337 / 397] FluidAudio
+[339 / 397] FluidAudio
+[342 / 397] FluidAudio
+[350 / 397] AmapoaniSpeech
+[354 / 397] AmapoaniDesktop-product
+[357 / 397] AmapoaniDesktop
+[360 / 398]
+[361 / 398] AmapoaniDesktop
+[364 / 398] FluidAudio
+[364 / 398] AmapoaniSpeech
+[368 / 418] FluidAudio
+[368 / 418]
+[369 / 418]
+[377 / 418] AmapoaniSpeech
+[378 / 418] AmapoaniSpeech
+[379 / 418] AmapoaniSpeech
+[380 / 418] FluidAudio
+[388 / 418] AmapoaniSpeech
+[390 / 418] ahampo-speech-product
+[394 / 420]
+[394 / 420] AmapoaniSpeech
+[399 / 425] AmapoaniFeatures
+[406 / 440] ahampo-speech-product
+[408 / 440] ahampo-speech-product
+[411 / 440] ahampo-speech-product
+[415 / 440] AmapoaniFeatures
+[424 / 441] ahampo-speech-product
+[425 / 441] AmapoaniFeatures
+[426 / 441] AHAMPO-product
+[438 / 453] AHAMPO-product
+[439 / 453] AHAMPO-product
+[440 / 453] FluidAudio
+[441 / 453] AmapoaniSpeech
+[449 / 453] AmapoaniFeatures-product
+[449 / 453] ahampo-speech-product
+[451 / 453] AHAMPO-product
+Build complete! (17.06 sec)
+Building for debugging...
+[Computing dependencies]
+[Pre-planning 1 / 882]
+[Planning deferred tasks]
+[175 / 296] AmapoaniCoreTests-product
+[176 / 313]
+[182 / 313] AmapoaniCoreTests-product
+[183 / 319]
+[189 / 364] AmapoaniSpeechTests-product
+[196 / 432] SettingsTests-product
+[198 / 432] AppShellTests-product
+[218 / 432] SettingsTests-product
+[224 / 432] ReadingTests-product
+[241 / 432] SpeechWorkerTests-product
+[243 / 432] SpeechWorkerTests-product
+[252 / 432] AmapoaniDesktopTests-product
+[265 / 432] ReadingTests-product
+[268 / 432] ReadingTests-product
+[271 / 432] ReadingTests-product
+[272 / 432] ModelLibraryTests-product
+[275 / 432] AppShellTests-product
+[281 / 432] ModelLibraryTests-product
+[284 / 432] ModelLibraryTests-product
+[286 / 432] ModelLibraryTests-product
+[287 / 432] ModelLibraryTests-product
+[289 / 432] ModelLibraryTests-product
+[291 / 432] ModelLibraryTests-product
+[295 / 432] DictationTests-product
+[297 / 432] DictationTests-product
+[298 / 432] DictationTests-product
+[300 / 432] ModelLibraryTests-product
+[303 / 432] DictationTests-product
+[305 / 432] SpeechWorkerTests-product
+[308 / 432] DictationTests-product
+[311 / 432] CapsuleLayoutTests-product
+[313 / 432] CapsuleLayoutTests-product
+[314 / 432] CapsuleLayoutTests-product
+[316 / 432] ModelLibraryTests-product
+[318 / 432] ModelLibraryTests-product
+[319 / 432] DictationTests-product
+[321 / 432] CapsuleLayoutTests-product
+[323 / 432] CapsuleLayoutTests-product
+[326 / 432] AudioEngineTests-product
+[330 / 432] CapsuleLayoutTests-product
+[334 / 432] CapsuleLayoutTests-product
+[337 / 432] AppShellTests-product
+[339 / 432] DictationTests-product
+[344 / 432] AppShellTests-product
+[347 / 432] DictationTests-product
+[351 / 432] AppShellTests-product
+[354 / 432] AppShellTests-product
+[357 / 432] AmapoaniSpeechTests-product
+[358 / 432] AmapoaniSpeechTests-product
+[360 / 432] AmapoaniDesktopTests-product
+[362 / 432] AmapoaniDesktopTests-product
+[364 / 432] AmapoaniSpeechTests-product
+[366 / 432] AmapoaniDesktopTests-product
+[371 / 432] AmapoaniCoreTests-product
+[372 / 432] AmapoaniCoreTests-product
+[373 / 432] AmapoaniDesktopTests-product
+/Users/owner/Amapoani_2_0/Amapoani-Beta-main/.worktrees/W4-5/tests/AmapoaniDesktopTests/ClipboardTests.swift:77:9: warning: initialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]
+ 75 |     let pasteboard = FakePasteboard(snapshot: original, changeCount: 5)
+ 76 |     let owner = ClipboardOwner(pasteboard: pasteboard, clock: FakeClock())
+ 77 |     let result = await owner.enqueueTemporaryText("Temporary", whileFocused: { true }) { owns in
+    |         `- warning: initialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]
+ 78 |         let ownedBefore = await owns()
+ 79 |         pasteboard.replaceExternally(with: outside)
+
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+[377 / 432] AmapoaniCoreTests-product
+[381 / 432] CapsuleLayoutTests-product
+[382 / 432] SettingsTests-product
+[388 / 432] AmapoaniCoreTests-product
+[397 / 432] ReadingTests-product
+[409 / 432] CapsuleLayoutTests-product
+[410 / 432] AudioEngineTests-product
+[415 / 432] AudioEngineTests-product
+[416 / 432] AmapoaniCoreTests-product
+[418 / 432] AmapoaniCoreTests-product
+[420 / 432] AmapoaniDesktopTests-product
+[422 / 432] AmapoaniCoreTests-product
+[426 / 432] AmapoaniCoreTests-product
+[428 / 432] AmapoaniCoreTests-product
+Build complete! (14.74 sec)
+Test Suite 'All tests' started at 2026-12-23 14:18:49.838.
+Test Suite 'All tests' passed at 2026-12-23 14:18:49.839.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'All tests' started at 2026-12-23 14:18:50.007.
+Test Suite 'All tests' passed at 2026-12-23 14:18:50.008.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'All tests' started at 2026-12-23 14:18:50.429.
+Test Suite 'All tests' passed at 2026-12-23 14:18:50.430.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'All tests' started at 2026-12-23 14:18:50.809.
+Test Suite 'All tests' passed at 2026-12-23 14:18:50.810.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'All tests' started at 2026-12-23 14:18:51.200.
+Test Suite 'All tests' passed at 2026-12-23 14:18:51.201.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'All tests' started at 2026-12-23 14:18:51.428.
+Test Suite 'All tests' passed at 2026-12-23 14:18:51.429.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'All tests' started at 2026-12-23 14:18:51.815.
+Test Suite 'All tests' passed at 2026-12-23 14:18:51.816.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'All tests' started at 2026-12-23 14:18:52.226.
+Test Suite 'All tests' passed at 2026-12-23 14:18:52.227.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'All tests' started at 2026-12-23 14:18:52.624.
+Test Suite 'All tests' passed at 2026-12-23 14:18:52.625.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'All tests' started at 2026-12-23 14:18:52.806.
+Test Suite 'All tests' passed at 2026-12-23 14:18:52.806.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'All tests' started at 2026-12-23 14:18:53.000.
+Test Suite 'All tests' passed at 2026-12-23 14:18:53.001.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Review round two" started.
+◇ Suite "Startup sharing audit" started.
+◇ Suite "Worker model preparer" started.
+◇ Suite "Real speech workers" started.
+◇ Suite "Speech worker environment" started.
+◇ Suite "Speech engine pool" started.
+◇ Suite "Speech worker framing and clock" started.
+◇ Suite "Review regression faults" started.
+◇ Suite "SpeechWorker Audit Fixes" started.
+◇ Test "Only the listed variables reach the worker" started.
+➜ Test "Real reading and dictation workers serve frames with explicit model folders" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro and Parakeet assets"
+◇ Test "An empty environment stays empty" started.
+◇ Suite "Speech worker process" started.
+◇ Test "Cancelling one request keeps the start another waits for" started.
+◇ Suite "Worker timing measurements" started.
+◇ Test "Injected clock only advances when told" started.
+◇ Test "Fake synthesizer waits for its consumer without dropping audio" started.
+◇ Test "Malformed payloads are rejected" started.
+◇ Test "Header is versioned and fields round-trip in little endian" started.
+◇ Test "A worker is started, brought to ready and stopped" started.
+◇ Test "Chunk audio travels as raw little-endian samples, not JSON numbers" started.
+◇ Test "System monotonic clock counts sleep using CLOCK_MONOTONIC_RAW" started.
+◇ Test "Synthesis and transcription requests round-trip" started.
+◇ Test "hung startup times out, kills worker, and next request succeeds on new worker" started.
+◇ Test "Encoder refuses payloads above the maximum frame size" started.
+◇ Test "Reader rejects bad versions, kinds, flags, truncation and oversize" started.
+◇ Test "writing a frame to a closed pipe throws instead of raising SIGPIPE" started.
+◇ Test "fake-reading serves framed synthesis" started.
+◇ Test "reading and dictation clients satisfy the speech protocols" started.
+➜ Test "Measure hung worker stop latency" skipped: "AMAPOANI_SPEECH_MEASURE is not set"
+✔ Test "Only the listed variables reach the worker" passed after 0.001 seconds.
+✔ Test "Injected clock only advances when told" passed after 0.001 seconds.
+➜ Test "The process boundary adds at most 30 ms to first sound" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+✔ Test "An empty environment stays empty" passed after 0.001 seconds.
+✔ Test "Header is versioned and fields round-trip in little endian" passed after 0.001 seconds.
+✔ Suite "Real speech workers" passed after 0.001 seconds.
+✔ Suite "Speech worker environment" passed after 0.001 seconds.
+➜ Test "Measure first sound process boundary latency" skipped: "AMAPOANI_SPEECH_MEASURE is not set or models are missing"
+✔ Suite "Worker timing measurements" passed after 0.001 seconds.
+✔ Test "Chunk audio travels as raw little-endian samples, not JSON numbers" passed after 0.001 seconds.
+✔ Test "Encoder refuses payloads above the maximum frame size" passed after 0.001 seconds.
+✔ Test "Synthesis and transcription requests round-trip" passed after 0.001 seconds.
+✔ Test "Reader rejects bad versions, kinds, flags, truncation and oversize" passed after 0.001 seconds.
+✔ Test "writing a frame to a closed pipe throws instead of raising SIGPIPE" passed after 0.003 seconds.
+◇ Test "an EPIPE write reports a worker failure and leaves the app alive" started.
+✔ Test "Malformed payloads are rejected" passed after 0.003 seconds.
+✔ Test "System monotonic clock counts sleep using CLOCK_MONOTONIC_RAW" passed after 0.021 seconds.
+✔ Suite "Speech worker framing and clock" passed after 0.021 seconds.
+✔ Test "an EPIPE write reports a worker failure and leaves the app alive" passed after 0.076 seconds.
+◇ Test "fifty worker cycles close descriptors and leave no zombies" started.
+✔ Test "A worker is started, brought to ready and stopped" passed after 0.422 seconds.
+◇ Test "A worker that crashes ends in a clear error with no process left" started.
+✔ Test "A worker that crashes ends in a clear error with no process left" passed after 0.013 seconds.
+◇ Test "A worker that reports an error frame ends in a clear error" started.
+✔ Test "Fake synthesizer waits for its consumer without dropping audio" passed after 0.442 seconds.
+◇ Test "Fake cancellation while waiting ends the producer at once" started.
+✔ Test "fake-reading serves framed synthesis" passed after 0.443 seconds.
+◇ Test "fake-dictation serves framed transcription" started.
+✔ Test "A worker that reports an error frame ends in a clear error" passed after 0.012 seconds.
+◇ Test "A worker that hangs is stopped after the timeout" started.
+✔ Test "fake-dictation serves framed transcription" passed after 0.017 seconds.
+◇ Test "worker exits by itself when its input closes" started.
+✔ Test "worker exits by itself when its input closes" passed after 0.023 seconds.
+◇ Test "truncated messages end in an error and exit, never a hang" started.
+✔ Test "reading and dictation clients satisfy the speech protocols" passed after 0.494 seconds.
+◇ Test "two concurrent preparations spawn one worker" started.
+✔ Test "Fake cancellation while waiting ends the producer at once" passed after 0.055 seconds.
+◇ Test "Worker memory stays bounded with a held consumer on 100,000 characters" started.
+✔ Test "truncated messages end in an error and exit, never a hang" passed after 0.023 seconds.
+◇ Test "oversized messages end in an error without allocating the payload" started.
+✔ Test "oversized messages end in an error without allocating the payload" passed after 0.010 seconds.
+◇ Test "random messages end in an error and exit" started.
+✔ Test "two concurrent preparations spawn one worker" passed after 0.033 seconds.
+◇ Test "cancelling during start-up cancels only that caller and unload stops the start" started.
+✔ Test "cancelling during start-up cancels only that caller and unload stops the start" passed after 0.001 seconds.
+◇ Test "cancelling one of two waiters leaves the other worker starting" started.
+✔ Test "random messages end in an error and exit" passed after 0.010 seconds.
+◇ Test "malformed request payloads return an error and keep serving" started.
+✔ Test "malformed request payloads return an error and keep serving" passed after 0.022 seconds.
+◇ Test "fake startup failure sends an error and exits" started.
+✔ Test "fake startup failure sends an error and exits" passed after 0.009 seconds.
+◇ Test "unknown mode is refused" started.
+✔ Test "unknown mode is refused" passed after 0.008 seconds.
+◇ Test "missing model folder is refused" started.
+✔ Test "missing model folder is refused" passed after 0.010 seconds.
+◇ Test "shutdown frame ends the worker cleanly" started.
+✔ Test "shutdown frame ends the worker cleanly" passed after 0.011 seconds.
+◇ Test "unexpected client frame returns an error and keeps serving" started.
+✔ Test "unexpected client frame returns an error and keeps serving" passed after 0.019 seconds.
+✔ Suite "Speech worker process" passed after 0.612 seconds.
+✔ Test "cancelling one of two waiters leaves the other worker starting" passed after 0.114 seconds.
+◇ Test "cancelling while the worker loads cancels only that caller and unload stops the process" started.
+✔ Test "cancelling while the worker loads cancels only that caller and unload stops the process" passed after 0.094 seconds.
+◇ Test "a hung worker is gone within 500 ms" started.
+✔ Test "hung startup times out, kills worker, and next request succeeds on new worker" passed after 0.774 seconds.
+◇ Test "a slow first start below the limit still succeeds" started.
+✔ Test "Cancelling one request keeps the start another waits for" passed after 0.828 seconds.
+✔ Suite "Startup sharing audit" passed after 0.828 seconds.
+✔ Test "A worker that hangs is stopped after the timeout" passed after 0.428 seconds.
+◇ Test "Cancelling preparation stops the worker and throws CancellationError" started.
+✔ Test "Cancelling preparation stops the worker and throws CancellationError" passed after 0.115 seconds.
+◇ Test "A pool start runs preparation first, and a start while preparing waits for it" started.
+✔ Test "a hung worker is gone within 500 ms" passed after 0.316 seconds.
+◇ Test "stopping while waiting for a hung request ends it within 500 ms" started.
+✔ Test "a slow first start below the limit still succeeds" passed after 0.307 seconds.
+◇ Test "the transcription limit is 60 s plus twice the audio" started.
+✔ Test "the transcription limit is 60 s plus twice the audio" passed after 0.001 seconds.
+◇ Test "hung transcription times out, kills worker, and next request starts new worker" started.
+✔ Test "A pool start runs preparation first, and a start while preparing waits for it" passed after 0.133 seconds.
+◇ Test "Cancelling a pool caller during preparation cancels only that caller until shutdown" started.
+✔ Test "Worker memory stays bounded with a held consumer on 100,000 characters" passed after 0.750 seconds.
+◇ Test "resetFailure recovers from pre-flight loading when called twice at once" started.
+✔ Test "Cancelling a pool caller during preparation cancels only that caller until shutdown" passed after 0.128 seconds.
+◇ Test "Unloading during preparation ends the start without leaving a worker" started.
+✔ Test "stopping while waiting for a hung request ends it within 500 ms" passed after 0.228 seconds.
+◇ Test "pool stops only processes it started" started.
+✔ Test "pool stops only processes it started" passed after 0.023 seconds.
+◇ Test "a crashed worker is replaced and the next request succeeds" started.
+✔ Test "a crashed worker is replaced and the next request succeeds" passed after 0.023 seconds.
+◇ Test "three crashes in a minute report failed and stop restarting" started.
+✔ Test "three crashes in a minute report failed and stop restarting" passed after 0.034 seconds.
+◇ Test "crash window uses the injected clock" started.
+✔ Test "Unloading during preparation ends the start without leaving a worker" passed after 0.118 seconds.
+✔ Suite "Worker model preparer" passed after 1.372 seconds.
+✔ Test "hung transcription times out, kills worker, and next request starts new worker" passed after 0.329 seconds.
+◇ Test "hung reading segment times out while multi-chunk reading exceeding limit succeeds" started.
+✔ Test "crash window uses the injected clock" passed after 0.060 seconds.
+◇ Test "startup errors are reported and three startup crashes stop retries" started.
+✔ Test "resetFailure recovers from pre-flight loading when called twice at once" passed after 0.323 seconds.
+✔ Test "startup errors are reported and three startup crashes stop retries" passed after 0.147 seconds.
+◇ Test "resetFailure during spawned loading stops the worker" started.
+◇ Test "missing executable fails the engine" started.
+✔ Test "missing executable fails the engine" passed after 0.001 seconds.
+◇ Test "unload selects engines and restarts cleanly" started.
+✔ Test "unload selects engines and restarts cleanly" passed after 0.036 seconds.
+◇ Test "synthesize before prepare starts the worker" started.
+✔ Test "synthesize before prepare starts the worker" passed after 0.012 seconds.
+◇ Test "failed half-way stream ends with an error and the next request works" started.
+✔ Test "failed half-way stream ends with an error and the next request works" passed after 0.019 seconds.
+◇ Test "a request error is returned and the worker keeps serving" started.
+✔ Test "a request error is returned and the worker keeps serving" passed after 0.012 seconds.
+◇ Test "invalid audio sample rate fails without killing the worker" started.
+✔ Test "invalid audio sample rate fails without killing the worker" passed after 0.012 seconds.
+◇ Test "late frames of a cancelled request are dropped" started.
+✔ Test "resetFailure during spawned loading stops the worker" passed after 0.094 seconds.
+◇ Test "resetFailure in unloaded state is safe twice at once" started.
+✔ Test "resetFailure in unloaded state is safe twice at once" passed after 0.012 seconds.
+◇ Test "resetFailure in ready state keeps the worker and is safe twice" started.
+✔ Test "resetFailure in ready state keeps the worker and is safe twice" passed after 0.013 seconds.
+◇ Test "resetFailure in failed state opens the circuit when called twice" started.
+✔ Test "resetFailure in failed state opens the circuit when called twice" passed after 0.045 seconds.
+✔ Suite "Review round two" passed after 1.740 seconds.
+✔ Test "hung reading segment times out while multi-chunk reading exceeding limit succeeds" passed after 0.493 seconds.
+◇ Test "cancelling first request during startup lets start finish for next request" started.
+✔ Test "cancelling first request during startup lets start finish for next request" passed after 0.265 seconds.
+✔ Suite "SpeechWorker Audit Fixes" passed after 2.170 seconds.
+✔ Test "late frames of a cancelled request are dropped" passed after 0.622 seconds.
+◇ Test "two requests at once both finish with their own frames" started.
+✔ Test "fifty worker cycles close descriptors and leave no zombies" passed after 2.304 seconds.
+◇ Test "back-pressure bounds buffered audio and drops no chunks" started.
+✔ Test "two requests at once both finish with their own frames" passed after 0.100 seconds.
+◇ Test "stopping while a transcription waits ends it with an error" started.
+✔ Test "stopping while a transcription waits ends it with an error" passed after 0.117 seconds.
+◇ Test "preparation failure reports failed without spawning and can retry" started.
+✔ Test "preparation failure reports failed without spawning and can retry" passed after 0.013 seconds.
+◇ Test "cancelling a transcription returns CancellationError and keeps the worker" started.
+✔ Test "cancelling a transcription returns CancellationError and keeps the worker" passed after 0.250 seconds.
+◇ Test "chunks stream before the worker finishes the whole request" started.
+✔ Test "chunks stream before the worker finishes the whole request" passed after 0.343 seconds.
+✔ Suite "Speech engine pool" passed after 3.116 seconds.
+✔ Test "back-pressure bounds buffered audio and drops no chunks" passed after 3.095 seconds.
+◇ Test "cancel and stop work at once while audio is back-pressured" started.
+✔ Test "cancel and stop work at once while audio is back-pressured" passed after 1.388 seconds.
+◇ Test "loading worker exits within one second when its input closes" started.
+✔ Test "loading worker exits within one second when its input closes" passed after 0.220 seconds.
+◇ Test "loading worker exits within one second when its parent is killed" started.
+✔ Test "loading worker exits within one second when its parent is killed" passed after 0.081 seconds.
+◇ Test "sixty minutes of fake dictation streams in audio frames and measures memory" started.
+✔ Test "sixty minutes of fake dictation streams in audio frames and measures memory" passed after 0.443 seconds.
+◇ Test "blocking pipe I/O does not occupy cooperative threads" started.
+✔ Test "blocking pipe I/O does not occupy cooperative threads" passed after 2.012 seconds.
+◇ Test "resetFailure opens the circuit for the next user try" started.
+✔ Test "resetFailure opens the circuit for the next user try" passed after 0.047 seconds.
+◇ Test "normal-run timing limits stay at 500 ms while sanitizer timeouts scale" started.
+✔ Test "normal-run timing limits stay at 500 ms while sanitizer timeouts scale" passed after 0.001 seconds.
+✔ Suite "Review regression faults" passed after 9.675 seconds.
+✔ Test run with 84 tests in 11 suites passed after 9.676 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Test settingsPlaceholderIsReady() started.
+◇ Suite "Settings window UI" started.
+◇ Test "All five pages exist with capsule, shortcuts, speech, models, and access" started.
+✔ Test settingsPlaceholderIsReady() passed after 0.001 seconds.
+✔ Test "All five pages exist with capsule, shortcuts, speech, models, and access" passed after 0.265 seconds.
+◇ Test "Out-of-range, missing, and wrong-type stored values open safely" started.
+✔ Test "Out-of-range, missing, and wrong-type stored values open safely" passed after 0.355 seconds.
+◇ Test "Every control stores immediately under the legacy key and emits one callback" started.
+✔ Test "Every control stores immediately under the legacy key and emits one callback" passed after 0.047 seconds.
+◇ Test "Invalid duration input reverts and never writes or fires callback" started.
+✔ Test "Invalid duration input reverts and never writes or fires callback" passed after 0.049 seconds.
+◇ Test "Shortcuts prevent duplicates and restore defaults cleanly" started.
+✔ Test "Shortcuts prevent duplicates and restore defaults cleanly" passed after 0.071 seconds.
+◇ Test "Skip list sheet saves both keys and emits one callback" started.
+✔ Test "Skip list sheet saves both keys and emits one callback" passed after 0.083 seconds.
+◇ Test "Models page shows states, waiting explanation, remove prompt, and no token field" started.
+✔ Test "Models page shows states, waiting explanation, remove prompt, and no token field" passed after 0.043 seconds.
+◇ Test "Voice preview callback triggers play and stop without real audio" started.
+✔ Test "Voice preview callback triggers play and stop without real audio" passed after 0.045 seconds.
+◇ Test "Opening Settings stays well under 50 ms on the main actor" started.
+settings open ms (cold init capsule): 15.24
+settings open ms (cold init models): 24.23
+✔ Test "Opening Settings stays well under 50 ms on the main actor" passed after 0.056 seconds.
+◇ Test "Keyboard loop and VoiceOver labels cover every interactive control on every page" started.
+✔ Test "Keyboard loop and VoiceOver labels cover every interactive control on every page" passed after 0.120 seconds.
+◇ Test "Offscreen snapshots render light and dark and handle long Spanish labels at minimum size" started.
+✔ Test "Offscreen snapshots render light and dark and handle long Spanish labels at minimum size" passed after 0.255 seconds.
+✔ Suite "Settings window UI" passed after 1.394 seconds.
+✔ Test run with 12 tests in 1 suite passed after 1.394 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Reading coordinator playback" started.
+◇ Suite "Reading language certainty" started.
+◇ Suite "Reading with the interaction store" started.
+◇ Suite "Real reading engine" started.
+◇ Suite "Reading text and language" started.
+◇ Suite "Reading preparation" started.
+◇ Test "Paragraph pauses match the old natural and compressed tail lengths" started.
+◇ Test "Speed changes act at once without synthesizing again" started.
+◇ Test "Changing the voice preference applies to the next reading, not the current one" started.
+◇ Test "Start plays as soon as the first chunk arrives" started.
+◇ Test "Partially timed last words fill the remaining phrase audio" started.
+◇ Test "Seek within audio updates the highlight at once and seek beyond waits" started.
+◇ Test "Stopping while preparation, first chunk or ahead buffer is waiting stays silent" started.
+◇ Test "Stale or wrong-order commands and empty or unsupported starts are safe" started.
+◇ Test "Preparation, stream, playback, append and seek failures fail once" started.
+◇ Test "Natural end emits final word progress and finished once" started.
+◇ Test "Progress fires at every new word and more than four times a second" started.
+◇ Test "First sound does not wait for the whole phrase to synthesize" started.
+◇ Test "A German quote inside an English Draft does not stop the reading" started.
+◇ Test "Pause stops playback and progress events, resume continues the same reading" started.
+◇ Test "Pulling more frames than are left ends the reading with the last word first" started.
+◇ Test "Seek and speed while paused stay quiet until resume" started.
+◇ Test "Reading time limit clips generated audio and ends naturally" started.
+◇ Test "Starting twice at once keeps only the latest reading" started.
+◇ Test "Stopping twice is harmless and reports nothing more" started.
+◇ Test "A new reading stops the old synthesis, playback and events immediately" started.
+◇ Test "Engine words without timing get spread over the remaining audio" started.
+◇ Test "Every 10 ms of played audio shows the word being spoken while the engine is busy" started.
+◇ Test "Forty short Spanish lines are all read as Spanish" started.
+◇ Test "Whole texts in Japanese, Chinese and Thai are refused" started.
+◇ Test "Forty short English lines are all read as English" started.
+◇ Test "An unclear unsupported guess follows the surrounding text" started.
+◇ Test "A German, French or Japanese quote inside an article never stops the reading" started.
+◇ Test "A seek before the first chunk waits for audio and lands on it" started.
+◇ Test "A thousand random Draft edits never pause or change a Selection reading" started.
+◇ Test "Synthesis stays about sixty seconds ahead and resumes as audio plays" started.
+◇ Test "Addresses, names, numbers, URLs and foreign greetings are not refused" started.
+◇ Test "Settings load from the stored preference keys" started.
+◇ Test "Pausing and resuming a Draft reading without edits keeps the same task" started.
+◇ Test "Spanish is detected and German is refused with its code" started.
+◇ Test "Editing the Draft while paused then pressing Play starts a fresh reading" started.
+◇ Test "Clear German, French, Italian and Portuguese text is refused with its code" started.
+◇ Test "German draft preparation reports not available yet and leaves the Draft intact" started.
+◇ Test "Follow Along shows filtered text while the Draft keeps the original" started.
+◇ Test "Ranges account for surrogate pairs and removed soft hyphens" started.
+◇ Test "A short phrase inherits the previous language" started.
+◇ Test "Draft preparation keeps text, detects Spanish voice and uses default limits" started.
+◇ Test "Phrases carry exact source ranges and paragraph endings" started.
+◇ Test "Text is filtered and resolves language, voice and limits" started.
+◇ Test "Natural end clears the reading and failures show a message without touching the Draft" started.
+➜ Test "A 100,000-character passage starts sounding within 400 ms" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+◇ Test "Empty and whitespace-only text produce no phrases" started.
+◇ Test "German and other unsupported text shows not available yet and never starts the engine" started.
+◇ Test "Empty text reports a quiet message" started.
+◇ Test "Long sentences split into phrases of at most 280 characters" started.
+◇ Test "A filter that removes all text reports nothing to read and keeps the Draft" started.
+◇ Test "Explicit language and voice overrides are respected in the prepared request" started.
+➜ Test "Real-time reading with the system clock keeps the shown word within 100 ms" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+➜ Test "Real engine first scheduled audio meets loaded and unloaded limits" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+➜ Test "Real engine highlights a five-minute passage within 100 ms across seeks and speed changes" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+➜ Test "Real engine phrase joins have no clicks or unintended gaps" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+✔ Suite "Real reading engine" passed after 0.002 seconds.
+✔ Test "Phrases carry exact source ranges and paragraph endings" passed after 0.008 seconds.
+✔ Test "Ranges account for surrogate pairs and removed soft hyphens" passed after 0.009 seconds.
+✔ Test "Empty and whitespace-only text produce no phrases" passed after 0.009 seconds.
+✔ Test "Long sentences split into phrases of at most 280 characters" passed after 0.010 seconds.
+✔ Test "Whole texts in Japanese, Chinese and Thai are refused" passed after 0.016 seconds.
+✔ Test "A short phrase inherits the previous language" passed after 0.017 seconds.
+✔ Test "An unclear unsupported guess follows the surrounding text" passed after 0.020 seconds.
+✔ Test "Spanish is detected and German is refused with its code" passed after 0.023 seconds.
+✔ Test "Clear German, French, Italian and Portuguese text is refused with its code" passed after 0.026 seconds.
+✔ Test "Addresses, names, numbers, URLs and foreign greetings are not refused" passed after 0.027 seconds.
+✔ Test "Settings load from the stored preference keys" passed after 0.043 seconds.
+✔ Suite "Reading text and language" passed after 0.043 seconds.
+✔ Test "Text is filtered and resolves language, voice and limits" passed after 0.061 seconds.
+✔ Test "Forty short Spanish lines are all read as Spanish" passed after 0.063 seconds.
+✔ Test "Forty short English lines are all read as English" passed after 0.065 seconds.
+✔ Test "Draft preparation keeps text, detects Spanish voice and uses default limits" passed after 0.065 seconds.
+✔ Test "Empty text reports a quiet message" passed after 0.066 seconds.
+✔ Test "A filter that removes all text reports nothing to read and keeps the Draft" passed after 0.067 seconds.
+✔ Test "Explicit language and voice overrides are respected in the prepared request" passed after 0.066 seconds.
+✔ Test "German draft preparation reports not available yet and leaves the Draft intact" passed after 0.148 seconds.
+✔ Test "German and other unsupported text shows not available yet and never starts the engine" passed after 0.155 seconds.
+✔ Suite "Reading preparation" passed after 0.156 seconds.
+✔ Test "Stopping twice is harmless and reports nothing more" passed after 0.157 seconds.
+✔ Test "A thousand random Draft edits never pause or change a Selection reading" passed after 0.163 seconds.
+✔ Test "Follow Along shows filtered text while the Draft keeps the original" passed after 0.163 seconds.
+✔ Test "First sound does not wait for the whole phrase to synthesize" passed after 0.163 seconds.
+✔ Test "Start plays as soon as the first chunk arrives" passed after 0.163 seconds.
+✔ Test "Pulling more frames than are left ends the reading with the last word first" passed after 0.166 seconds.
+✔ Test "Speed changes act at once without synthesizing again" passed after 0.171 seconds.
+✔ Test "Stale or wrong-order commands and empty or unsupported starts are safe" passed after 0.174 seconds.
+✔ Test "A German, French or Japanese quote inside an article never stops the reading" passed after 0.175 seconds.
+✔ Suite "Reading language certainty" passed after 0.175 seconds.
+✔ Test "Changing the voice preference applies to the next reading, not the current one" passed after 0.177 seconds.
+✔ Test "Pausing and resuming a Draft reading without edits keeps the same task" passed after 0.196 seconds.
+✔ Test "Editing the Draft while paused then pressing Play starts a fresh reading" passed after 0.197 seconds.
+✔ Test "Seek and speed while paused stay quiet until resume" passed after 0.200 seconds.
+✔ Test "Paragraph pauses match the old natural and compressed tail lengths" passed after 0.201 seconds.
+✔ Test "Natural end emits final word progress and finished once" passed after 0.203 seconds.
+✔ Test "Pause stops playback and progress events, resume continues the same reading" passed after 0.205 seconds.
+✔ Test "Natural end clears the reading and failures show a message without touching the Draft" passed after 0.208 seconds.
+✔ Suite "Reading with the interaction store" passed after 0.209 seconds.
+✔ Test "Engine words without timing get spread over the remaining audio" passed after 0.210 seconds.
+✔ Test "Progress fires at every new word and more than four times a second" passed after 0.211 seconds.
+✔ Test "Partially timed last words fill the remaining phrase audio" passed after 0.211 seconds.
+✔ Test "A German quote inside an English Draft does not stop the reading" passed after 0.212 seconds.
+METRIC time_limit_produced=4 cancelled=true
+✔ Test "Starting twice at once keeps only the latest reading" passed after 0.226 seconds.
+✔ Test "Reading time limit clips generated audio and ends naturally" passed after 0.228 seconds.
+✔ Test "A seek before the first chunk waits for audio and lands on it" passed after 0.229 seconds.
+✔ Test "A new reading stops the old synthesis, playback and events immediately" passed after 0.293 seconds.
+✔ Test "Synthesis stays about sixty seconds ahead and resumes as audio plays" passed after 0.310 seconds.
+✔ Test "Preparation, stream, playback, append and seek failures fail once" passed after 0.331 seconds.
+✔ Test "Stopping while preparation, first chunk or ahead buffer is waiting stays silent" passed after 0.370 seconds.
+METRIC fake_delay_max_ms=31.33 samples=5611 compared=52 distinct=11
+✔ Test "Every 10 ms of played audio shows the word being spoken while the engine is busy" passed after 0.432 seconds.
+✔ Test "Seek within audio updates the highlight at once and seek beyond waits" passed after 0.679 seconds.
+✔ Suite "Reading coordinator playback" passed after 0.680 seconds.
+✔ Test run with 55 tests in 6 suites passed after 0.680 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Voice samples and catalog models" started.
+◇ Test hashing500MBKeepsPhysicalFootprintBelow60MBDelta() started.
+◇ Suite "Model library downloads and preparation" started.
+◇ Suite "Model library safety and removal" started.
+◇ Suite "Model library settings support" started.
+◇ Test modelLibraryPlaceholderIsReady() started.
+◇ Suite "Model library verification" started.
+◇ Test "Bundled voice samples exist as compressed m4a files and decode" started.
+◇ Suite "Model library review fixes" started.
+◇ Suite "Model library compilation and generation" started.
+◇ Suite "Model hash cache" started.
+◇ Suite "Model catalog" started.
+◇ Suite "Model download cancellation" started.
+◇ Test "Downloads pinned revisions visibly, prepares once and releases its URL session" started.
+◇ Suite "Model check memory audit" started.
+◇ Test "Hashes are reused until path, inode, size or time changes" started.
+◇ Test "Missing files and directories are rejected" started.
+◇ Test "Published sources are compiled once, published, recorded and reusable" started.
+◇ Test "Hashing runs off the main thread even when requested from the main actor" started.
+◇ Test "A later prepare in the same process only checks file identity" started.
+◇ Test "A download that ends before its continuation exists still resumes" started.
+✔ Test modelLibraryPlaceholderIsReady() passed after 0.001 seconds.
+◇ Test "Catalog lists published source files with explicit hash kinds" started.
+◇ Test "Fingerprint records path, device, inode, size and both time fields" started.
+◇ Test "Fresh hashes bypass the cache" started.
+◇ Test "Every unrelated Whisper, Kokoro v1.0 and receipt file keeps its hash" started.
+◇ Test "Crash between intent and final receipt recovers without help" started.
+◇ Test "Catalog entries exist in the saved Hugging Face lists" started.
+◇ Test "Fake model library satisfies the shared contract" started.
+◇ Test "Catalog maps published paths to local engine paths" started.
+◇ Test "Disk usage is reported per model and drops to zero after removal" started.
+◇ Test "Checking 500 MB of model files gives the memory back" started.
+✔ Test "Catalog entries exist in the saved Hugging Face lists" passed after 0.001 seconds.
+✔ Test "Missing files and directories are rejected" passed after 0.001 seconds.
+✔ Test "Catalog maps published paths to local engine paths" passed after 0.001 seconds.
+✔ Test "Fake model library satisfies the shared contract" passed after 0.001 seconds.
+✔ Test "Fingerprint records path, device, inode, size and both time fields" passed after 0.001 seconds.
+✔ Test "Fresh hashes bypass the cache" passed after 0.002 seconds.
+✔ Test "Hashing runs off the main thread even when requested from the main actor" passed after 0.002 seconds.
+✔ Test "Catalog lists published source files with explicit hash kinds" passed after 0.004 seconds.
+✔ Suite "Model catalog" passed after 0.004 seconds.
+✔ Test "Hashes are reused until path, inode, size or time changes" passed after 0.006 seconds.
+✔ Suite "Model hash cache" passed after 0.006 seconds.
+✔ Test "A download that ends before its continuation exists still resumes" passed after 0.009 seconds.
+◇ Test "A download that succeeds before its continuation exists delivers the byte count" started.
+✔ Test "Bundled voice samples exist as compressed m4a files and decode" passed after 0.013 seconds.
+➜ Test "Voice conversion matches the existing FluidAudio voice packs byte for byte" skipped: "AMAPOANI_SPEECH_MODELS is not set"
+➜ Test "Library downloads published sources, compiles, converts and all six voices speak" skipped: "AMAPOANI_SPEECH_MODELS is not set"
+➜ Test "Generate voice sample wavs for the script" skipped: "AMAPOANI_SPEECH_MODELS or AMAPOANI_VOICE_SAMPLE_OUTPUT is not set"
+✔ Suite "Voice samples and catalog models" passed after 0.013 seconds.
+✔ Test "A download that succeeds before its continuation exists delivers the byte count" passed after 0.003 seconds.
+◇ Test "One thousand cancels at random moments all end" started.
+✔ Test "Downloads pinned revisions visibly, prepares once and releases its URL session" passed after 0.058 seconds.
+◇ Test "Interrupted downloads resume with HTTP ranges" started.
+✔ Test "A later prepare in the same process only checks file identity" passed after 0.067 seconds.
+◇ Test "A new launch trusts an unchanged receipt, starts no worker and verifies later" started.
+✔ Test "Every unrelated Whisper, Kokoro v1.0 and receipt file keeps its hash" passed after 0.071 seconds.
+◇ Test "Removal only deletes files listed in our receipt" started.
+✔ Test "Disk usage is reported per model and drops to zero after removal" passed after 0.072 seconds.
+◇ Test "Search locations can change while the library runs" started.
+✔ Test "Published sources are compiled once, published, recorded and reusable" passed after 0.092 seconds.
+◇ Test "Failed compilation keeps sources and retries from them" started.
+✔ Test "A new launch trusts an unchanged receipt, starts no worker and verifies later" passed after 0.029 seconds.
+◇ Test "A damaged file with unchanged identity is reported by the background check" started.
+✔ Test "Removal only deletes files listed in our receipt" passed after 0.028 seconds.
+◇ Test "Removal deletes owned partial downloads and leaves foreign files alone" started.
+✔ Test "Interrupted downloads resume with HTTP ranges" passed after 0.062 seconds.
+◇ Test "Corrupt downloads are rejected and leave the working copy intact" started.
+✔ Test "Crash between intent and final receipt recovers without help" passed after 0.121 seconds.
+◇ Test "Crash during compile publish or derived generation recovers without recompiling" started.
+✔ Test "Failed compilation keeps sources and retries from them" passed after 0.045 seconds.
+◇ Test "Generated index files match FluidAudio's expected shape" started.
+✔ Test "Corrupt downloads are rejected and leave the working copy intact" passed after 0.019 seconds.
+◇ Test "Free space is checked before any network request" started.
+✔ Test "Free space is checked before any network request" passed after 0.001 seconds.
+◇ Test "Existing local and Hugging Face files are copied read-only" started.
+✔ Test "A damaged file with unchanged identity is reported by the background check" passed after 0.048 seconds.
+◇ Test "A changed file takes the full way again" started.
+✔ Test "Removal deletes owned partial downloads and leaves foreign files alone" passed after 0.056 seconds.
+◇ Test "Default configuration points at the shared folder and caches" started.
+✔ Test "Default configuration points at the shared folder and caches" passed after 0.001 seconds.
+◇ Test "A foreign file at a catalog path is never overwritten or removed" started.
+✔ Test "A foreign file at a catalog path is never overwritten or removed" passed after 0.003 seconds.
+◇ Test "A malformed or path-escaping receipt never deletes anything" started.
+✔ Test "Existing local and Hugging Face files are copied read-only" passed after 0.027 seconds.
+◇ Test "Preparation reruns after a system update and is skipped otherwise" started.
+✔ Test "A malformed or path-escaping receipt never deletes anything" passed after 0.017 seconds.
+◇ Test "A receipt entry that names a directory is refused before deleting anything" started.
+✔ Test "A changed file takes the full way again" passed after 0.038 seconds.
+◇ Test "Another macOS build takes the full way again" started.
+✔ Test "Preparation reruns after a system update and is skipped otherwise" passed after 0.018 seconds.
+◇ Test "One capability is ready while the other is still preparing" started.
+✔ Test "A receipt entry that names a directory is refused before deleting anything" passed after 0.018 seconds.
+◇ Test "A symlinked model folder is refused without touching its target" started.
+✔ Test "Generated index files match FluidAudio's expected shape" passed after 0.059 seconds.
+◇ Test "A user folder's compiled bundle is never adopted" started.
+✔ Test "A symlinked model folder is refused without touching its target" passed after 0.001 seconds.
+✔ Suite "Model library safety and removal" passed after 0.199 seconds.
+✔ Test "A user folder's compiled bundle is never adopted" passed after 0.012 seconds.
+◇ Test "A local compiled bundle whose weights differ from the pinned files is not adopted" started.
+✔ Test "Another macOS build takes the full way again" passed after 0.030 seconds.
+◇ Test "An empty compiled bundle names the bundle and what is missing" started.
+✔ Test "One capability is ready while the other is still preparing" passed after 0.032 seconds.
+◇ Test "Concurrent prepare calls share one download and one preparation" started.
+✔ Test "A local compiled bundle whose weights differ from the pinned files is not adopted" passed after 0.012 seconds.
+◇ Test "A system update recompiles from sources instead of adopting a local bundle" started.
+✔ Test "An empty compiled bundle names the bundle and what is missing" passed after 0.027 seconds.
+✔ Suite "Model library verification" passed after 0.242 seconds.
+✔ Test hashing500MBKeepsPhysicalFootprintBelow60MBDelta() passed after 0.256 seconds.
+✔ Test "A system update recompiles from sources instead of adopting a local bundle" passed after 0.057 seconds.
+◇ Test "A system update recompiles only when loading fails" started.
+✔ Test "Crash during compile publish or derived generation recovers without recompiling" passed after 0.183 seconds.
+◇ Test "Symlinks below our root are refused before writing" started.
+✔ Test "Symlinks below our root are refused before writing" passed after 0.003 seconds.
+◇ Test "Catalog covers required Kokoro entries for macOS 15, 26 and 27 exactly" started.
+✔ Test "Catalog covers required Kokoro entries for macOS 15, 26 and 27 exactly" passed after 0.001 seconds.
+◇ Test "A major version change adds missing files and reports it" started.
+✔ Test "A major version change adds missing files and reports it" passed after 0.001 seconds.
+◇ Test "Two library instances serialise through a capability lock" started.
+✔ Test "A system update recompiles only when loading fails" passed after 0.050 seconds.
+◇ Test "A converted voice pack on disk satisfies a missing published voice JSON" started.
+✔ Test "A converted voice pack on disk satisfies a missing published voice JSON" passed after 0.001 seconds.
+✔ Suite "Model library compilation and generation" passed after 0.331 seconds.
+✔ Test "Concurrent prepare calls share one download and one preparation" passed after 0.131 seconds.
+◇ Test "Cancellation during download keeps partial bytes for resume" started.
+✔ Test "Cancellation during download keeps partial bytes for resume" passed after 0.027 seconds.
+◇ Test "Failure halfway keeps installed files and retry skips them" started.
+✔ Test "Two library instances serialise through a capability lock" passed after 0.136 seconds.
+◇ Test "Voice rows convert to exact bytes and match FluidAudio's loader" started.
+✔ Test "Voice rows convert to exact bytes and match FluidAudio's loader" passed after 0.048 seconds.
+◇ Test "Converted voice JSON is deleted after success and output matches fixed bytes" started.
+✔ Test "Converted voice JSON is deleted after success and output matches fixed bytes" passed after 0.052 seconds.
+◇ Test "HTTP 416 drops the partial and retries once from zero" started.
+✔ Test "HTTP 416 drops the partial and retries once from zero" passed after 0.047 seconds.
+◇ Test "Retry-After is honoured with a limit for 429 and 5xx" started.
+✔ Test "Retry-After is honoured with a limit for 429 and 5xx" passed after 0.047 seconds.
+◇ Test "Not found, disk full, no connection and unexpected page have different reasons" started.
+✔ Test "Not found, disk full, no connection and unexpected page have different reasons" passed after 0.025 seconds.
+◇ Test "Own staging leftovers are cleaned on prepare and remove while partials resume" started.
+✔ Test "Own staging leftovers are cleaned on prepare and remove while partials resume" passed after 0.048 seconds.
+◇ Test "Generated index files decode with FluidAudio's decoder" started.
+✔ Test "Generated index files decode with FluidAudio's decoder" passed after 0.033 seconds.
+✔ Suite "Model library review fixes" passed after 0.749 seconds.
+✔ Test "Checking 500 MB of model files gives the memory back" passed after 1.060 seconds.
+✔ Suite "Model check memory audit" passed after 1.061 seconds.
+✔ Test "Search locations can change while the library runs" passed after 2.046 seconds.
+✔ Suite "Model library settings support" passed after 2.119 seconds.
+✔ Test "Failure halfway keeps installed files and retry skips them" passed after 2.034 seconds.
+◇ Test "Cancelling a waiter stops only that waiter; the other still finishes" started.
+✔ Test "Cancelling a waiter stops only that waiter; the other still finishes" passed after 0.107 seconds.
+◇ Test "Cancelling the first waiter keeps the operation for the second" started.
+✔ Test "Cancelling the first waiter keeps the operation for the second" passed after 0.107 seconds.
+◇ Test "Cancelling the last waiter during preparation leaves a retryable failure" started.
+✔ Test "Cancelling the last waiter during preparation leaves a retryable failure" passed after 0.043 seconds.
+◇ Test "Removing during preparation is refused, then works in order" started.
+✔ Test "Removing during preparation is refused, then works in order" passed after 0.031 seconds.
+◇ Test "An already cancelled prepare does not start work" started.
+✔ Test "An already cancelled prepare does not start work" passed after 0.014 seconds.
+◇ Test "Preparation errors become actionable failed states" started.
+✔ Test "Preparation errors become actionable failed states" passed after 0.014 seconds.
+✔ Suite "Model library downloads and preparation" passed after 2.733 seconds.
+✔ Test "One thousand cancels at random moments all end" passed after 4.899 seconds.
+✔ Suite "Model download cancellation" passed after 4.913 seconds.
+✔ Test run with 72 tests in 11 suites passed after 4.913 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Test silenceWhileRecordingNeverCutsOrCallsEngine() started.
+◇ Test silentRecordingEndsQuietlyWithoutEngine() started.
+◇ Test finalWordsAfterTheComparedPartAreFree() started.
+◇ Test retryCalledTwiceAtOnceRunsOneAttempt() started.
+◇ Test retrySendsOnlyUncommittedAudioSoNothingIsDoubled() started.
+➜ Test "Real engine live English text stays within ten percent of the final text of its range" skipped: "AMAPOANI_SPEECH_MODELS and bake-off clips are required"
+◇ Test resetRejectsStaleCaptureCallbacks() started.
+◇ Test previewWorkNeverDelaysFinalText() started.
+◇ Test quietSpeechIsSentToEngineWithoutEnergyThreshold() started.
+◇ Test aFinalWordMissingAtTheEndStillCounts() started.
+◇ Test cancelDoesNotWaitForDestination() started.
+◇ Test inputDisappearingDuringRecordingHasClearMessage() started.
+◇ Test destinationIsReportedWhenItArrivesDuringRecording() started.
+◇ Test stalePreviewResultIsIgnoredAfterCutAndFinish() started.
+◇ Test finishWithoutAnswerGoesToDraftAfterOneSecond() started.
+◇ Test destinationCaptureRefusalsStillRecordIntoDraft() started.
+◇ Test pauseDuringSilentRetryCommitsWhenItReturns() started.
+◇ Test oneWrongWordCounts() started.
+◇ Test lostAudioHasClearMessageAndKeepsRecordingForRetry() started.
+◇ Test missingMicrophoneHasClearMessage() started.
+◇ Test compactDictationDeliversToVerifiedDestination() started.
+◇ Test segmentFailureRetriesSilentlyWhileRecording() started.
+➜ Test "Real engine segmented transcription matches the whole recording without lost or doubled words" skipped: "AMAPOANI_SPEECH_MODELS and bake-off clips are required"
+◇ Test previewsOnlyRunForExpandedDictation() started.
+◇ Test missingMicrophonePermissionHasClearMessage() started.
+◇ Test forcedCutNearTwentySecondsStays() started.
+◇ Test serviceRequestAndDuplicateDeliveryDuringDeliveryAreRefused() started.
+◇ Test expandedDictationCommitsAtQuietestPointNearTwentySeconds() started.
+◇ Test secondDictationIgnoresTheHangingOldCapture() started.
+◇ Test pauseAndResumeMidRecordingContinuesSameAudio() started.
+➜ Test "Real engine stop to delivered text stays under 500 ms for a 10 second recording" skipped: "AMAPOANI_SPEECH_MODELS and bake-off clips are required"
+◇ Test repairKeepsFirstTextWhenSecondIsStillForeign() started.
+◇ Test twoFailedPreviewsInARowDoNotStopLaterPreviews() started.
+◇ Test aMiddleGapIsNotHiddenByTheFreeEnd() started.
+➜ Test "Real engine live Spanish text stays within ten percent of the final text of its range" skipped: "AMAPOANI_SPEECH_MODELS and bake-off clips are required"
+◇ Test repairKeepsFirstTextWhenSecondIsEmpty() started.
+◇ Test hungDeliveryEndsAndKeepsTheWordsInTheDraft() started.
+◇ Test elapsedEventsTrackRecordedAudioTime() started.
+◇ Test finishWhilePreparingEndsQuietlyWithoutRecording() started.
+◇ Test destinationIsCheckedAgainBeforeDelivery() started.
+◇ Test userEditsSurviveOneThousandRandomEditAndSegmentInterleavings() started.
+◇ Test cancelWhileFinishingStopsWorkAndKeepsRecognisedText() started.
+➜ Test "Real engine shows words within one and a quarter seconds of speech in English and Spanish" skipped: "AMAPOANI_SPEECH_MODELS and bake-off clips are required"
+◇ Test recordingStartsWhileDestinationIsSlow(delay:) started.
+◇ Test timeLimitOnSilenceReportsNoSpeech() started.
+◇ Test wrongTaskIDsAndWrongOrderCallsAreIgnored() started.
+◇ Test cancelWhileRecordingDiscardsAudioAndStopsWork() started.
+◇ Test spanishAndGermanTextIsNotRepaired() started.
+◇ Test recordingStartsWhileDestinationHangs() started.
+◇ Test previewCoalescesToNewestAudioWhileOneIsRunning() started.
+◇ Test shortForeignTextIsNotRepaired() started.
+◇ Test cancelDuringSilentRetryEmitsNothing() started.
+◇ Test languageProviderSelectsSpanishRequest() started.
+◇ Test cancelWhileWaitingForPermissionStartsNothing() started.
+◇ Test engineFailureDuringSegmentWhileRecordingKeepsAudio() started.
+◇ Test expandedPreviewShowsAndPauseCommitsASegment() started.
+◇ Test englishTextIsNotRepaired() started.
+◇ Test previewIsNeverRepaired() started.
+◇ Test compactDictationWithoutDestinationOpensDraft() started.
+◇ Test shortRecordingUnderPointThreeSecondsEndsQuietly() started.
+◇ Test repairDoesNotUseTheSilentRetry() started.
+◇ Test repairKeepsFirstTextWhenSecondFails() started.
+◇ Test microphoneDeviceFailureHasClearMessage() started.
+◇ Test secondEngineFailureKeepsRecordingForRetryAndDiscard() started.
+➜ Test "Quiet bake-off clips are measured with and without amplification per peak group" skipped: "AMAPOANI bake-off models are required"
+➜ Test "Very quiet bake-off clips are measured with and without the foreign-text repair" skipped: "AMAPOANI bake-off models are required"
+◇ Test deliveryOutcomeMappingPreservesClearMessages() started.
+◇ Test collapseDuringSilentRetryKeepsTextOnce() started.
+◇ Test destinationCapturePermissionMissingStillRecordsIntoDraft() started.
+◇ Test engineFillersPunctuationAndSpacingArePreserved() started.
+◇ Test textLimitEndsRecordingNormallyAndKeepsText() started.
+◇ Test cancelWhileDestinationHangsEmitsNothing() started.
+◇ Test pauseCutWaitsDeepInsideThePause() started.
+◇ Test startCalledTwiceAtOnceRefusesSecondTask() started.
+◇ Test foreignCheckIsFast() started.
+◇ Test destinationCallStartsBeforePermissionPrompt() started.
+◇ Test compactDictationDeliveryFailureKeepsTextInDraft() started.
+◇ Test decayingWordTailIsNotCutOnItsFirstQuietFrame() started.
+◇ Test retryFailureAfterFinishAddsNoExtraAttempts() started.
+◇ Test oneWordMissingInTheMiddleCounts() started.
+◇ Test identicalWordListsHaveNoDifference() started.
+◇ Test finishCalledTwiceAtOnceRunsOneTranscription() started.
+◇ Test cancelDuringRepairEmitsNothing() started.
+◇ Test cancelWhileDeliveringStopsWorkAndKeepsText() started.
+◇ Test pauseWhilePreparingStartsPausedThenResumes() started.
+◇ Test emptyFinalTextCountsEveryComparedWord() started.
+◇ Test finishDuringSilentRetryKeepsTextOnce() started.
+◇ Test segmentForeignTextIsRepaired() started.
+◇ Test finishAfterAnswerDeliversNormally() started.
+◇ Test engineFailureRetriesOnceByItself() started.
+◇ Test finalForeignTextIsRepaired() started.
+◇ Test timeLimitDuringSilentRetryKeepsTextOnce() started.
+◇ Test finishBeforeAnswerDeliversWhenItArrivesWithinOneSecond() started.
+◇ Test discardAfterFailureClearsKeptRecording() started.
+◇ Test case passing 1 argument delay → 400000000 to recordingStartsWhileDestinationIsSlow(delay:) started.
+◇ Test case passing 1 argument delay → 3000000000 to recordingStartsWhileDestinationIsSlow(delay:) started.
+✔ Test aFinalWordMissingAtTheEndStillCounts() passed after 0.001 seconds.
+✔ Test oneWrongWordCounts() passed after 0.001 seconds.
+✔ Test finalWordsAfterTheComparedPartAreFree() passed after 0.001 seconds.
+✔ Test aMiddleGapIsNotHiddenByTheFreeEnd() passed after 0.001 seconds.
+✔ Test identicalWordListsHaveNoDifference() passed after 0.001 seconds.
+◇ Test laterSegmentsWaitForTheSilentRetry() started.
+✔ Test oneWordMissingInTheMiddleCounts() passed after 0.001 seconds.
+✔ Test emptyFinalTextCountsEveryComparedWord() passed after 0.001 seconds.
+CUTS [20800] of 48000
+✔ Test decayingWordTailIsNotCutOnItsFirstQuietFrame() passed after 0.002 seconds.
+CUTS [20800] of 64000
+✔ Test pauseCutWaitsDeepInsideThePause() passed after 0.003 seconds.
+CUTS [304160] of 320000
+✔ Test forcedCutNearTwentySecondsStays() passed after 0.012 seconds.
+METRIC foreign_check_median_ms=1.011
+✔ Test foreignCheckIsFast() passed after 0.107 seconds.
+✔ Test finishWhilePreparingEndsQuietlyWithoutRecording() passed after 0.107 seconds.
+✔ Test missingMicrophonePermissionHasClearMessage() passed after 0.111 seconds.
+✔ Test missingMicrophoneHasClearMessage() passed after 0.112 seconds.
+✔ Test microphoneDeviceFailureHasClearMessage() passed after 0.114 seconds.
+✔ Test destinationCallStartsBeforePermissionPrompt() passed after 0.183 seconds.
+✔ Test shortRecordingUnderPointThreeSecondsEndsQuietly() passed after 0.184 seconds.
+✔ Test elapsedEventsTrackRecordedAudioTime() passed after 0.186 seconds.
+✔ Test cancelDoesNotWaitForDestination() passed after 0.187 seconds.
+✔ Test cancelWhileRecordingDiscardsAudioAndStopsWork() passed after 0.208 seconds.
+✔ Test silentRecordingEndsQuietlyWithoutEngine() passed after 0.211 seconds.
+✔ Test quietSpeechIsSentToEngineWithoutEnergyThreshold() passed after 0.212 seconds.
+✔ Test timeLimitOnSilenceReportsNoSpeech() passed after 0.212 seconds.
+✔ Test languageProviderSelectsSpanishRequest() passed after 0.212 seconds.
+✔ Test inputDisappearingDuringRecordingHasClearMessage() passed after 0.212 seconds.
+✔ Test engineFillersPunctuationAndSpacingArePreserved() passed after 0.211 seconds.
+✔ Test lostAudioHasClearMessageAndKeepsRecordingForRetry() passed after 0.215 seconds.
+✔ Test secondDictationIgnoresTheHangingOldCapture() passed after 0.217 seconds.
+✔ Test pauseAndResumeMidRecordingContinuesSameAudio() passed after 0.217 seconds.
+✔ Test compactDictationWithoutDestinationOpensDraft() passed after 0.218 seconds.
+✔ Test textLimitEndsRecordingNormallyAndKeepsText() passed after 0.218 seconds.
+✔ Test destinationCapturePermissionMissingStillRecordsIntoDraft() passed after 0.223 seconds.
+✔ Test pauseWhilePreparingStartsPausedThenResumes() passed after 0.223 seconds.
+✔ Test finalForeignTextIsRepaired() passed after 0.237 seconds.
+✔ Test discardAfterFailureClearsKeptRecording() passed after 0.240 seconds.
+✔ Test shortForeignTextIsNotRepaired() passed after 0.241 seconds.
+✔ Test destinationIsReportedWhenItArrivesDuringRecording() passed after 0.242 seconds.
+✔ Test englishTextIsNotRepaired() passed after 0.241 seconds.
+✔ Test previewIsNeverRepaired() passed after 0.241 seconds.
+✔ Test repairKeepsFirstTextWhenSecondFails() passed after 0.242 seconds.
+✔ Test repairKeepsFirstTextWhenSecondIsEmpty() passed after 0.243 seconds.
+✔ Test cancelWhileDestinationHangsEmitsNothing() passed after 0.242 seconds.
+✔ Test repairKeepsFirstTextWhenSecondIsStillForeign() passed after 0.246 seconds.
+✔ Test expandedPreviewShowsAndPauseCommitsASegment() passed after 0.247 seconds.
+✔ Test expandedDictationCommitsAtQuietestPointNearTwentySeconds() passed after 0.248 seconds.
+✔ Test segmentForeignTextIsRepaired() passed after 0.250 seconds.
+✔ Test destinationIsCheckedAgainBeforeDelivery() passed after 0.250 seconds.
+✔ Test engineFailureDuringSegmentWhileRecordingKeepsAudio() passed after 0.252 seconds.
+✔ Test engineFailureRetriesOnceByItself() passed after 0.253 seconds.
+✔ Test segmentFailureRetriesSilentlyWhileRecording() passed after 0.254 seconds.
+✔ Test previewsOnlyRunForExpandedDictation() passed after 0.256 seconds.
+✔ Test secondEngineFailureKeepsRecordingForRetryAndDiscard() passed after 0.256 seconds.
+✔ Test compactDictationDeliveryFailureKeepsTextInDraft() passed after 0.257 seconds.
+✔ Test repairDoesNotUseTheSilentRetry() passed after 0.257 seconds.
+✔ Test silenceWhileRecordingNeverCutsOrCallsEngine() passed after 0.259 seconds.
+✔ Test retrySendsOnlyUncommittedAudioSoNothingIsDoubled() passed after 0.260 seconds.
+✔ Test spanishAndGermanTextIsNotRepaired() passed after 0.260 seconds.
+✔ Test wrongTaskIDsAndWrongOrderCallsAreIgnored() passed after 0.260 seconds.
+✔ Test compactDictationDeliversToVerifiedDestination() passed after 0.260 seconds.
+✔ Test resetRejectsStaleCaptureCallbacks() passed after 0.264 seconds.
+✔ Test destinationCaptureRefusalsStillRecordIntoDraft() passed after 0.265 seconds.
+✔ Test startCalledTwiceAtOnceRefusesSecondTask() passed after 0.274 seconds.
+METRIC hangs_first_frame_ms=0.1 baseline_ms=13.7 load=4.50
+METRIC slow_first_frame_ms=0.1 baseline_ms=13.8 load=4.50
+✔ Test recordingStartsWhileDestinationHangs() passed after 0.278 seconds.
+METRIC slow_first_frame_ms=0.1 baseline_ms=13.7 load=4.50
+✔ Test recordingStartsWhileDestinationIsSlow(delay:) with 2 test cases passed after 0.278 seconds.
+✔ Test finishAfterAnswerDeliversNormally() passed after 0.280 seconds.
+✔ Test finishCalledTwiceAtOnceRunsOneTranscription() passed after 0.288 seconds.
+✔ Test twoFailedPreviewsInARowDoNotStopLaterPreviews() passed after 0.309 seconds.
+✔ Test deliveryOutcomeMappingPreservesClearMessages() passed after 0.330 seconds.
+✔ Test previewWorkNeverDelaysFinalText() passed after 0.355 seconds.
+✔ Test retryCalledTwiceAtOnceRunsOneAttempt() passed after 0.372 seconds.
+✔ Test pauseDuringSilentRetryCommitsWhenItReturns() passed after 0.375 seconds.
+✔ Test laterSegmentsWaitForTheSilentRetry() passed after 0.430 seconds.
+✔ Test hungDeliveryEndsAndKeepsTheWordsInTheDraft() passed after 0.448 seconds.
+✔ Test cancelWhileWaitingForPermissionStartsNothing() passed after 0.469 seconds.
+✔ Test collapseDuringSilentRetryKeepsTextOnce() passed after 0.478 seconds.
+✔ Test serviceRequestAndDuplicateDeliveryDuringDeliveryAreRefused() passed after 0.505 seconds.
+✔ Test cancelWhileDeliveringStopsWorkAndKeepsText() passed after 0.555 seconds.
+✔ Test timeLimitDuringSilentRetryKeepsTextOnce() passed after 0.555 seconds.
+✔ Test retryFailureAfterFinishAddsNoExtraAttempts() passed after 0.555 seconds.
+✔ Test finishBeforeAnswerDeliversWhenItArrivesWithinOneSecond() passed after 0.592 seconds.
+✔ Test cancelDuringSilentRetryEmitsNothing() passed after 0.592 seconds.
+✔ Test cancelDuringRepairEmitsNothing() passed after 0.592 seconds.
+✔ Test finishDuringSilentRetryKeepsTextOnce() passed after 0.604 seconds.
+✔ Test cancelWhileFinishingStopsWorkAndKeepsRecognisedText() passed after 0.648 seconds.
+✔ Test stalePreviewResultIsIgnoredAfterCutAndFinish() passed after 0.660 seconds.
+✔ Test userEditsSurviveOneThousandRandomEditAndSegmentInterleavings() passed after 1.125 seconds.
+✔ Test finishWithoutAnswerGoesToDraftAfterOneSecond() passed after 1.245 seconds.
+✔ Test previewCoalescesToNewestAudioWhileOneIsRunning() passed after 1.472 seconds.
+✔ Test run with 95 tests in 0 suites passed after 1.472 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Escape after stop audit" started.
+◇ Test spaceAndReturnWorkUnlessEditingText() started.
+◇ Test snapshotRendersAllStatesAndPhasesAtTwoXInLightAndDark() started.
+◇ Test updateIsIdempotentAndChangesOnlyWhatDiffers() started.
+◇ Test commandAndControlVPasteInEveryStateThatTakesTheKeyboard() started.
+◇ Suite "Keyboard release audit" started.
+◇ Test lateStoreEchoDoesNotEraseNewerTyping() started.
+◇ Test followAlongDimsUnspokenWordsAndAdvancesSpokenPrefix() started.
+◇ Test scrubberFailurePathsAndAccessibility() started.
+◇ Test capsuleScreenshotScriptIsPresentAndExecutable() started.
+◇ Test followAlongWordStepsStayUnderFourMillisecondsOnLongPassage() started.
+◇ Test colorConvertsToNSColorAndBack() started.
+◇ Test snapshotBackgroundMatchesLightAndDarkColors() started.
+◇ Test placementFollowsAllSixPositionSettings() started.
+◇ Test followAlongStartsAtCurrentParagraphWithoutEmptyLine() started.
+◇ Test followAlongScrollKeepsInsetsAndWholeLines() started.
+◇ Test capsulePanelReleaseKeyboardDoesNotCrashAndPreservesFocusPolicy() started.
+◇ Test everyMainSwiftMessageShowsAllGlyphsInEveryState() started.
+◇ Test previewInMiddleMovesFollowingTextInDrawingAndMapsClicks() started.
+◇ Test panelNeverTakesFocusInIdleOrCompactAndOnlyForInlineEditing() started.
+◇ Test placementReturnsToOldXAfterCollapseAtEdges() started.
+◇ Test undoRedoAndPasteGoToTheStore() started.
+◇ Test positionControllerDragsClampsAndSurvivesDisplayRemoval() started.
+◇ Test selectionReadingShowsDraftForNotesAndKeepsReadingControls() started.
+◇ Test programmaticUpdatesAndWrongDelegateObjectsEmitNothing() started.
+◇ Test expandedTextAreaGrowsFrom72To108ThenScrolls() started.
+◇ Test barKeepsItsPlaceOnTwoScreensAtEveryEdgeAndInBothDirections() started.
+◇ Test viewHandlesKeyWithoutStateAndIgnoresDisabledActions() started.
+◇ Test compactStatesWithEmptyDraftDoNothing() started.
+◇ Test storedSettingChoosesTheDirection() started.
+◇ Test buttonRedrawIsRequestedWhenDrawingChanges() started.
+◇ Test increaseContrastStrengthensColorsAndMutedText() started.
+◇ Test menuFailurePathsAreSafe() started.
+◇ Test progressBarStaysInsideRoundedShapeAndWholeWidthSeeks() started.
+◇ Test reduceMotionDisablesTransitions() started.
+◇ Test messageCardWidensUpTo360BalancedAndStaysOnScreen() started.
+◇ Test expandedDictationAutoGrowsBetweenMinAndMax() started.
+◇ Test snapshotHugeTextStaysBoundedAndViewHandlesIt() started.
+◇ Test dividerDoesNotBreakEdgeMarksOrDictationStripe() started.
+◇ Test expandsUpwardWhenNoRoomAboveUsesOtherDirectionAndReturns() started.
+◇ Test everyVisibleControlEmitsItsAction() started.
+◇ Test lateEchoAndCompositionKeepMarkedText() started.
+◇ Test longestAppMessagesAreReadableInFullUpToThreeLines() started.
+◇ Test buttonPressIsIgnoredWhenDisabledAndCanBeCalledTwice() started.
+◇ Test inactiveControlsDoNotEmitActions() started.
+◇ Test updateHandlesWrongOrderAndReentrantCalls() started.
+◇ Test contractTypesAreAvailable() started.
+◇ Test invalidRangesAreClampedAndEmptyDraftShowsPlaceholder() started.
+◇ Test allFiveStatesMatchSpecifiedSizes() started.
+◇ Test staysOnScreenForEveryEdgeScaleAndTinyDisplay() started.
+◇ Test contextMenuContentsComeAsDataAndEmitActions() started.
+◇ Test actionLettersFollowTheSharedShortcutModifier() started.
+◇ Test noRoomUsesTheOtherDirection() started.
+◇ Test previewTextIsDrawnOutsideStorageAndTypingSendsOnlyDraft() started.
+◇ Test timerFormattingMatchesPrototype() started.
+◇ Test typingKeepsCursorAndScrollAndProtectsMarkedText() started.
+◇ Test storeSegmentsBetweenKeystrokesWinOverOlderEchoes() started.
+◇ Test followAlongScrollsToSpokenWordUnlessUserScrolledInLastThreeSeconds() started.
+◇ Test compactStatesWithDraftRouteCopyClearUndoAndRedo() started.
+◇ Test phaseLabelsAndMessageLineAreQuietAndVisible() started.
+◇ Test keyboardRoutesExistForEveryControlAndMapToActions() started.
+◇ Test everyControlHasVoiceOverNameLogicalOrderAndKeyViewLoop() started.
+◇ Test readingSourceAndFollowAlongDraftMenuActions() started.
+◇ Test placementFailurePathsReturnNil() started.
+◇ Test preferredDownwardGrowsBelowTheBarWithoutMovingIt() started.
+◇ Test scrubberFreeBottomEdgeAndButtonsWinHitTesting() started.
+◇ Test controlVInTheTextBoxPastesWithoutStealingPlainTyping() started.
+◇ Test panelForwardsActionsAndKeepsShadowFrameWhenHidden() started.
+◇ Test removedDisplayFallsBackToRemainingScreen() started.
+◇ Test editingDraftDuringSelectionReadingOnlyEmitsDraftActions() started.
+◇ Test placementControllerWithoutScreensReturnsNil() started.
+◇ Test bottomEdgeDoesNotMoveOnExpandAndCollapse() started.
+◇ Test snapshotWriteSucceedsAndFailuresLeaveNoPartialFile() started.
+◇ Test messageLineAddsHeightQuietly() started.
+◇ Test expandedCardContentStaysInsideRoundedShapeAtEveryCorner() started.
+◇ Test paletteMatchesPrototypeTokensInLightAndDark() started.
+◇ Test compactKeysFollowOptionSharedModifier() started.
+◇ Test "Escape while recording still discards" started.
+◇ Test "Releasing the keyboard on a hidden panel leaves it hidden and able to focus" started.
+◇ Test "Escape while delivering keeps the delivery" started.
+◇ Test "Escape on a failed recording still discards it" started.
+✔ Test expandedDictationAutoGrowsBetweenMinAndMax() passed after 0.001 seconds.
+✔ Test expandsUpwardWhenNoRoomAboveUsesOtherDirectionAndReturns() passed after 0.001 seconds.
+✔ Test placementFailurePathsReturnNil() passed after 0.001 seconds.
+✔ Test colorConvertsToNSColorAndBack() passed after 0.001 seconds.
+◇ Test "Escape after Stop keeps the finishing words" started.
+✔ Test paletteMatchesPrototypeTokensInLightAndDark() passed after 0.001 seconds.
+✔ Test increaseContrastStrengthensColorsAndMutedText() passed after 0.001 seconds.
+✔ Test bottomEdgeDoesNotMoveOnExpandAndCollapse() passed after 0.001 seconds.
+✔ Test placementFollowsAllSixPositionSettings() passed after 0.001 seconds.
+✔ Test removedDisplayFallsBackToRemainingScreen() passed after 0.001 seconds.
+✔ Test reduceMotionDisablesTransitions() passed after 0.002 seconds.
+✔ Test allFiveStatesMatchSpecifiedSizes() passed after 0.004 seconds.
+✔ Test staysOnScreenForEveryEdgeScaleAndTinyDisplay() passed after 0.004 seconds.
+✔ Test messageLineAddsHeightQuietly() passed after 0.031 seconds.
+✔ Test longestAppMessagesAreReadableInFullUpToThreeLines() passed after 0.037 seconds.
+✔ Test spaceAndReturnWorkUnlessEditingText() passed after 0.040 seconds.
+✔ Test updateIsIdempotentAndChangesOnlyWhatDiffers() passed after 0.075 seconds.
+✔ Test scrubberFailurePathsAndAccessibility() passed after 0.076 seconds.
+✔ Test lateStoreEchoDoesNotEraseNewerTyping() passed after 0.079 seconds.
+✔ Test capsuleScreenshotScriptIsPresentAndExecutable() passed after 0.081 seconds.
+✔ Test snapshotRendersAllStatesAndPhasesAtTwoXInLightAndDark() passed after 0.360 seconds.
+✔ Test commandAndControlVPasteInEveryStateThatTakesTheKeyboard() passed after 0.382 seconds.
+✔ Test followAlongWordStepsStayUnderFourMillisecondsOnLongPassage() passed after 0.402 seconds.
+✔ Test followAlongDimsUnspokenWordsAndAdvancesSpokenPrefix() passed after 0.405 seconds.
+✔ Test snapshotBackgroundMatchesLightAndDarkColors() passed after 0.409 seconds.
+✔ Test everyMainSwiftMessageShowsAllGlyphsInEveryState() passed after 0.596 seconds.
+✔ Test followAlongStartsAtCurrentParagraphWithoutEmptyLine() passed after 0.689 seconds.
+✔ Test followAlongScrollKeepsInsetsAndWholeLines() passed after 0.696 seconds.
+✔ Test capsulePanelReleaseKeyboardDoesNotCrashAndPreservesFocusPolicy() passed after 0.699 seconds.
+✔ Test undoRedoAndPasteGoToTheStore() passed after 0.701 seconds.
+✔ Test programmaticUpdatesAndWrongDelegateObjectsEmitNothing() passed after 0.704 seconds.
+✔ Test expandedTextAreaGrowsFrom72To108ThenScrolls() passed after 0.707 seconds.
+✔ Test barKeepsItsPlaceOnTwoScreensAtEveryEdgeAndInBothDirections() passed after 0.707 seconds.
+✔ Test viewHandlesKeyWithoutStateAndIgnoresDisabledActions() passed after 0.709 seconds.
+✔ Test panelNeverTakesFocusInIdleOrCompactAndOnlyForInlineEditing() passed after 0.718 seconds.
+✔ Test storedSettingChoosesTheDirection() passed after 0.720 seconds.
+✔ Test menuFailurePathsAreSafe() passed after 0.720 seconds.
+✔ Test progressBarStaysInsideRoundedShapeAndWholeWidthSeeks() passed after 0.773 seconds.
+✔ Test placementReturnsToOldXAfterCollapseAtEdges() passed after 0.777 seconds.
+✔ Test selectionReadingShowsDraftForNotesAndKeepsReadingControls() passed after 0.779 seconds.
+✔ Test positionControllerDragsClampsAndSurvivesDisplayRemoval() passed after 0.780 seconds.
+✔ Test snapshotHugeTextStaysBoundedAndViewHandlesIt() passed after 0.809 seconds.
+✔ Test buttonRedrawIsRequestedWhenDrawingChanges() passed after 0.810 seconds.
+✔ Test compactStatesWithEmptyDraftDoNothing() passed after 0.811 seconds.
+✔ Test everyVisibleControlEmitsItsAction() passed after 0.822 seconds.
+✔ Test lateEchoAndCompositionKeepMarkedText() passed after 0.832 seconds.
+✔ Test inactiveControlsDoNotEmitActions() passed after 0.835 seconds.
+✔ Test buttonPressIsIgnoredWhenDisabledAndCanBeCalledTwice() passed after 0.836 seconds.
+✔ Test previewInMiddleMovesFollowingTextInDrawingAndMapsClicks() passed after 0.843 seconds.
+✔ Test invalidRangesAreClampedAndEmptyDraftShowsPlaceholder() passed after 0.846 seconds.
+✔ Test updateHandlesWrongOrderAndReentrantCalls() passed after 0.854 seconds.
+✔ Test contractTypesAreAvailable() passed after 0.855 seconds.
+✔ Test actionLettersFollowTheSharedShortcutModifier() passed after 0.858 seconds.
+✔ Test messageCardWidensUpTo360BalancedAndStaysOnScreen() passed after 0.861 seconds.
+✔ Test noRoomUsesTheOtherDirection() passed after 0.861 seconds.
+✔ Test timerFormattingMatchesPrototype() passed after 0.864 seconds.
+✔ Test typingKeepsCursorAndScrollAndProtectsMarkedText() passed after 0.879 seconds.
+✔ Test contextMenuContentsComeAsDataAndEmitActions() passed after 0.880 seconds.
+✔ Test followAlongScrollsToSpokenWordUnlessUserScrolledInLastThreeSeconds() passed after 0.885 seconds.
+✔ Test previewTextIsDrawnOutsideStorageAndTypingSendsOnlyDraft() passed after 0.891 seconds.
+✔ Test phaseLabelsAndMessageLineAreQuietAndVisible() passed after 0.896 seconds.
+✔ Test everyControlHasVoiceOverNameLogicalOrderAndKeyViewLoop() passed after 0.903 seconds.
+✔ Test storeSegmentsBetweenKeystrokesWinOverOlderEchoes() passed after 0.907 seconds.
+✔ Test readingSourceAndFollowAlongDraftMenuActions() passed after 0.909 seconds.
+✔ Test preferredDownwardGrowsBelowTheBarWithoutMovingIt() passed after 0.909 seconds.
+✔ Test compactStatesWithDraftRouteCopyClearUndoAndRedo() passed after 0.910 seconds.
+✔ Test scrubberFreeBottomEdgeAndButtonsWinHitTesting() passed after 0.918 seconds.
+✔ Test controlVInTheTextBoxPastesWithoutStealingPlainTyping() passed after 0.919 seconds.
+✔ Test editingDraftDuringSelectionReadingOnlyEmitsDraftActions() passed after 0.921 seconds.
+✔ Test snapshotWriteSucceedsAndFailuresLeaveNoPartialFile() passed after 0.931 seconds.
+✔ Test keyboardRoutesExistForEveryControlAndMapToActions() passed after 0.935 seconds.
+✔ Test panelForwardsActionsAndKeepsShadowFrameWhenHidden() passed after 0.937 seconds.
+✔ Test placementControllerWithoutScreensReturnsNil() passed after 0.937 seconds.
+✔ Test dividerDoesNotBreakEdgeMarksOrDictationStripe() passed after 0.988 seconds.
+✔ Test compactKeysFollowOptionSharedModifier() passed after 0.993 seconds.
+✔ Test expandedCardContentStaysInsideRoundedShapeAtEveryCorner() passed after 1.083 seconds.
+✔ Test "Escape while delivering keeps the delivery" passed after 1.115 seconds.
+✔ Test "Escape while recording still discards" passed after 1.115 seconds.
+✔ Test "Releasing the keyboard on a hidden panel leaves it hidden and able to focus" passed after 1.115 seconds.
+✔ Test "Escape on a failed recording still discards it" passed after 1.115 seconds.
+✔ Suite "Keyboard release audit" passed after 1.116 seconds.
+✔ Test "Escape after Stop keeps the finishing words" passed after 1.115 seconds.
+✔ Suite "Escape after stop audit" passed after 1.116 seconds.
+✔ Test run with 80 tests in 2 suites passed after 1.116 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Audio playback" started.
+◇ Suite "Offline audio playback" started.
+◇ Suite "Speech audio gate and real engines" started.
+◇ Suite "Audio resampler" started.
+◇ Suite "Audio capture" started.
+◇ Suite "Audio sample snapshots" started.
+◇ Test "Seeking before audio waits and a zero seek clears the wait" started.
+◇ Test "Offline position resets after stop, seek, and a new start" started.
+◇ Test "Offline playback preserves pitch at 200 percent and reports audio time" started.
+◇ Test "Speech gate refuses only digital silence and recordings under 0.3 seconds" started.
+➜ Test "Five real room recordings insert no text" skipped: "AMAPOANI_SPEECH_MODELS and AMAPOANI_ROOM_RECORDINGS are required"
+◇ Test "Offline playback slows to 50 percent without changing pitch" started.
+➜ Test "Silence, white noise and shaped noise insert no text" skipped: "AMAPOANI_SPEECH_MODELS does not point to Parakeet"
+◇ Test "Playback handles a configuration change while configure or play is starting" started.
+◇ Test "Two hundred rapid seeks stay bounded and end within 50 ms of the target" started.
+◇ Test "Stale queued configuration change is ignored after a new start" started.
+◇ Test "Playback recovers from device changes without losing position or audio" started.
+➜ Test "All 90 bake-off English clips reach the engine and return text" skipped: "AMAPOANI_SPEECH_MODELS and AMAPOANI_BAKEOFF must point to Parakeet and clips"
+◇ Test "Playback queues at most three chunks and plays while more arrive" started.
+◇ Test "Resampler resets state and rejects invalid formats" started.
+◇ Test "Playback seeks within received audio and waits beyond it" started.
+◇ Test "Resampler attenuates a 10 kHz tone at 48 kHz by at least 50 dB" started.
+◇ Test "Resampler keeps exact cumulative length for uneven and tiny chunks" started.
+◇ Test "Position resets after stop, seek, and a new start" started.
+◇ Test "Capture drops are counted, reported once on main, and reset clears them" started.
+◇ Test "Resampler matches length and joins across 44.1 kHz chunks" started.
+◇ Test "Playback stores 16-bit audio and refuses mismatched sample rates" started.
+◇ Test "Finish while waiting beyond received audio ends once at the end" started.
+◇ Test "Queued loss from an old recording is not reported in a new recording" started.
+◇ Test "Playback reports audio-time position and clamps speed to 50-200 percent" started.
+◇ Test "Time limit is 1 to 60 minutes and reports once without clearing audio" started.
+◇ Test "Play before the first audio is remembered and pause takes it back" started.
+◇ Test "Stale configuration-change callback from an old recording is ignored" started.
+◇ Test "Stale queued completion and end signals do not affect a new start" started.
+◇ Test "Capture reports unavailable input and device start failures" started.
+◇ Test "After finish, seeking to or beyond the end ends once" started.
+◇ Test "Queued limit from an old recording does not stop a new recording" started.
+◇ Test "Capture stops at its frame limit" started.
+◇ Test "Queued loss callback survives reset before main actor delivery" started.
+◇ Test "Capture keeps quiet audio without an energy threshold" started.
+◇ Test "Capture reports failed restarts and keeps captured audio" started.
+◇ Test "Audio callback allocates no memory and holds its lock under 50 microseconds" started.
+◇ Test "A configuration change during resume start is handled" started.
+◇ Test "Default ring holds at least two seconds at 96 kHz stereo without loss" started.
+◇ Test "Capture records readable 16 kHz mono samples with level and elapsed time" started.
+◇ Test "Playback honors only the latest pending seek and survives stop or pause while waiting" started.
+◇ Test "Capture survives device changes and pauses with a clear state when input is gone" started.
+◇ Test "Capture stops the device when released while recording" started.
+◇ Test "Snapshot lock time stays tiny for a 60 minute recording" started.
+◇ Test "Snapshots stay correct while audio is appended concurrently" started.
+◇ Test "A long snapshot copy does not hold the lock against an append" started.
+◇ Test "Playback reports device failures and ignores stale completions" started.
+◇ Test "Input disappearing during start leaves a clear non-recording state" started.
+✔ Test "Resampler resets state and rejects invalid formats" passed after 0.005 seconds.
+✔ Test "Resampler matches length and joins across 44.1 kHz chunks" passed after 0.006 seconds.
+✔ Test "Resampler keeps exact cumulative length for uneven and tiny chunks" passed after 0.008 seconds.
+✔ Test "Speech gate refuses only digital silence and recordings under 0.3 seconds" passed after 0.013 seconds.
+✔ Suite "Speech audio gate and real engines" passed after 0.013 seconds.
+✔ Test "Resampler attenuates a 10 kHz tone at 48 kHz by at least 50 dB" passed after 0.014 seconds.
+✔ Suite "Audio resampler" passed after 0.015 seconds.
+METRIC append_lock_wait_during_copy_ms=0.001
+METRIC sample_snapshot_lock_ns=542
+✔ Test "A long snapshot copy does not hold the lock against an append" passed after 0.143 seconds.
+✔ Test "Snapshot lock time stays tiny for a 60 minute recording" passed after 0.143 seconds.
+METRIC capture_callback_allocations_extra=0
+METRIC rapid_seeks_200_ms=0.30
+✔ Test "Seeking before audio waits and a zero seek clears the wait" passed after 0.553 seconds.
+✔ Test "Stale queued configuration change is ignored after a new start" passed after 0.555 seconds.
+✔ Test "Offline position resets after stop, seek, and a new start" passed after 0.556 seconds.
+✔ Test "Offline playback preserves pitch at 200 percent and reports audio time" passed after 0.556 seconds.
+✔ Test "Stale configuration-change callback from an old recording is ignored" passed after 0.574 seconds.
+✔ Test "Queued loss callback survives reset before main actor delivery" passed after 0.574 seconds.
+✔ Test "Queued loss from an old recording is not reported in a new recording" passed after 0.634 seconds.
+✔ Test "Default ring holds at least two seconds at 96 kHz stereo without loss" passed after 0.634 seconds.
+✔ Test "Playback handles a configuration change while configure or play is starting" passed after 0.635 seconds.
+✔ Test "Queued limit from an old recording does not stop a new recording" passed after 0.635 seconds.
+✔ Test "Playback queues at most three chunks and plays while more arrive" passed after 0.635 seconds.
+✔ Test "Stale queued completion and end signals do not affect a new start" passed after 0.635 seconds.
+✔ Test "Two hundred rapid seeks stay bounded and end within 50 ms of the target" passed after 0.635 seconds.
+✔ Test "Playback recovers from device changes without losing position or audio" passed after 0.635 seconds.
+✔ Test "Position resets after stop, seek, and a new start" passed after 0.635 seconds.
+✔ Test "Finish while waiting beyond received audio ends once at the end" passed after 0.635 seconds.
+✔ Test "Play before the first audio is remembered and pause takes it back" passed after 0.635 seconds.
+✔ Test "Playback seeks within received audio and waits beyond it" passed after 0.635 seconds.
+✔ Test "Playback reports audio-time position and clamps speed to 50-200 percent" passed after 0.635 seconds.
+✔ Test "Playback stores 16-bit audio and refuses mismatched sample rates" passed after 0.635 seconds.
+✔ Test "Capture stops the device when released while recording" passed after 0.635 seconds.
+✔ Test "After finish, seeking to or beyond the end ends once" passed after 0.635 seconds.
+✔ Test "Offline playback slows to 50 percent without changing pitch" passed after 0.635 seconds.
+✔ Test "Playback reports device failures and ignores stale completions" passed after 0.635 seconds.
+✔ Test "Capture reports unavailable input and device start failures" passed after 0.635 seconds.
+✔ Suite "Offline audio playback" passed after 0.635 seconds.
+✔ Test "Capture keeps quiet audio without an energy threshold" passed after 0.637 seconds.
+✔ Test "Playback honors only the latest pending seek and survives stop or pause while waiting" passed after 0.640 seconds.
+✔ Test "Input disappearing during start leaves a clear non-recording state" passed after 0.640 seconds.
+✔ Suite "Audio playback" passed after 0.640 seconds.
+✔ Test "Capture stops at its frame limit" passed after 0.640 seconds.
+✔ Test "Capture reports failed restarts and keeps captured audio" passed after 0.662 seconds.
+METRIC capture_callback_p99_us_trials=0.67,3.12,1.25,0.67,0.75,0.75,0.42,1.08,2.42
+METRIC capture_callback_p99_us_median=0.75
+✔ Test "Audio callback allocates no memory and holds its lock under 50 microseconds" passed after 0.667 seconds.
+✔ Test "Capture drops are counted, reported once on main, and reset clears them" passed after 0.667 seconds.
+✔ Test "Capture records readable 16 kHz mono samples with level and elapsed time" passed after 0.686 seconds.
+✔ Test "A configuration change during resume start is handled" passed after 0.686 seconds.
+✔ Test "Capture survives device changes and pauses with a clear state when input is gone" passed after 0.704 seconds.
+✔ Test "Time limit is 1 to 60 minutes and reports once without clearing audio" passed after 0.753 seconds.
+✔ Suite "Audio capture" passed after 0.753 seconds.
+✔ Test "Snapshots stay correct while audio is appended concurrently" passed after 0.782 seconds.
+✔ Suite "Audio sample snapshots" passed after 0.783 seconds.
+✔ Test run with 47 tests in 6 suites passed after 0.783 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "AppShellFaults" started.
+◇ Suite "Settings controller and folder rules" started.
+◇ Suite "W4-3 Follow-Up" started.
+◇ Suite "ReviewRound4" started.
+◇ Suite "Voice sample audit" started.
+◇ Suite "AppShell" started.
+◇ Suite "ReviewRound3" started.
+◇ Suite "Reading requests from the shell" started.
+◇ Test hidingAndInsertingGiveTheKeyboardBack() started.
+◇ Suite "W4-3 Wiring" started.
+◇ Suite "ReviewRound5" started.
+◇ Test timeLimitIsAnnouncedOnce() started.
+◇ Suite "W4-3 Merged Wiring" started.
+◇ Test timeLimitBeforeCaptureStopsAsksForNothing() started.
+◇ Test shortcutTakesTheKeyboardAndKeepsItForEveryActivity() started.
+◇ Test microphoneCheckFinishedRestartsIdleUnloadTimerWhenHidden() started.
+◇ Suite "LaunchHandoff" started.
+◇ Test defaultFocusPolicyIsAfterShortcut() started.
+◇ Test copyDraftShowsCopiedAndClearStaysOffDuringDictation() started.
+◇ Test timeLimitAsksForOneSoundOnlyAfterCaptureStopped() started.
+◇ Suite "ReviewRound2" started.
+◇ Test shortcutTakesKeyboardWithin150msWhenCaptureHangsAndKeepsLateAnswer() started.
+◇ Test launchMenuAndMouseDoNotTakeTheKeyboard() started.
+◇ Test lateCaptureAfterShortcutFocusRemainsValidInInvocationDestinationOwner() started.
+◇ Test quickHideAndDoublePressWithin150msLeaveKeyboardReleased() started.
+◇ Test timeLimitKeepsTheTextAlreadyRecognised() started.
+◇ Test microphoneCheckFinishedKeepsTheUnloadTimerOffWhileVisible() started.
+◇ Test appShellPlaceholderIsReady() started.
+◇ Test stopCancelAndFailureNeverAskForTheSound() started.
+◇ Test doubleReadAloudStartsOnlyOneReading() started.
+◇ Test hideWhileRecordingCancelsDictationAndHides() started.
+◇ Test microphoneKeyRequestIgnoredWhileAlreadyChecking() started.
+◇ Test wrongOrderAndStaleTaskEventsChangeNothing() started.
+◇ Test unavailableSummonShortcutReportsMessageInStore() started.
+◇ Test hideWhileDeliveringDoesNotCancelDelivery() started.
+◇ Test "Adding a folder clears only detached models inside that folder (P3-5)" started.
+◇ Test failedMicrophoneKeyConfigurationUnbindsShortcut() started.
+◇ Test quitDuringPendingInvocationCaptureIsClean() started.
+◇ Test destinationOwnerDecidesByCapsuleKeyboardFocusWithoutForceRefresh() started.
+◇ Test invocationCaptureSelectionTimesOutAtConfiguredDesktopLimit() started.
+◇ Test hidingClearsMessagesAndPreservesFailedRecordingForRetry() started.
+◇ Test startDictationStartsImmediatelyWithoutWaitingWhenNotKey() started.
+◇ Test pasteWhileHiddenAndReopenedDiscardsStaleInvocation() started.
+◇ Test cancelledSelectionReadWhileHiddenIsDiscarded() started.
+◇ Test "Waiting message appears only after delay with human wording for Reading and Dictation" started.
+◇ Test nextLaunchRepairsOwnedMicrophoneKeyWhenShortcutOffOrOnAndSkipsPreviewBesideInstalled() started.
+◇ Test expandedCapsuleShownAgainFocusesEditorInBothPolicies() started.
+◇ Test terminationSignalHandlerCallsTerminateOnceAndCancels() started.
+◇ Test dictationLifecycleAndDeliveryWireAllEffectsAndEvents() started.
+◇ Test keepLoadedPreventsIdleUnload() started.
+◇ Test invocationDestinationOwnerHandlesLateEndAndKeyboardFocus() started.
+◇ Test summonAndMicrophoneShortcutsToggleVisibilityCorrectly() started.
+◇ Test destinationCaptureTimesOutWithinOneSecond() started.
+◇ Test automaticUnloadCountsSleepAndReschedulesEarlyTick() started.
+◇ Test malformedPreferencesClampSafelyAndPositionResets() started.
+◇ Test clipboardPasteAndCopyRouteThroughShellClipboard() started.
+◇ Test editedDraftWhilePausedRestartsFreshReadingSnapshot() started.
+◇ Test changeDraftAppliesSynchronouslyBeforeReturning() started.
+◇ Test previewBesideInstalledAppSkipsGlobalShortcuts() started.
+◇ Test firstRunOpensModelsSettingsForInstalledIdentifierOnly() started.
+◇ Test shortcutShowsCapsuleWithin100Milliseconds() started.
+◇ Test readAloudPrefersSelectionAndFallsBackToDraftOrMessage() started.
+◇ Test serviceReadFiltersItsText() started.
+◇ Test microphoneKeyConfigurationAndQuitReleaseCleanly() started.
+◇ Test "A voice sample still stops a reading" started.
+◇ Test clipboardFailuresReportHonestMessages() started.
+◇ Test startWiresShortcutsMenuAppearanceAndRevealsCapsule() started.
+◇ Test skipListThatRemovesEverythingShowsMessageAndKeepsDraft() started.
+◇ Test readAloudFiltersTheSelectionWithTheSkipList() started.
+◇ Test slowSelectionAt2400msSucceedsAndRestoresClipboardWithoutCancelling() started.
+◇ Test followAlongShowsTheFilteredTextAndMarksItsWords() started.
+◇ Test "A voice sample leaves a recording dictation alone" started.
+◇ Test timedOutSelectionIsNeverCancelledAndRestoresClipboardAndDeduplicatesReadAloud() started.
+◇ Test destinationOwnerInvalidatesHeldCaptureAfterCapsuleLosesKeyFocus() started.
+◇ Test dictationRetryAndDiscardFlow() started.
+◇ Test readAloudRefreshesSelectionWhenNotKey() started.
+◇ Test serviceReadRejectsEmptyAndActiveDictationIncludingDelivery() started.
+◇ Test "Time-limit sound plays once per recording only after capture stops and keeps all words" started.
+◇ Test startDictationStartsImmediatelyWhenNotKeyAndUsesHeldWhenKey() started.
+◇ Test transientPortRaceRetriesAndSucceeds() started.
+◇ Test primaryClaimCreatesPortAndForwardsReopen() started.
+◇ Test claimTwiceAndInvalidateAreSafe() started.
+◇ Test "Launch reads model library without blocking main actor and modelsReady follows real state" started.
+◇ Test exhaustedRetriesReturnsUnavailable() started.
+◇ Test legacyInstanceOpenFailureReturnsUnavailable() started.
+◇ Test readAloudFiltersTheDraftAndKeepsItsOriginal() started.
+◇ Test invocationDestinationOwnerCachesAndClearsAcrossInvocations() started.
+◇ Test appearanceRefreshNeverRecursesAndOnlyRealChangeReports() started.
+◇ Test menusAndCommandsUpdatePreferencesAndShellState() started.
+◇ Test previewBesideInstalledAppLeavesMicrophoneKeyCompletelyAlone() started.
+◇ Test captureCompletesBeforeFocusAndHiddenInvocationNeverFocuses() started.
+◇ Test legacyInstanceIsOpenedAndForwarded() started.
+◇ Test startDictationDoesNotPerformLateShellDestinationCapture() started.
+◇ Test focusPolicyAfterShortcutFocusesOnShortcutCaptureAndSpeechStart() started.
+✔ Test appShellPlaceholderIsReady() passed after 0.001 seconds.
+✔ Test defaultFocusPolicyIsAfterShortcut() passed after 0.001 seconds.
+◇ Test focusPolicyEditingOnlyNeverFocusesInIdleOrCompact() started.
+✔ Test transientPortRaceRetriesAndSucceeds() passed after 0.001 seconds.
+✔ Test legacyInstanceIsOpenedAndForwarded() passed after 0.001 seconds.
+✔ Test legacyInstanceOpenFailureReturnsUnavailable() passed after 0.001 seconds.
+✔ Test claimTwiceAndInvalidateAreSafe() passed after 0.001 seconds.
+◇ Test secondInstanceForwardsToExistingPrimary() started.
+✔ Test timeLimitIsAnnouncedOnce() passed after 0.001 seconds.
+✔ Test primaryClaimCreatesPortAndForwardsReopen() passed after 0.001 seconds.
+✔ Test exhaustedRetriesReturnsUnavailable() passed after 0.001 seconds.
+✔ Test secondInstanceForwardsToExistingPrimary() passed after 0.001 seconds.
+✔ Suite "LaunchHandoff" passed after 0.001 seconds.
+✔ Test timeLimitBeforeCaptureStopsAsksForNothing() passed after 0.003 seconds.
+✔ Test timeLimitAsksForOneSoundOnlyAfterCaptureStopped() passed after 0.003 seconds.
+✔ Test microphoneCheckFinishedRestartsIdleUnloadTimerWhenHidden() passed after 0.004 seconds.
+✔ Test timeLimitKeepsTheTextAlreadyRecognised() passed after 0.005 seconds.
+✔ Test microphoneCheckFinishedKeepsTheUnloadTimerOffWhileVisible() passed after 0.005 seconds.
+✔ Test stopCancelAndFailureNeverAskForTheSound() passed after 0.005 seconds.
+✔ Test hidingClearsMessagesAndPreservesFailedRecordingForRetry() passed after 0.006 seconds.
+✔ Test serviceReadFiltersItsText() passed after 0.023 seconds.
+✔ Test failedMicrophoneKeyConfigurationUnbindsShortcut() passed after 0.027 seconds.
+✔ Test microphoneKeyConfigurationAndQuitReleaseCleanly() passed after 0.031 seconds.
+✔ Test previewBesideInstalledAppLeavesMicrophoneKeyCompletelyAlone() passed after 0.035 seconds.
+✔ Test hideWhileRecordingCancelsDictationAndHides() passed after 0.037 seconds.
+✔ Test quitDuringPendingInvocationCaptureIsClean() passed after 0.037 seconds.
+✔ Test "Adding a folder clears only detached models inside that folder (P3-5)" passed after 0.037 seconds.
+✔ Test wrongOrderAndStaleTaskEventsChangeNothing() passed after 0.038 seconds.
+✔ Test pasteWhileHiddenAndReopenedDiscardsStaleInvocation() passed after 0.037 seconds.
+◇ Test "show() returns immediately without blocking for model refresh" started.
+✔ Test terminationSignalHandlerCallsTerminateOnceAndCancels() passed after 0.037 seconds.
+✔ Test unavailableSummonShortcutReportsMessageInStore() passed after 0.038 seconds.
+✔ Test malformedPreferencesClampSafelyAndPositionResets() passed after 0.038 seconds.
+✔ Test automaticUnloadCountsSleepAndReschedulesEarlyTick() passed after 0.038 seconds.
+✔ Test changeDraftAppliesSynchronouslyBeforeReturning() passed after 0.038 seconds.
+✔ Test firstRunOpensModelsSettingsForInstalledIdentifierOnly() passed after 0.038 seconds.
+✔ Test shortcutShowsCapsuleWithin100Milliseconds() passed after 0.038 seconds.
+✔ Test startWiresShortcutsMenuAppearanceAndRevealsCapsule() passed after 0.038 seconds.
+✔ Test clipboardFailuresReportHonestMessages() passed after 0.038 seconds.
+✔ Test previewBesideInstalledAppSkipsGlobalShortcuts() passed after 0.038 seconds.
+✔ Test copyDraftShowsCopiedAndClearStaysOffDuringDictation() passed after 0.038 seconds.
+✔ Test keepLoadedPreventsIdleUnload() passed after 0.038 seconds.
+✔ Test "A voice sample leaves a recording dictation alone" passed after 0.038 seconds.
+✔ Test dictationRetryAndDiscardFlow() passed after 0.038 seconds.
+✔ Test summonAndMicrophoneShortcutsToggleVisibilityCorrectly() passed after 0.038 seconds.
+✔ Test menusAndCommandsUpdatePreferencesAndShellState() passed after 0.038 seconds.
+✔ Test appearanceRefreshNeverRecursesAndOnlyRealChangeReports() passed after 0.038 seconds.
+✔ Test "A voice sample still stops a reading" passed after 0.038 seconds.
+✔ Suite "Voice sample audit" passed after 0.039 seconds.
+✔ Test microphoneKeyRequestIgnoredWhileAlreadyChecking() passed after 0.039 seconds.
+✔ Test "show() returns immediately without blocking for model refresh" passed after 0.001 seconds.
+◇ Test "Setup, pause, resume, and remove drive ModelLibrary safely" started.
+✔ Test nextLaunchRepairsOwnedMicrophoneKeyWhenShortcutOffOrOnAndSkipsPreviewBesideInstalled() passed after 0.040 seconds.
+✔ Test cancelledSelectionReadWhileHiddenIsDiscarded() passed after 0.042 seconds.
+✔ Test clipboardPasteAndCopyRouteThroughShellClipboard() passed after 0.042 seconds.
+✔ Test focusPolicyEditingOnlyNeverFocusesInIdleOrCompact() passed after 0.046 seconds.
+✔ Test readAloudFiltersTheDraftAndKeepsItsOriginal() passed after 0.046 seconds.
+✔ Test editedDraftWhilePausedRestartsFreshReadingSnapshot() passed after 0.048 seconds.
+✔ Test skipListThatRemovesEverythingShowsMessageAndKeepsDraft() passed after 0.048 seconds.
+✔ Test readAloudFiltersTheSelectionWithTheSkipList() passed after 0.048 seconds.
+✔ Test hideWhileDeliveringDoesNotCancelDelivery() passed after 0.051 seconds.
+✔ Test startDictationStartsImmediatelyWithoutWaitingWhenNotKey() passed after 0.051 seconds.
+✔ Test dictationLifecycleAndDeliveryWireAllEffectsAndEvents() passed after 0.051 seconds.
+✔ Test startDictationDoesNotPerformLateShellDestinationCapture() passed after 0.051 seconds.
+✔ Test readAloudRefreshesSelectionWhenNotKey() passed after 0.052 seconds.
+✔ Test serviceReadRejectsEmptyAndActiveDictationIncludingDelivery() passed after 0.054 seconds.
+✔ Test startDictationStartsImmediatelyWhenNotKeyAndUsesHeldWhenKey() passed after 0.055 seconds.
+✔ Test destinationOwnerDecidesByCapsuleKeyboardFocusWithoutForceRefresh() passed after 0.058 seconds.
+✔ Test destinationOwnerInvalidatesHeldCaptureAfterCapsuleLosesKeyFocus() passed after 0.058 seconds.
+✔ Test invocationDestinationOwnerCachesAndClearsAcrossInvocations() passed after 0.058 seconds.
+✔ Test expandedCapsuleShownAgainFocusesEditorInBothPolicies() passed after 0.059 seconds.
+✔ Test invocationDestinationOwnerHandlesLateEndAndKeyboardFocus() passed after 0.059 seconds.
+✔ Suite "ReviewRound3" passed after 0.059 seconds.
+✔ Test lateCaptureAfterShortcutFocusRemainsValidInInvocationDestinationOwner() passed after 0.059 seconds.
+✔ Test doubleReadAloudStartsOnlyOneReading() passed after 0.060 seconds.
+✔ Suite "AppShellFaults" passed after 0.060 seconds.
+✔ Test followAlongShowsTheFilteredTextAndMarksItsWords() passed after 0.060 seconds.
+✔ Suite "Reading requests from the shell" passed after 0.060 seconds.
+✔ Test focusPolicyAfterShortcutFocusesOnShortcutCaptureAndSpeechStart() passed after 0.060 seconds.
+✔ Test readAloudPrefersSelectionAndFallsBackToDraftOrMessage() passed after 0.061 seconds.
+✔ Test captureCompletesBeforeFocusAndHiddenInvocationNeverFocuses() passed after 0.060 seconds.
+✔ Suite "AppShell" passed after 0.061 seconds.
+✔ Suite "ReviewRound2" passed after 0.061 seconds.
+✔ Test "Time-limit sound plays once per recording only after capture stops and keeps all words" passed after 0.066 seconds.
+◇ Test "Default focus afterShortcut, live direction updates, Control-C in Compact, and non-covering messages" started.
+✔ Test shortcutTakesKeyboardWithin150msWhenCaptureHangsAndKeepsLateAnswer() passed after 0.158 seconds.
+✔ Test "Launch reads model library without blocking main actor and modelsReady follows real state" passed after 0.159 seconds.
+◇ Test "Missing model shows short message to Settings -> Models and setup enables feature without restart" started.
+✔ Test "Missing model shows short message to Settings -> Models and setup enables feature without restart" passed after 0.009 seconds.
+◇ Test "Waiting during loading shows why Capsule waits and allows stopping" started.
+✔ Test "Waiting during loading shows why Capsule waits and allows stopping" passed after 0.026 seconds.
+◇ Test "Removing a model awaits worker unload before deleting files" started.
+✔ Test shortcutTakesTheKeyboardAndKeepsItForEveryActivity() passed after 0.198 seconds.
+✔ Test launchMenuAndMouseDoNotTakeTheKeyboard() passed after 0.199 seconds.
+✔ Test hidingAndInsertingGiveTheKeyboardBack() passed after 0.201 seconds.
+✔ Test "Removing a model awaits worker unload before deleting files" passed after 0.010 seconds.
+◇ Test "Settings changes take effect immediately: speed, language, direction, microphone key off" started.
+✔ Test "Settings changes take effect immediately: speed, language, direction, microphone key off" passed after 0.007 seconds.
+◇ Test "Voice preview stops when Reading or Dictation starts, and microphone check cancels on Dictation" started.
+✔ Test "Voice preview stops when Reading or Dictation starts, and microphone check cancels on Dictation" passed after 0.006 seconds.
+◇ Test "Quit in the middle of model refresh cancels cleanly and does not open Settings" started.
+✔ Test "Setup, pause, resume, and remove drive ModelLibrary safely" passed after 0.190 seconds.
+◇ Test "Model changes are blocked while a speech task is active" started.
+✔ Test "Model changes are blocked while a speech task is active" passed after 0.032 seconds.
+◇ Test "Voice preview, access, and microphone check go through injected protocols" started.
+✔ Test "Voice preview, access, and microphone check go through injected protocols" passed after 0.001 seconds.
+✔ Suite "Settings controller and folder rules" passed after 0.264 seconds.
+✔ Test "Quit in the middle of model refresh cancels cleanly and does not open Settings" passed after 0.121 seconds.
+✔ Suite "W4-3 Wiring" passed after 0.343 seconds.
+✔ Test "Waiting message appears only after delay with human wording for Reading and Dictation" passed after 0.364 seconds.
+◇ Test "Model block messages use clean wording and click or Return opens Settings Models" started.
+✔ Test "Model block messages use clean wording and click or Return opens Settings Models" passed after 0.007 seconds.
+◇ Test "Preview opens Settings Models on first launch when models are missing" started.
+✔ Test "Preview opens Settings Models on first launch when models are missing" passed after 0.004 seconds.
+◇ Test "Switching model folder refreshes shell and Settings at once, and refuses while downloading" started.
+✔ Test "Switching model folder refreshes shell and Settings at once, and refuses while downloading" passed after 0.023 seconds.
+◇ Test "Read or Dictate pressed during launch refresh waits up to 1s instead of saying not set up" started.
+✔ Test quickHideAndDoublePressWithin150msLeaveKeyboardReleased() passed after 0.420 seconds.
+✔ Test "Default focus afterShortcut, live direction updates, Control-C in Compact, and non-covering messages" passed after 0.391 seconds.
+✔ Suite "W4-3 Merged Wiring" passed after 0.458 seconds.
+✔ Test "Read or Dictate pressed during launch refresh waits up to 1s instead of saying not set up" passed after 0.337 seconds.
+◇ Test "Quitting during worker start, synthesis, preparation, and download leaves zero ahampo-speech children" started.
+✔ Test destinationCaptureTimesOutWithinOneSecond() passed after 1.039 seconds.
+✔ Test "Quitting during worker start, synthesis, preparation, and download leaves zero ahampo-speech children" passed after 0.591 seconds.
+✔ Suite "W4-3 Follow-Up" passed after 1.330 seconds.
+✔ Test slowSelectionAt2400msSucceedsAndRestoresClipboardWithoutCancelling() passed after 2.460 seconds.
+✔ Test invocationCaptureSelectionTimesOutAtConfiguredDesktopLimit() passed after 3.558 seconds.
+✔ Suite "ReviewRound4" passed after 3.559 seconds.
+✔ Test timedOutSelectionIsNeverCancelledAndRestoresClipboardAndDeduplicatesReadAloud() passed after 4.261 seconds.
+✔ Suite "ReviewRound5" passed after 4.262 seconds.
+✔ Test run with 99 tests in 13 suites passed after 4.262 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Minimal asset sets" started.
+◇ Suite "Source text alignment" started.
+◇ Test speechPlaceholderIsReady() started.
+◇ Suite "Speech engines" started.
+◇ Suite "Speech contracts and fakes" started.
+◇ Test "Identical text keeps a word-for-word mapping" started.
+◇ Suite "Speech network isolation" started.
+◇ Test "Manifests list only compiled models and loose files with sizes and hashes" started.
+◇ Test "Expanded numbers map back to visible source characters" started.
+◇ Test "Ranges account for UTF-16 surrogate pairs and base offsets" started.
+◇ Suite "Speech follow-up" started.
+➜ Test "Engines load and run from folders holding only the manifest files" skipped: "AMAPOANI_SPEECH_MODELS is not set"
+◇ Test "Times, ordinals and percent map to visible source text" started.
+◇ Test "Spanish expansions map back to source characters" started.
+◇ Suite "Speech text planning" started.
+◇ Test "Fake transcriber validates sample rate and records requests" started.
+◇ Test "Kokoro reports missing assets with file names" started.
+◇ Test "Kokoro missing assets fail with missingAssets and no network" started.
+◇ Test "Base Kokoro assets are the default" started.
+◇ Test "Fake synthesizer surfaces validation and preparation errors" started.
+◇ Test "Fake synthesizer streams chunks with words" started.
+◇ Test "UTF16 ranges validate and slice" started.
+◇ Test "Contracts round-trip through Codable" started.
+◇ Test "Fake synthesizer stops on cancellation within one chunk" started.
+◇ Test "Fake synthesizer records producer cancellation" started.
+✔ Test speechPlaceholderIsReady() passed after 0.001 seconds.
+◇ Test "SynthesisRequest carries one voice per language and validates each" started.
+➜ Test "Stream failures become SpeechError and cancellation stays CancellationError" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+➜ Test "Cancelling prepare leaves a usable engine" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+◇ Test "URLs and question marks stay in one sentence and one word" started.
+➜ Test "Kokoro uses the voice for each language" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+◇ Test "Every visible word of the input is covered by a range" started.
+➜ Test "The producer itself stops after cancellation" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+◇ Test "Sentences carry UTF-16 ranges in the original text" started.
+◇ Test "Paragraphs detect English and Spanish and short paragraphs inherit" started.
+◇ Test "A 100,000-character input plans without crashing or truncating" started.
+◇ Test "German and other unsupported languages are refused" started.
+◇ Test "Forced language overrides detection" started.
+◇ Test "Empty, symbol-only and emoji-only text yields no paragraphs" started.
+✔ Test "Fake transcriber validates sample rate and records requests" passed after 0.001 seconds.
+✔ Test "UTF16 ranges validate and slice" passed after 0.001 seconds.
+✔ Test "Ranges account for UTF-16 surrogate pairs and base offsets" passed after 0.001 seconds.
+✔ Test "Identical text keeps a word-for-word mapping" passed after 0.001 seconds.
+✔ Test "Times, ordinals and percent map to visible source text" passed after 0.001 seconds.
+✔ Test "Expanded numbers map back to visible source characters" passed after 0.001 seconds.
+✔ Test "Forced language overrides detection" passed after 0.001 seconds.
+✔ Test "Contracts round-trip through Codable" passed after 0.001 seconds.
+✔ Test "Empty, symbol-only and emoji-only text yields no paragraphs" passed after 0.001 seconds.
+✔ Test "Fake synthesizer surfaces validation and preparation errors" passed after 0.001 seconds.
+✔ Test "Spanish expansions map back to source characters" passed after 0.001 seconds.
+✔ Suite "Source text alignment" passed after 0.001 seconds.
+✔ Test "Every visible word of the input is covered by a range" passed after 0.001 seconds.
+✔ Test "Fake synthesizer streams chunks with words" passed after 0.001 seconds.
+✔ Test "Manifests list only compiled models and loose files with sizes and hashes" passed after 0.002 seconds.
+✔ Test "Base Kokoro assets are the default" passed after 0.002 seconds.
+✔ Suite "Minimal asset sets" passed after 0.003 seconds.
+✔ Test "Kokoro reports missing assets with file names" passed after 0.006 seconds.
+✔ Test "Kokoro missing assets fail with missingAssets and no network" passed after 0.006 seconds.
+◇ Test "Parakeet reports missing assets with file names" started.
+◇ Test "Parakeet missing assets fail with missingAssets and no network" started.
+✔ Test "URLs and question marks stay in one sentence and one word" passed after 0.006 seconds.
+✔ Test "Parakeet missing assets fail with missingAssets and no network" passed after 0.001 seconds.
+✔ Test "Parakeet reports missing assets with file names" passed after 0.001 seconds.
+➜ Test "Kokoro with present assets makes no network request" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+◇ Test "Kokoro rejects unknown voices and unsupported languages before loading" started.
+➜ Test "Parakeet with present assets makes no network request" skipped: "AMAPOANI_SPEECH_MODELS does not point to Parakeet assets"
+✔ Suite "Speech network isolation" passed after 0.007 seconds.
+✔ Test "Kokoro rejects unknown voices and unsupported languages before loading" passed after 0.001 seconds.
+◇ Test "Kokoro refuses German before loading" started.
+✔ Test "German and other unsupported languages are refused" passed after 0.008 seconds.
+✔ Test "Paragraphs detect English and Spanish and short paragraphs inherit" passed after 0.008 seconds.
+✔ Test "Sentences carry UTF-16 ranges in the original text" passed after 0.008 seconds.
+✔ Test "Kokoro refuses German before loading" passed after 0.001 seconds.
+◇ Test "Kokoro returns no chunks for empty, symbol-only and emoji-only text" started.
+✔ Test "Kokoro returns no chunks for empty, symbol-only and emoji-only text" passed after 0.001 seconds.
+◇ Test "Parakeet validates sample rate and short audio without loading" started.
+✔ Test "Parakeet validates sample rate and short audio without loading" passed after 0.001 seconds.
+➜ Test "Kokoro synthesizes timed audio with source ranges" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+➜ Test "Kokoro synthesizes Spanish and mixed-language paragraphs" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+➜ Test "Kokoro cancellation stops within one chunk" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+➜ Test "Kokoro streams a 100,000-character input lazily with valid ranges" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+➜ Test "Parakeet transcribes 16 kHz audio with word times" skipped: "AMAPOANI_SPEECH_MODELS does not point to Parakeet assets"
+✔ Suite "Speech engines" passed after 0.009 seconds.
+✔ Test "SynthesisRequest carries one voice per language and validates each" passed after 0.010 seconds.
+✔ Test "A 100,000-character input plans without crashing or truncating" passed after 0.016 seconds.
+✔ Suite "Speech text planning" passed after 0.017 seconds.
+✔ Test "Fake synthesizer records producer cancellation" passed after 0.160 seconds.
+✔ Test "Fake synthesizer stops on cancellation within one chunk" passed after 0.160 seconds.
+✔ Suite "Speech follow-up" passed after 0.160 seconds.
+✔ Suite "Speech contracts and fakes" passed after 0.160 seconds.
+✔ Test run with 44 tests in 7 suites passed after 0.161 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Test systemPasteboardWriteRestoresOriginalOnFailure() started.
+◇ Test captureRestoresOriginalWhenFocusLostAfterCopy() started.
+◇ Test cyclicParentTreeEndsCleanly() started.
+◇ Test copyReportsWriteFailure() started.
+◇ Test captureReturnsFailedWhenCopyNeverChangesClipboard() started.
+◇ Test parentChainFortyLevelsDeepFindsWebSelection() started.
+◇ Test readingUsesRememberedExternalAppWhenAmapoaniIsFrontmost() started.
+◇ Test captureKeepsExternalClipboardChangeAfterCopy() started.
+◇ Test geckoActivationDoesNotWarmWithoutAccessibilityPermission() started.
+◇ Test protectedClipboardIsReportedAndUntouched(_:) started.
+◇ Test releaseOnQuitWaitsAtMostFiveHundredMillisecondsWhenHIDUtilityHangs() started.
+◇ Test electronIsDetectedFromBundleFrameworks() started.
+◇ Test safariSelectionIsReadWithoutWakeAttributes() started.
+◇ Test parentChainSixtyFiveLevelsDeepEndsCleanly() started.
+◇ Test concurrentTemporaryWritesNeverLoseOriginalClipboard() started.
+◇ Test movedCursorRejectsDelivery() started.
+◇ Test missingAccessibilityTrustReportsPermissionMissing() started.
+◇ Test emptyComposerWithHighlightedPageTextReturnsPageText() started.
+◇ Test accessibilityCallsRunOffMainThread() started.
+◇ Test fieldWebSelectionFallbackReadsMarkerWhenSelectionRangeIsMissing() started.
+◇ Test emptyComposerWithoutPageSelectionReturnsEmptyWithoutCopy() started.
+◇ Test closedApplicationRejectsDelivery() started.
+◇ Test destinationRetentionIsHeldOnlyWhileDestinationLives() started.
+◇ Test outsideClipboardChangeIsKept() started.
+◇ Test failedClipboardSnapshotReportsSnapshotFailure() started.
+◇ Test concurrentSecondReleaseOnQuitSharesFirstDeadlineAndDoesNotReturnEarly() started.
+◇ Test configureRemovesOnlyOwnPairAndKeepsExistingMappings() started.
+◇ Test geckoWarmTimeoutIsRetriedOnNextActivation() started.
+◇ Test changedFieldContentsRejectsDelivery() started.
+◇ Test jsonEncodingPreservesMappings() started.
+◇ Test geckoStaleMarkerMismatchDoesNotReturnCopyText() started.
+◇ Test fieldWebSelectionFallbackReadsMarkerWhenRangeStringFails() started.
+◇ Test protectedFieldCannotBeCaptured() started.
+◇ Test microphoneKeyLeavesStateAloneWhenHIDFails() started.
+◇ Test captureDestinationUsesCaptureTimeLimit() started.
+◇ Test deliveryChecksFocusAgainAfterMenuSearchBeforePasting() started.
+◇ Test geckoActivationWarmsOncePerProcessOffMainWithPermission(bundleIdentifier:) started.
+◇ Test severalItemsAndTypesAreRestoredAfterCapture() started.
+◇ Test matchingPropertiesTargetAppleKeyboardsOnly() started.
+◇ Test captureRestoresNothingWhenFocusLostBeforeCopyChanges() started.
+◇ Test microphoneKeyDoesNotClaimUnownedExistingPair() started.
+◇ Test systemPasteboardWriteRejectsStaleChangeCount() started.
+◇ Test configureAfterReleaseOnQuitDoesNothing() started.
+◇ Test geckoPageMarkerIsVerifiedByCopyAndRestored() started.
+◇ Test nativeAppSelectionIsReadWithoutWakeAttributes() started.
+◇ Test selectedTextInFocusedFieldIsReadDirectly() started.
+◇ Test timedOutAccessibilityCallEnds() started.
+◇ Test shortcutsBindAndRouteSummonAndMicrophoneKeys() started.
+◇ Test microphoneKeyRecordsOwnershipBeforeSetAndClearsAfterFailure() started.
+◇ Test failedSnapshotIsReportedAndUntouched() started.
+◇ Test temporaryTextWriteFailureRestoresOriginalWithSystemPasteboard() started.
+◇ Test secureInputBlocksCaptureCheckAndDelivery() started.
+◇ Test captureRestoresOriginalWhenCopiedTextIsUnreadable() started.
+◇ Test secureInputRefusesSelectionReading() started.
+◇ Test geckoMarkerRangeTextIsReadAndVerified() started.
+◇ Test configureEnablesOwnPairOnInternalAndExternalAppleKeyboards() started.
+◇ Test configureAddsOwnPairWhileKeepingExistingMappings() started.
+◇ Test captureDoesNotRestoreWhenCancelledBeforeCopyChanges() started.
+◇ Test clipboardReadAndCopyRespectProtection() started.
+◇ Test changedFocusedFieldRejectsDelivery() started.
+◇ Test captureDoesNotPressCopyWhenCancelled() started.
+◇ Test captureRestoresOriginalWhenCopyReturnsFalseAfterChange() started.
+◇ Test copyDoesNotOverwriteConcurrentChange() started.
+◇ Test unverifiableInsertionReportsUnverified() started.
+◇ Test copyReplacesAnyClipboardWithoutSnapshot(_:) started.
+◇ Test releaseOnQuitWhileConfigureIsReadingPreventsSetAndDoubleQuitDoesNotDoubleWait() started.
+◇ Test chromeIsDetectedAndWoken() started.
+◇ Test wakeUpRetryRunsOncePerProcessAndAgainAfterPIDReuse() started.
+◇ Test mappingsParseEmptySingleAndSeveralPairs() started.
+◇ Test nextLaunchRepairsStaleOwnershipMappingWhenDisabledOrTakesItOverWhenEnabled() started.
+◇ Test passwordFieldSelectionIsRefused() started.
+◇ Test copyWritesTextAndReadReturnsText() started.
+◇ Test microphoneKeyHonorsOwnershipMarkerWhenAbortingHalfAppliedMapping() started.
+◇ Test captureDoesNotCopyWhenFocusLostBeforeCopy() started.
+◇ Test missingBundleSelectionIsReadWithoutWakeAttributes() started.
+◇ Test outsideClipboardChangeIsKeptWithOwnershipResult() started.
+◇ Test parseClassifiesUserKeyMappingOutput() started.
+◇ Test deliveryWorksWhenAmapoaniIsFrontmost() started.
+◇ Test protectedClipboardReportsProtectionAndLeavesClipboardUntouched() started.
+◇ Test cefIsDetectedFromBundleFrameworks() started.
+◇ Test captureRestoresOriginalWhenCancelledAfterCopy() started.
+◇ Test geckoAlreadyFrontmostAtStartupIsWarmed() started.
+◇ Test systemPasteboardWriteDoesNotClearTwice() started.
+◇ Test temporaryTextWriteFailureRestoresOriginalWithFake() started.
+◇ Test mergedMappingsKeepsExistingAndEditsOnlyOwnPair() started.
+◇ Test case passing 1 argument protection → .concealed to protectedClipboardIsReportedAndUntouched(_:) started.
+◇ Test sameFieldDeliversAndDestinationSurvivesEndedScope() started.
+◇ Test case passing 1 argument protection → .oversized to protectedClipboardIsReportedAndUntouched(_:) started.
+◇ Test case passing 1 argument protection → .promisedFile to protectedClipboardIsReportedAndUntouched(_:) started.
+◇ Test case passing 1 argument bundleIdentifier → "app.zen-browser.zen" to geckoActivationWarmsOncePerProcessOffMainWithPermission(bundleIdentifier:) started.
+◇ Test case passing 1 argument bundleIdentifier → "org.mozilla.firefox" to geckoActivationWarmsOncePerProcessOffMainWithPermission(bundleIdentifier:) started.
+◇ Test case passing 1 argument bundleIdentifier → "org.mozilla.firefoxdeveloperedition" to geckoActivationWarmsOncePerProcessOffMainWithPermission(bundleIdentifier:) started.
+◇ Test case passing 1 argument bundleIdentifier → "org.mozilla.nightly" to geckoActivationWarmsOncePerProcessOffMainWithPermission(bundleIdentifier:) started.
+◇ Test case passing 1 argument readResult → .protected(AmapoaniDesktop.ClipboardProtection.concealed) to copyReplacesAnyClipboardWithoutSnapshot(_:) started.
+◇ Test case passing 1 argument readResult → .protected(AmapoaniDesktop.ClipboardProtection.oversized) to copyReplacesAnyClipboardWithoutSnapshot(_:) started.
+◇ Test case passing 1 argument readResult → .protected(AmapoaniDesktop.ClipboardProtection.promisedFile) to copyReplacesAnyClipboardWithoutSnapshot(_:) started.
+◇ Test case passing 1 argument readResult → .restricted to copyReplacesAnyClipboardWithoutSnapshot(_:) started.
+◇ Test case passing 1 argument readResult → .failed to copyReplacesAnyClipboardWithoutSnapshot(_:) started.
+✔ Test copyReportsWriteFailure() passed after 0.004 seconds.
+✔ Test jsonEncodingPreservesMappings() passed after 0.004 seconds.
+✔ Test configureAfterReleaseOnQuitDoesNothing() passed after 0.004 seconds.
+✔ Test captureRestoresNothingWhenFocusLostBeforeCopyChanges() passed after 0.004 seconds.
+✔ Test protectedClipboardIsReportedAndUntouched(_:) with 3 test cases passed after 0.004 seconds.
+✔ Test severalItemsAndTypesAreRestoredAfterCapture() passed after 0.004 seconds.
+✔ Test captureKeepsExternalClipboardChangeAfterCopy() passed after 0.005 seconds.
+✔ Test captureRestoresOriginalWhenFocusLostAfterCopy() passed after 0.005 seconds.
+✔ Test outsideClipboardChangeIsKept() passed after 0.004 seconds.
+✔ Test failedSnapshotIsReportedAndUntouched() passed after 0.004 seconds.
+✔ Test captureRestoresOriginalWhenCopiedTextIsUnreadable() passed after 0.004 seconds.
+✔ Test clipboardReadAndCopyRespectProtection() passed after 0.004 seconds.
+✔ Test shortcutsBindAndRouteSummonAndMicrophoneKeys() passed after 0.004 seconds.
+✔ Test copyReplacesAnyClipboardWithoutSnapshot(_:) with 5 test cases passed after 0.004 seconds.
+✔ Test copyDoesNotOverwriteConcurrentChange() passed after 0.004 seconds.
+✔ Test captureDoesNotCopyWhenFocusLostBeforeCopy() passed after 0.004 seconds.
+✔ Test captureRestoresOriginalWhenCopyReturnsFalseAfterChange() passed after 0.004 seconds.
+✔ Test copyWritesTextAndReadReturnsText() passed after 0.004 seconds.
+✔ Test outsideClipboardChangeIsKeptWithOwnershipResult() passed after 0.004 seconds.
+✔ Test temporaryTextWriteFailureRestoresOriginalWithFake() passed after 0.004 seconds.
+✔ Test mappingsParseEmptySingleAndSeveralPairs() passed after 0.004 seconds.
+✔ Test mergedMappingsKeepsExistingAndEditsOnlyOwnPair() passed after 0.004 seconds.
+✔ Test missingAccessibilityTrustReportsPermissionMissing() passed after 0.005 seconds.
+✔ Test parseClassifiesUserKeyMappingOutput() passed after 0.004 seconds.
+✔ Test secureInputRefusesSelectionReading() passed after 0.005 seconds.
+✔ Test captureDoesNotRestoreWhenCancelledBeforeCopyChanges() passed after 0.005 seconds.
+✔ Test captureDoesNotPressCopyWhenCancelled() passed after 0.005 seconds.
+✔ Test captureRestoresOriginalWhenCancelledAfterCopy() passed after 0.004 seconds.
+✔ Test protectedFieldCannotBeCaptured() passed after 0.006 seconds.
+✔ Test passwordFieldSelectionIsRefused() passed after 0.006 seconds.
+✔ Test readingUsesRememberedExternalAppWhenAmapoaniIsFrontmost() passed after 0.006 seconds.
+✔ Test missingBundleSelectionIsReadWithoutWakeAttributes() passed after 0.006 seconds.
+✔ Test nativeAppSelectionIsReadWithoutWakeAttributes() passed after 0.006 seconds.
+✔ Test selectedTextInFocusedFieldIsReadDirectly() passed after 0.006 seconds.
+✔ Test safariSelectionIsReadWithoutWakeAttributes() passed after 0.006 seconds.
+✔ Test accessibilityCallsRunOffMainThread() passed after 0.006 seconds.
+✔ Test timedOutAccessibilityCallEnds() passed after 0.006 seconds.
+✔ Test matchingPropertiesTargetAppleKeyboardsOnly() passed after 0.006 seconds.
+✔ Test fieldWebSelectionFallbackReadsMarkerWhenRangeStringFails() passed after 0.007 seconds.
+✔ Test captureDestinationUsesCaptureTimeLimit() passed after 0.007 seconds.
+✔ Test secureInputBlocksCaptureCheckAndDelivery() passed after 0.006 seconds.
+✔ Test emptyComposerWithoutPageSelectionReturnsEmptyWithoutCopy() passed after 0.007 seconds.
+✔ Test emptyComposerWithHighlightedPageTextReturnsPageText() passed after 0.007 seconds.
+✔ Test systemPasteboardWriteDoesNotClearTwice() passed after 0.006 seconds.
+✔ Test systemPasteboardWriteRejectsStaleChangeCount() passed after 0.007 seconds.
+✔ Test chromeIsDetectedAndWoken() passed after 0.007 seconds.
+✔ Test fieldWebSelectionFallbackReadsMarkerWhenSelectionRangeIsMissing() passed after 0.007 seconds.
+✔ Test electronIsDetectedFromBundleFrameworks() passed after 0.007 seconds.
+✔ Test closedApplicationRejectsDelivery() passed after 0.007 seconds.
+✔ Test cefIsDetectedFromBundleFrameworks() passed after 0.006 seconds.
+✔ Test cyclicParentTreeEndsCleanly() passed after 0.007 seconds.
+✔ Test captureReturnsFailedWhenCopyNeverChangesClipboard() passed after 0.007 seconds.
+✔ Test configureRemovesOnlyOwnPairAndKeepsExistingMappings() passed after 0.007 seconds.
+✔ Test destinationRetentionIsHeldOnlyWhileDestinationLives() passed after 0.007 seconds.
+✔ Test systemPasteboardWriteRestoresOriginalOnFailure() passed after 0.008 seconds.
+✔ Test changedFocusedFieldRejectsDelivery() passed after 0.007 seconds.
+✔ Test temporaryTextWriteFailureRestoresOriginalWithSystemPasteboard() passed after 0.007 seconds.
+✔ Test movedCursorRejectsDelivery() passed after 0.008 seconds.
+✔ Test changedFieldContentsRejectsDelivery() passed after 0.008 seconds.
+✔ Test geckoStaleMarkerMismatchDoesNotReturnCopyText() passed after 0.008 seconds.
+✔ Test geckoMarkerRangeTextIsReadAndVerified() passed after 0.007 seconds.
+✔ Test geckoPageMarkerIsVerifiedByCopyAndRestored() passed after 0.008 seconds.
+✔ Test failedClipboardSnapshotReportsSnapshotFailure() passed after 0.008 seconds.
+✔ Test protectedClipboardReportsProtectionAndLeavesClipboardUntouched() passed after 0.007 seconds.
+✔ Test deliveryWorksWhenAmapoaniIsFrontmost() passed after 0.007 seconds.
+✔ Test sameFieldDeliversAndDestinationSurvivesEndedScope() passed after 0.007 seconds.
+✔ Test unverifiableInsertionReportsUnverified() passed after 0.008 seconds.
+✔ Test parentChainFortyLevelsDeepFindsWebSelection() passed after 0.008 seconds.
+✔ Test wakeUpRetryRunsOncePerProcessAndAgainAfterPIDReuse() passed after 0.008 seconds.
+✔ Test parentChainSixtyFiveLevelsDeepEndsCleanly() passed after 0.009 seconds.
+✔ Test deliveryChecksFocusAgainAfterMenuSearchBeforePasting() passed after 0.009 seconds.
+✔ Test microphoneKeyDoesNotClaimUnownedExistingPair() passed after 0.009 seconds.
+✔ Test configureAddsOwnPairWhileKeepingExistingMappings() passed after 0.009 seconds.
+✔ Test microphoneKeyLeavesStateAloneWhenHIDFails() passed after 0.010 seconds.
+✔ Test microphoneKeyHonorsOwnershipMarkerWhenAbortingHalfAppliedMapping() passed after 0.009 seconds.
+✔ Test microphoneKeyRecordsOwnershipBeforeSetAndClearsAfterFailure() passed after 0.010 seconds.
+✔ Test configureEnablesOwnPairOnInternalAndExternalAppleKeyboards() passed after 0.011 seconds.
+✔ Test nextLaunchRepairsStaleOwnershipMappingWhenDisabledOrTakesItOverWhenEnabled() passed after 0.011 seconds.
+✔ Test concurrentTemporaryWritesNeverLoseOriginalClipboard() passed after 0.034 seconds.
+✔ Test geckoAlreadyFrontmostAtStartupIsWarmed() passed after 0.041 seconds.
+✔ Test geckoActivationDoesNotWarmWithoutAccessibilityPermission() passed after 0.058 seconds.
+✔ Test geckoWarmTimeoutIsRetriedOnNextActivation() passed after 0.082 seconds.
+✔ Test geckoActivationWarmsOncePerProcessOffMainWithPermission(bundleIdentifier:) with 4 test cases passed after 0.086 seconds.
+✔ Test releaseOnQuitWaitsAtMostFiveHundredMillisecondsWhenHIDUtilityHangs() passed after 0.508 seconds.
+✔ Test concurrentSecondReleaseOnQuitSharesFirstDeadlineAndDoesNotReturnEarly() passed after 0.508 seconds.
+✔ Test releaseOnQuitWhileConfigureIsReadingPreventsSetAndDoubleQuitDoesNotDoubleWait() passed after 0.510 seconds.
+✔ Test run with 86 tests in 0 suites passed after 0.511 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Message lifetime audit" started.
+◇ Test expandedDictationLandsInDraftEvenWithVerifiedDestination() started.
+◇ Test readingFilterApply(source:characters:terms:expected:) started.
+◇ Test editingOffsetsInsideEmojiAndPastEndStayConsistent() started.
+◇ Test staleAndWrongTaskIDsAreRefusedInEveryState() started.
+◇ Test automaticUnloadDoesNotRunWhileVisible() started.
+◇ Test automaticUnloadClockRestartsOnEveryHide() started.
+◇ Test textEditingClampsOffsetsInsideCombiningAndSurrogateBoundaries() started.
+◇ Test expandingCompactDictationMovesPendingTextIntoDraftInOrder() started.
+◇ Test cancelWhileRecordingAndDiscardFailedStillWork() started.
+◇ Test insertDictationHandlesEmojiAndPastEndOffsets() started.
+◇ Test movingCursorEndsTypingCoalescing() started.
+◇ Test undoAfterDictationRemovesItAndKeepsUserEditsThenRedoRestores() started.
+◇ Test shortcutKeysAreStoredUnderCurrentKeys() started.
+◇ Test staleDictationEventsAreRefused() started.
+◇ Test undoDuringShortDictationKeepsPendingWordsAndTakesBackPaste() started.
+◇ Test cancelDuringDeliveryAfterExpandOrCollapseDoesNothingAndDeliveryCompletes() started.
+◇ Test capsuleActionsAndViewStateExposeManualReadingViewAndSource() started.
+◇ Test storeNotifiesObserversAndStopsAfterRemoval() started.
+◇ Test compactDictationDeliversPendingSegmentsAndRemainingOnce() started.
+◇ Test randomWordsWithDecomposedAccentsMapExactly() started.
+◇ Test copyDraftCopiesTheDraftText() started.
+◇ Test policyClockOnlyRestartsWhenKeepLoadedTurnsOff() started.
+◇ Test selectionReadingPauseAndPlayResumeTheSameReadingAfterEdits() started.
+◇ Test draftOperationsStayUnderOneMillisecondInRelease() started.
+◇ Test editsDuringDictationAreNeverOverwritten() started.
+◇ Test emptySpeechResultIsNotAFailure() started.
+◇ Test showClearsHiddenClockUntilNextHide() started.
+◇ Test readingFilterStoresUnderCurrentKeys() started.
+◇ Test decomposedAccentsMapToWholeSourceRange() started.
+◇ Test automaticUnloadRunsAfterTheIntervalWhenHidden() started.
+◇ Test clearedDraftAfterButtonPauseReportsNothingToRead() started.
+◇ Test selectionReadingExpandsIntoDraftAndKeepsDraftSeparate() started.
+◇ Test decomposedAccentSentenceMapsEveryWordExactly() started.
+◇ Test hideDuringSpeechDoesNotStartUnloadClock() started.
+◇ Test unkeptFailureReturnsToNoActivityAndRetryIsRefused() started.
+◇ Test oneUndoRemovesWholeSegmentedDictation() started.
+◇ Test insertDictationAddsOneSpaceBeforeFollowingWord() started.
+◇ Test dictationFailureWhileRecordingKeepsPendingTextOrOffersRetry() started.
+◇ Test failedDeliveryLandsInExpandedDraft(outcome:) started.
+◇ Test cancelDuringFinishingAndDeliveringIsIgnoredAndWordsArrive() started.
+◇ Test dictationResultIntoDraftCanBeUndoneOnce() started.
+◇ Test durationRangesMatchSettings() started.
+◇ Test undoDuringDictationTakesBackTypingAndKeepsWordsBeforeInsideAndAfter() started.
+◇ Test draftReadingComparesDraftNotFilteredReadingText() started.
+◇ Test randomDraftSequencesMatchIndependentModel() started.
+◇ Test pasteDraftReplacesAllAndOneUndoRestores() started.
+◇ Test expandAndCollapseDuringDeliveryLeaveDraftCorrect() started.
+◇ Test shortcutStoredBindingsAreReadAndConflictChecked() started.
+◇ Test shortcutOptionModifierAndRemapping() started.
+◇ Test randomSequencesWithOnlyIdleAndDraftEventsStayConsistent() started.
+◇ Test insertDictationUsesCursorOrEnd() started.
+◇ Test disappearingActivitiesAlwaysStopOrCancelCoordinatorWork() started.
+◇ Test draftReadingStartsInFollowAlongAndClickPausesIntoDraftEditing() started.
+◇ Test readingPreferencesWritesNothing() started.
+◇ Test enabledVoicesDecodeStoredRawValues() started.
+◇ Test unverifiedDestinationLandsInExpandedDraft() started.
+◇ Test staleReadingEventsAreRefused() started.
+◇ Test editingDraftDuringSelectionReadingNeverDisturbsIt() started.
+◇ Test newUserDefaultsAreHeartAndAlex() started.
+◇ Test matchingInvocationCapturedUpdatesSelectionAndDestination() started.
+◇ Test thousandRandomInterleavingsMatchTheUndoLogModel() started.
+◇ Test dictationTimeUpdatesWhileRecordingAndPausing() started.
+◇ Test compactDictationKeepsPendingSegmentsWhenRemainingTextIsEmpty() started.
+◇ Test pasteOverSelectionReplacesItAndOneUndoRestores() started.
+◇ Test changedDraftAfterButtonPauseRequestsFreshReading() started.
+◇ Test filteredReadingTextDefaultsToIdentity() started.
+◇ Test shortcutDefaultsMatchTheRegressionCases() started.
+◇ Test everyKeyHandlesWrongType() started.
+◇ Test expandingCompactDictationPreventsAutoInsert() started.
+◇ Test case passing 4 arguments source → "  Keep  this 
+
+exact. ", characters → "", terms → "", expected → "  Keep  this 
+
+exact. " to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test insertReplacingSelectionInsertsAndReplaces() started.
+◇ Test repeatedShowsProduceDistinctInvocationIDs() started.
+◇ Test discardAfterSecondFailureKeepsDraftSegments() started.
+◇ Test case passing 4 arguments source → "Keep ★ # this •", characters → "★ # •", terms → "", expected → "Keep this" to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test capsuleOriginRoundTripsAndClears() started.
+◇ Test undoHistoryIsBoundedForLargeDrafts() started.
+◇ Test preferencesRoundTripWrites() started.
+◇ Test noDestinationLandsInExpandedDraft() started.
+◇ Test manualViewSwitchDoesNotPauseDraftReading() started.
+◇ Test readingFilterSettingsRoundTrip() started.
+◇ Test compactDictationPreviewAndSegmentsShowWithoutTouchingDraft() started.
+◇ Test everyKeyHandlesMissingKey() started.
+◇ Test cancelIsDisabledWhileFinishingAndDelivering() started.
+◇ Test clampedOffsetsAndRangesStayInTheUTF16Bounds() started.
+◇ Test readingFinishedLeavesExpandedDraftViewWhenItStartedExpanded() started.
+◇ Test expandedDictationAddsOnlyRemainingTextOnce() started.
+◇ Test everyKeyHandlesMinusOneZeroAndNineNinetyNine() started.
+◇ Test dictationInsertsAtCursorAndAtEnd() started.
+◇ Test enabledControlsMatchEveryState() started.
+◇ Test transitionTableCoversEveryStatePhaseAndEvent() started.
+◇ Test cancelWhileRecordingDiscardsAsToday() started.
+◇ Test filteredReadingRangesPointBackToOriginalCharacters() started.
+◇ Test showFollowAlongAndShowDraftSwitchSelectionViewsByHand() started.
+◇ Test setMessageClearsWithNil() started.
+◇ Test case passing 4 arguments source → "Apple apples pineapple Apple_1", characters → "", terms → " apple 
+
+", expected → "apples pineapple Apple_1" to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test automaticUnloadWaitsWhileKeepLoaded() started.
+◇ Test restoredDraftResumesSameReading() started.
+◇ Test userEditBetweenDictationSegmentsIsItsOwnUndoStep() started.
+◇ Test filteredReadingRangesPointBackAfterTermRemoval() started.
+◇ Test readingFilterMatchesReferenceOn500RandomInputs() started.
+◇ Test storedDoraStaysDora() started.
+◇ Test pauseButtonKeepsFollowAlongOnScreenAndResumesAnywhere() started.
+◇ Test clickingSelectionReadingTextNeverPausesOrCopiesTextIntoDraft() started.
+◇ Test hideClearsMessageInReducer() started.
+◇ Test readingVoiceRawValuesAreUnchanged() started.
+◇ Test case passing 4 arguments source → "Newsletter: Subscribe NOW
+
+Next section.", characters → "", terms → "subscribe now", expected → "Newsletter: 
+
+Next section." to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test shortcutResetRestoresDefaults() started.
+◇ Test verifiedDestinationAlreadyPresentReturnsToIdle() started.
+◇ Test case passing 4 arguments source → "Sun★rise. 🧑🏽‍💻 Done", characters → "★🧑🏽‍💻", terms → "", expected → "Sun rise. Done" to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test cancelWhileDeliveringDoesNothingAndDeliveryCompletes() started.
+◇ Test readingProgressSeekSpeedFinishFailStopAndRestart() started.
+◇ Test manualRetryIsOneAttemptAndDiscardEndsFailure() started.
+◇ Test case passing 4 arguments source → "Keep C++ but drop only x. [tip]", characters → "", terms → "[tip]
+x", expected → "Keep C++ but drop only ." to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test draftReadingClickThenEditThenPlayRequestsFreshDraftReading() started.
+◇ Test destinationResolvedUpdatesAnActiveDictation() started.
+◇ Test shortcutRejectsInvalidKeyAndKeepsLowercaseMatching() started.
+◇ Test pasteAtCursorInsertsAndOneUndoRestores() started.
+◇ Test insertDictationAvoidsDoubleSpaces() started.
+◇ Test tenThousandRandomSequencesNeverReachInvalidState() started.
+◇ Test neverHiddenDoesNotStartTheClock() started.
+◇ Test previewTextIsSeparateFromDraftThroughEditsCopyAndUndo() started.
+◇ Test insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test expandingCompactDictationUsesItsInsertionPoint() started.
+◇ Test emptyReadingRequestIsRefused() started.
+◇ Test case passing 4 arguments source → "Ignore ★ me and ignore AD me.", characters → "★", terms → "ignore me
+ad", expected → "and ." to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test undoWithoutAnyUserEditDuringDictationChangesNothing() started.
+◇ Test case passing 4 arguments source → "C++ ★", characters → "+★", terms → "c++", expected → "" to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test automaticUnloadDoesNotRunWhileBusy() started.
+◇ Test offsetsAndRangeEndsSnapToGraphemeBoundaries() started.
+◇ Test firstKeptFailureRetriesAutomaticallyWithoutMessage() started.
+◇ Test filteredReadingRangesStayInOriginalBounds() started.
+◇ Test cancelWhileFinishingDoesNothingAndWordsStillArrive() started.
+◇ Test fixtureStoredByCurrentAppReadsBackTheSame() started.
+◇ Test verifiedDestinationCompactDeliveryReturnsToIdle() started.
+◇ Test compactDictationKeepsPendingSegmentsAndRemainingInDraft() started.
+◇ Test case passing 4 arguments source → "The se­cret is out.", characters → "", terms → "secret", expected → "The is out." to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "CAFÉ and cafe and café", characters → "", terms → "café", expected → "and cafe and" to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "Some digits A1 1 and symbols 2", characters → "1", terms → "2", expected → "Some digits A and symbols" to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "click here and click
+here", characters → "", terms → "click here", expected → "and click
+here" to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "like	subscribe", characters → "", terms → "like subscribe", expected → "" to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test "Hiding clears the message and the next summon starts clean" started.
+◇ Test "A failed recording kept for Retry still offers its buttons after hide and summon" started.
+◇ Test case passing 1 argument outcome → .unavailable to failedDeliveryLandsInExpandedDraft(outcome:) started.
+◇ Test case passing 1 argument outcome → .uncertain to failedDeliveryLandsInExpandedDraft(outcome:) started.
+◇ Test case passing 1 argument outcome → .failed(message: "Blocked") to failedDeliveryLandsInExpandedDraft(outcome:) started.
+✔ Test textEditingClampsOffsetsInsideCombiningAndSurrogateBoundaries() passed after 0.012 seconds.
+✔ Test readingFilterApply(source:characters:terms:expected:) with 13 test cases passed after 0.013 seconds.
+◇ Test case passing 1 argument closing → "." to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test case passing 1 argument closing → "," to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test case passing 1 argument closing → ";" to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test case passing 1 argument closing → ":" to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test case passing 1 argument closing → "!" to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test case passing 1 argument closing → "?" to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test case passing 1 argument closing → ")" to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test case passing 1 argument closing → "]" to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test case passing 1 argument closing → "}" to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test case passing 1 argument closing → "”" to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test case passing 1 argument closing → "’" to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test case passing 1 argument closing → "»" to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test case passing 1 argument closing → "…" to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+◇ Test case passing 1 argument closing → "—" to insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) started.
+✔ Test insertDictationHandlesEmojiAndPastEndOffsets() passed after 0.014 seconds.
+✔ Test decomposedAccentsMapToWholeSourceRange() passed after 0.013 seconds.
+✔ Test insertDictationAddsOneSpaceBeforeFollowingWord() passed after 0.013 seconds.
+✔ Test insertDictationUsesCursorOrEnd() passed after 0.013 seconds.
+✔ Test decomposedAccentSentenceMapsEveryWordExactly() passed after 0.013 seconds.
+✔ Test filteredReadingTextDefaultsToIdentity() passed after 0.013 seconds.
+✔ Test insertReplacingSelectionInsertsAndReplaces() passed after 0.013 seconds.
+✔ Test undoHistoryIsBoundedForLargeDrafts() passed after 0.013 seconds.
+✔ Test newUserDefaultsAreHeartAndAlex() passed after 0.013 seconds.
+✔ Test shortcutDefaultsMatchTheRegressionCases() passed after 0.013 seconds.
+✔ Test clampedOffsetsAndRangesStayInTheUTF16Bounds() passed after 0.013 seconds.
+✔ Test everyKeyHandlesMissingKey() passed after 0.013 seconds.
+✔ Test filteredReadingRangesPointBackToOriginalCharacters() passed after 0.013 seconds.
+✔ Test filteredReadingRangesPointBackAfterTermRemoval() passed after 0.013 seconds.
+✔ Test shortcutStoredBindingsAreReadAndConflictChecked() passed after 0.014 seconds.
+✔ Test shortcutOptionModifierAndRemapping() passed after 0.014 seconds.
+✔ Test readingVoiceRawValuesAreUnchanged() passed after 0.013 seconds.
+✔ Test enabledVoicesDecodeStoredRawValues() passed after 0.014 seconds.
+✔ Test shortcutKeysAreStoredUnderCurrentKeys() passed after 0.014 seconds.
+✔ Test expandedDictationLandsInDraftEvenWithVerifiedDestination() passed after 0.014 seconds.
+✔ Test automaticUnloadDoesNotRunWhileVisible() passed after 0.014 seconds.
+✔ Test insertDictationAvoidsDoubleSpaces() passed after 0.013 seconds.
+✔ Test insertDictationAddsNoSpaceBeforeClosingPunctuation(closing:) with 14 test cases passed after 0.013 seconds.
+✔ Test offsetsAndRangeEndsSnapToGraphemeBoundaries() passed after 0.013 seconds.
+✔ Test filteredReadingRangesStayInOriginalBounds() passed after 0.013 seconds.
+✔ Test capsuleOriginRoundTripsAndClears() passed after 0.014 seconds.
+✔ Test staleAndWrongTaskIDsAreRefusedInEveryState() passed after 0.014 seconds.
+✔ Test automaticUnloadClockRestartsOnEveryHide() passed after 0.014 seconds.
+✔ Test cancelWhileRecordingAndDiscardFailedStillWork() passed after 0.014 seconds.
+✔ Test editingOffsetsInsideEmojiAndPastEndStayConsistent() passed after 0.014 seconds.
+✔ Test expandingCompactDictationMovesPendingTextIntoDraftInOrder() passed after 0.014 seconds.
+✔ Test movingCursorEndsTypingCoalescing() passed after 0.014 seconds.
+✔ Test undoAfterDictationRemovesItAndKeepsUserEditsThenRedoRestores() passed after 0.014 seconds.
+✔ Test staleDictationEventsAreRefused() passed after 0.014 seconds.
+✔ Test undoDuringShortDictationKeepsPendingWordsAndTakesBackPaste() passed after 0.014 seconds.
+✔ Test cancelDuringDeliveryAfterExpandOrCollapseDoesNothingAndDeliveryCompletes() passed after 0.014 seconds.
+✔ Test copyDraftCopiesTheDraftText() passed after 0.014 seconds.
+✔ Test capsuleActionsAndViewStateExposeManualReadingViewAndSource() passed after 0.014 seconds.
+✔ Test storeNotifiesObserversAndStopsAfterRemoval() passed after 0.014 seconds.
+✔ Test compactDictationDeliversPendingSegmentsAndRemainingOnce() passed after 0.014 seconds.
+✔ Test policyClockOnlyRestartsWhenKeepLoadedTurnsOff() passed after 0.014 seconds.
+✔ Test selectionReadingPauseAndPlayResumeTheSameReadingAfterEdits() passed after 0.014 seconds.
+✔ Test emptySpeechResultIsNotAFailure() passed after 0.014 seconds.
+✔ Test draftOperationsStayUnderOneMillisecondInRelease() passed after 0.014 seconds.
+✔ Test editsDuringDictationAreNeverOverwritten() passed after 0.014 seconds.
+✔ Test selectionReadingExpandsIntoDraftAndKeepsDraftSeparate() passed after 0.014 seconds.
+✔ Test clearedDraftAfterButtonPauseReportsNothingToRead() passed after 0.014 seconds.
+✔ Test automaticUnloadRunsAfterTheIntervalWhenHidden() passed after 0.014 seconds.
+✔ Test showClearsHiddenClockUntilNextHide() passed after 0.014 seconds.
+✔ Test oneUndoRemovesWholeSegmentedDictation() passed after 0.014 seconds.
+✔ Test hideDuringSpeechDoesNotStartUnloadClock() passed after 0.014 seconds.
+✔ Test unkeptFailureReturnsToNoActivityAndRetryIsRefused() passed after 0.014 seconds.
+✔ Test dictationFailureWhileRecordingKeepsPendingTextOrOffersRetry() passed after 0.014 seconds.
+✔ Test dictationResultIntoDraftCanBeUndoneOnce() passed after 0.014 seconds.
+✔ Test cancelDuringFinishingAndDeliveringIsIgnoredAndWordsArrive() passed after 0.014 seconds.
+✔ Test readingFilterStoresUnderCurrentKeys() passed after 0.014 seconds.
+✔ Test draftReadingComparesDraftNotFilteredReadingText() passed after 0.014 seconds.
+✔ Test undoDuringDictationTakesBackTypingAndKeepsWordsBeforeInsideAndAfter() passed after 0.014 seconds.
+✔ Test shortcutRejectsInvalidKeyAndKeepsLowercaseMatching() passed after 0.013 seconds.
+✔ Test expandAndCollapseDuringDeliveryLeaveDraftCorrect() passed after 0.014 seconds.
+✔ Test storedDoraStaysDora() passed after 0.013 seconds.
+✔ Test readingFilterSettingsRoundTrip() passed after 0.015 seconds.
+✔ Test durationRangesMatchSettings() passed after 0.015 seconds.
+✔ Test shortcutResetRestoresDefaults() passed after 0.015 seconds.
+✔ Test readingPreferencesWritesNothing() passed after 0.018 seconds.
+✔ Test preferencesRoundTripWrites() passed after 0.018 seconds.
+✔ Test everyKeyHandlesWrongType() passed after 0.018 seconds.
+✔ Test fixtureStoredByCurrentAppReadsBackTheSame() passed after 0.018 seconds.
+✔ Test everyKeyHandlesMinusOneZeroAndNineNinetyNine() passed after 0.023 seconds.
+✔ Test randomWordsWithDecomposedAccentsMapExactly() passed after 0.131 seconds.
+✔ Test randomDraftSequencesMatchIndependentModel() passed after 0.167 seconds.
+✔ Test pasteDraftReplacesAllAndOneUndoRestores() passed after 0.167 seconds.
+✔ Test draftReadingStartsInFollowAlongAndClickPausesIntoDraftEditing() passed after 0.167 seconds.
+✔ Test disappearingActivitiesAlwaysStopOrCancelCoordinatorWork() passed after 0.172 seconds.
+✔ Test readingFilterMatchesReferenceOn500RandomInputs() passed after 0.636 seconds.
+✔ Test randomSequencesWithOnlyIdleAndDraftEventsStayConsistent() passed after 0.735 seconds.
+✔ Test staleReadingEventsAreRefused() passed after 0.735 seconds.
+✔ Test editingDraftDuringSelectionReadingNeverDisturbsIt() passed after 0.735 seconds.
+✔ Test unverifiedDestinationLandsInExpandedDraft() passed after 0.735 seconds.
+✔ Test matchingInvocationCapturedUpdatesSelectionAndDestination() passed after 0.735 seconds.
+✔ Test thousandRandomInterleavingsMatchTheUndoLogModel() passed after 0.904 seconds.
+✔ Test compactDictationKeepsPendingSegmentsWhenRemainingTextIsEmpty() passed after 0.904 seconds.
+✔ Test dictationTimeUpdatesWhileRecordingAndPausing() passed after 0.904 seconds.
+✔ Test failedDeliveryLandsInExpandedDraft(outcome:) with 3 test cases passed after 0.904 seconds.
+✔ Test pasteOverSelectionReplacesItAndOneUndoRestores() passed after 0.904 seconds.
+✔ Test changedDraftAfterButtonPauseRequestsFreshReading() passed after 0.904 seconds.
+✔ Test expandingCompactDictationPreventsAutoInsert() passed after 0.904 seconds.
+✔ Test repeatedShowsProduceDistinctInvocationIDs() passed after 0.904 seconds.
+✔ Test discardAfterSecondFailureKeepsDraftSegments() passed after 0.904 seconds.
+✔ Test manualViewSwitchDoesNotPauseDraftReading() passed after 0.904 seconds.
+✔ Test noDestinationLandsInExpandedDraft() passed after 0.904 seconds.
+✔ Test compactDictationPreviewAndSegmentsShowWithoutTouchingDraft() passed after 0.904 seconds.
+✔ Test cancelIsDisabledWhileFinishingAndDelivering() passed after 0.904 seconds.
+✔ Test expandedDictationAddsOnlyRemainingTextOnce() passed after 0.904 seconds.
+✔ Test readingFinishedLeavesExpandedDraftViewWhenItStartedExpanded() passed after 0.904 seconds.
+✔ Test dictationInsertsAtCursorAndAtEnd() passed after 0.904 seconds.
+✔ Test enabledControlsMatchEveryState() passed after 0.904 seconds.
+✔ Test cancelWhileRecordingDiscardsAsToday() passed after 0.904 seconds.
+✔ Test transitionTableCoversEveryStatePhaseAndEvent() passed after 0.912 seconds.
+✔ Test showFollowAlongAndShowDraftSwitchSelectionViewsByHand() passed after 0.912 seconds.
+✔ Test setMessageClearsWithNil() passed after 0.912 seconds.
+✔ Test automaticUnloadWaitsWhileKeepLoaded() passed after 0.912 seconds.
+✔ Test restoredDraftResumesSameReading() passed after 0.912 seconds.
+✔ Test userEditBetweenDictationSegmentsIsItsOwnUndoStep() passed after 0.912 seconds.
+✔ Test pauseButtonKeepsFollowAlongOnScreenAndResumesAnywhere() passed after 0.912 seconds.
+✔ Test clickingSelectionReadingTextNeverPausesOrCopiesTextIntoDraft() passed after 0.912 seconds.
+✔ Test hideClearsMessageInReducer() passed after 0.912 seconds.
+✔ Test verifiedDestinationAlreadyPresentReturnsToIdle() passed after 0.912 seconds.
+✔ Test cancelWhileDeliveringDoesNothingAndDeliveryCompletes() passed after 0.912 seconds.
+✔ Test readingProgressSeekSpeedFinishFailStopAndRestart() passed after 0.912 seconds.
+✔ Test manualRetryIsOneAttemptAndDiscardEndsFailure() passed after 0.912 seconds.
+✔ Test destinationResolvedUpdatesAnActiveDictation() passed after 0.912 seconds.
+✔ Test draftReadingClickThenEditThenPlayRequestsFreshDraftReading() passed after 0.912 seconds.
+✔ Test pasteAtCursorInsertsAndOneUndoRestores() passed after 0.912 seconds.
+✔ Test neverHiddenDoesNotStartTheClock() passed after 5.488 seconds.
+✔ Test tenThousandRandomSequencesNeverReachInvalidState() passed after 5.488 seconds.
+✔ Test previewTextIsSeparateFromDraftThroughEditsCopyAndUndo() passed after 5.488 seconds.
+✔ Test expandingCompactDictationUsesItsInsertionPoint() passed after 5.488 seconds.
+✔ Test emptyReadingRequestIsRefused() passed after 5.488 seconds.
+✔ Test undoWithoutAnyUserEditDuringDictationChangesNothing() passed after 5.488 seconds.
+✔ Test automaticUnloadDoesNotRunWhileBusy() passed after 5.488 seconds.
+✔ Test firstKeptFailureRetriesAutomaticallyWithoutMessage() passed after 5.487 seconds.
+✔ Test cancelWhileFinishingDoesNothingAndWordsStillArrive() passed after 5.487 seconds.
+✔ Test verifiedDestinationCompactDeliveryReturnsToIdle() passed after 5.487 seconds.
+✔ Test compactDictationKeepsPendingSegmentsAndRemainingInDraft() passed after 5.488 seconds.
+✔ Test "Hiding clears the message and the next summon starts clean" passed after 5.486 seconds.
+✔ Test "A failed recording kept for Retry still offers its buttons after hide and summon" passed after 5.486 seconds.
+✔ Suite "Message lifetime audit" passed after 5.489 seconds.
+✔ Test run with 129 tests in 1 suite passed after 5.489 seconds.
+...................s..................................
+----------------------------------------------------------------------
+Ran 54 tests in 4.079s
+
+OK (skipped=1)

@@ -1,0 +1,67 @@
+commit: 6057bcc42b1274d279996cac380ecfa6aa4b76b2
+load average: { 2.71 3.30 4.32 }
+evidence/T2-3/run-crash-evidence.sh: line 24: 44772 Killed: 9               "$BIN" prepare "$mode" "$case_dir/root" "$case_dir/source" "$point" "$target"
+killed mode=file point=staged exit=137
+staging files after kill mode=file point=staged: 1
+PASS mode=file
+evidence/T2-3/run-crash-evidence.sh: line 24: 44781 Killed: 9               "$BIN" prepare "$mode" "$case_dir/root" "$case_dir/source" "$point" "$target"
+killed mode=file point=intent-saved exit=137
+staging files after kill mode=file point=intent-saved: 1
+PASS mode=file
+evidence/T2-3/run-crash-evidence.sh: line 24: 44789 Killed: 9               "$BIN" prepare "$mode" "$case_dir/root" "$case_dir/source" "$point" "$target"
+killed mode=file point=moved exit=137
+staging files after kill mode=file point=moved: 0
+PASS mode=file
+evidence/T2-3/run-crash-evidence.sh: line 24: 44797 Killed: 9               "$BIN" prepare "$mode" "$case_dir/root" "$case_dir/source" "$point" "$target"
+killed mode=file point=finalized exit=137
+staging files after kill mode=file point=finalized: 0
+PASS mode=file
+evidence/T2-3/run-crash-evidence.sh: line 24: 44805 Killed: 9               "$BIN" prepare "$mode" "$case_dir/root" "$case_dir/source" "$point" "$target"
+killed mode=compile point=staged exit=137
+staging files after kill mode=compile point=staged: 3
+PASS mode=compile
+evidence/T2-3/run-crash-evidence.sh: line 24: 44813 Killed: 9               "$BIN" prepare "$mode" "$case_dir/root" "$case_dir/source" "$point" "$target"
+killed mode=compile point=intent-saved exit=137
+staging files after kill mode=compile point=intent-saved: 3
+PASS mode=compile
+evidence/T2-3/run-crash-evidence.sh: line 24: 44821 Killed: 9               "$BIN" prepare "$mode" "$case_dir/root" "$case_dir/source" "$point" "$target"
+killed mode=compile point=moved exit=137
+staging files after kill mode=compile point=moved: 0
+PASS mode=compile
+evidence/T2-3/run-crash-evidence.sh: line 24: 44829 Killed: 9               "$BIN" prepare "$mode" "$case_dir/root" "$case_dir/source" "$point" "$target"
+killed mode=compile point=finalized exit=137
+staging files after kill mode=compile point=finalized: 0
+PASS mode=compile
+evidence/T2-3/run-crash-evidence.sh: line 24: 44837 Killed: 9               "$BIN" prepare "$mode" "$case_dir/root" "$case_dir/source" "$point" "$target"
+killed mode=derived point=staged exit=137
+staging files after kill mode=derived point=staged: 1
+PASS mode=derived
+evidence/T2-3/run-crash-evidence.sh: line 24: 44845 Killed: 9               "$BIN" prepare "$mode" "$case_dir/root" "$case_dir/source" "$point" "$target"
+killed mode=derived point=intent-saved exit=137
+staging files after kill mode=derived point=intent-saved: 1
+PASS mode=derived
+evidence/T2-3/run-crash-evidence.sh: line 24: 44860 Killed: 9               "$BIN" prepare "$mode" "$case_dir/root" "$case_dir/source" "$point" "$target"
+killed mode=derived point=moved exit=137
+staging files after kill mode=derived point=moved: 0
+PASS mode=derived
+evidence/T2-3/run-crash-evidence.sh: line 24: 44870 Killed: 9               "$BIN" prepare "$mode" "$case_dir/root" "$case_dir/source" "$point" "$target"
+killed mode=derived point=finalized exit=137
+staging files after kill mode=derived point=finalized: 0
+PASS mode=derived
+evidence/T2-3/run-crash-evidence.sh: line 24: 44878 Killed: 9               "$BIN" prepare "$mode" "$case_dir/root" "$case_dir/source" "$point" "$target"
+killed mode=voice point=staged exit=137
+staging files after kill mode=voice point=staged: 1
+PASS mode=voice
+evidence/T2-3/run-crash-evidence.sh: line 24: 44886 Killed: 9               "$BIN" prepare "$mode" "$case_dir/root" "$case_dir/source" "$point" "$target"
+killed mode=voice point=intent-saved exit=137
+staging files after kill mode=voice point=intent-saved: 1
+PASS mode=voice
+evidence/T2-3/run-crash-evidence.sh: line 24: 44894 Killed: 9               "$BIN" prepare "$mode" "$case_dir/root" "$case_dir/source" "$point" "$target"
+killed mode=voice point=moved exit=137
+staging files after kill mode=voice point=moved: 0
+PASS mode=voice
+evidence/T2-3/run-crash-evidence.sh: line 24: 44902 Killed: 9               "$BIN" prepare "$mode" "$case_dir/root" "$case_dir/source" "$point" "$target"
+killed mode=voice point=finalized exit=137
+staging files after kill mode=voice point=finalized: 0
+PASS mode=voice
+load average: { 2.71 3.30 4.32 }

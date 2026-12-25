@@ -1,0 +1,44 @@
+{
+ "listen": {
+  "de1": [
+   "de",
+   "Als Klara am Bahnhof ankam, war der Zug schon abgefahren. Sie musste lachen, setzte sich auf ihren Koffer und wartete auf den n\u00e4chsten."
+  ],
+  "en1": [
+   "en",
+   "The ferry was already pulling away when Clara reached the pier. She stood there for a moment, laughing at herself, and then sat down on her suitcase to wait for the next one."
+  ],
+  "en2": [
+   "en",
+   "Most people assume that memory works like a recording. It doesn't. Every time you remember something, you rebuild it, and small details quietly change along the way."
+  ],
+  "en3": [
+   "en",
+   "Could you check the second paragraph again? I think the argument is right, but the example doesn't really support it."
+  ],
+  "en4": [
+   "en",
+   "The meeting moved to March 14th at 3:30 PM, and the budget is now $2,450, about 12% more than last year."
+  ],
+  "es1": [
+   "es",
+   "Cuando Luc\u00eda lleg\u00f3 a la estaci\u00f3n, el tren ya se hab\u00eda marchado. Se qued\u00f3 mirando las v\u00edas un momento, sonri\u00f3, y fue a buscar un caf\u00e9 para esperar el siguiente."
+  ],
+  "es2": [
+   "es",
+   "Mucha gente cree que la memoria funciona como una grabaci\u00f3n. No es as\u00ed. Cada vez que recordamos algo, lo reconstruimos, y algunos detalles cambian sin que nos demos cuenta."
+  ],
+  "es3": [
+   "es",
+   "\u00bfPuedes revisar otra vez el segundo p\u00e1rrafo? Creo que la idea es buena, pero el ejemplo no termina de convencerme."
+  ],
+  "es4": [
+   "es",
+   "La reuni\u00f3n se cambi\u00f3 al 14 de marzo a las 3:30 de la tarde, y el presupuesto ahora es de 2450 d\u00f3lares, un 12% m\u00e1s que el a\u00f1o pasado."
+  ]
+ },
+ "short": [
+  "en",
+  "The quick brown fox jumps over the lazy dog."
+ ]
+}

@@ -1,0 +1,5 @@
+| Fault | Failing test | Exit |
+| --- | --- | ---: |
+| text mask is no longer clipped to the rounded shape | expandedCardContentStaysInsideRoundedShapeAtEveryCorner | 1 |
+| progress bar is no longer clipped to the rounded shape | progressBarStaysInsideRoundedShapeAndWholeWidthSeeks | 1 |
+| dictation stripe no longer spans its full width | dividerDoesNotBreakEdgeMarksOrDictationStripe | 1 |

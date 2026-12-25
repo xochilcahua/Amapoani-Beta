@@ -22,16 +22,29 @@ jobs:
       - run: sha256sum --check SHA256SUMS
         working-directory: tests/journeys
 
-  macos-preview:
-    if: github.event_name == 'workflow_dispatch'
+  macos:
     runs-on: macos-15
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           persist-credentials: false
-      - run: ./scripts/bootstrap-macos.sh
-      - run: ./scripts/build.sh
-      - run: codesign --verify --deep --strict build/preview/Amapoani.app
-      - run: swiftc app/CapsuleShortcuts.swift tests/regressions/capsule-shortcuts.swift -o "$RUNNER_TEMP/capsule-shortcuts" && "$RUNNER_TEMP/capsule-shortcuts"
-      - run: swiftc app/ReadingFilter.swift tests/regressions/reading-filter.swift -o "$RUNNER_TEMP/reading-filter" && "$RUNNER_TEMP/reading-filter"
-      - run: swiftc app/MicrophoneKey.swift tests/regressions/microphone-key.swift -o "$RUNNER_TEMP/microphone-key" && "$RUNNER_TEMP/microphone-key"
+          fetch-depth: 0
+      - run: |
+          latest="$(find /Applications -maxdepth 1 -name 'Xcode*.app' -print | sort -V | tail -1)"
+          sudo xcode-select -s "$latest/Contents/Developer"
+          swift --version
+      - run: git fetch --no-tags origin +refs/heads/main:refs/remotes/origin/main
+      - run: swift build
+      - run: swift test
+      - run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            ref=main
+          else
+            ref="${{ github.event.before }}"
+            if [ -z "$ref" ] || printf '%s' "$ref" | grep -Eq '^0+$'; then
+              ref=HEAD~1
+            fi
+          fi
+          python3 scripts/check-no-comments.py --changed "$ref"
+      - run: python3 -m unittest discover -s tests/scripts
+      - run: python3 -B -m unittest discover -s tests/acceptance -p 'test_*.py'

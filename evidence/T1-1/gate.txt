@@ -1,0 +1,12 @@
+$ swift package clean
+exit 0
+$ swift build
+exit 0
+$ swift test
+exit 0
+$ python3 -m unittest discover -s tests/scripts
+exit 0
+$ python3 scripts/check-no-comments.py --changed main
+exit 0
+git c864c9e
+overall 0

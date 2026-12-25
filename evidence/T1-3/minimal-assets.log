@@ -1,0 +1,30 @@
+models folder: /Users/owner/Amapoani_2_0/Amapoani-Beta-main/.worktrees/T1-3/work/bakeoff
+Building for debugging...
+[Computing dependencies]
+[1 / 49] ModelLibraryTests-product
+Build complete! (0.54 sec)
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Minimal asset sets" started.
+◇ Test "Base Kokoro assets are the default" started.
+◇ Test "Engines load and run from folders holding only the manifest files" started.
+◇ Test "Manifests list only compiled models and loose files with sizes and hashes" started.
+✔ Test "Manifests list only compiled models and loose files with sizes and hashes" passed after 0.001 seconds.
+✔ Test "Base Kokoro assets are the default" passed after 0.002 seconds.
+[06:19:11.850] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:19:21.719] [INFO] [FluidAudio.G2PModel] Loaded G2P vocab (55 graphemes, 50 phonemes)
+[06:19:22.978] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 1260 ms
+[06:19:22.997] [INFO] [FluidAudio.G2PModel] Loaded G2P CoreML models
+[06:19:23.675] [INFO] [FluidAudio.LexiconAssetCache] Loaded lexicon cache: 178546 entries
+[06:19:24.064] [INFO] [FluidAudio.LexiconDerivedCache] Wrote derived lexicon cache us_lexicon_cache.derived-6b36ba313202227d-5dec3abd57d6a2f2.bin (4139554 bytes)
+[06:19:24.533] [INFO] [FluidAudio.KokoroAneManager] Prewarmed v3 stages (ms): Albert_128=3 Albert_32=2 Albert_64=2 Alignment=54 Noise=137 PostAlbert=8 Prosody=15 Tail=9 Vocoder=166
+[06:19:24.533] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:19:24.635] [INFO] [FluidAudio.KokoroAneModelStore] Loaded voice pack 'em_alex'
+[06:19:24.646] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 10 ms
+[06:19:24.804] [INFO] [FluidAudio.KokoroAneModelStore] Loaded Spanish lexicon (51539 exceptions)
+[06:19:25.237] [INFO] [FluidAudio.KokoroAneManager] Prewarmed v3 stages (ms): Albert_128=4 Albert_32=3 Albert_64=2 Alignment=55 Noise=133 PostAlbert=7 Prosody=13 Tail=8 Vocoder=164
+[06:19:25.493] [INFO] [FluidAudio.AsrModels] Loaded vocabulary with 8192 tokens from /var/folders/fp/dw3t3ss97_v2g_sddtsrz7y00000gn/T/amapoani-minimal-assets-2F664B0B-5A83-419E-A77A-856FD90CD29E/parakeet/parakeet_vocab.json
+✔ Test "Engines load and run from folders holding only the manifest files" passed after 24.080 seconds.
+✔ Suite "Minimal asset sets" passed after 24.080 seconds.
+✔ Test run with 3 tests in 1 suite passed after 24.080 seconds.

@@ -1,0 +1,30 @@
+commit 7f5f46229758d40ae7ef0fd3c250b0e2750ce140
+== swift package clean ==
+== swift build ==
+[351 / 363] FluidAudio
+[353 / 363] FluidAudio
+[359 / 363] ahampo-speech-product
+[362 / 363] AHAMPO-product
+Build complete! (13.14 sec)
+== swift test ==
+/Users/owner/Amapoani_2_0/Amapoani-Beta-main/.worktrees/T1-2/tests/AmapoaniDesktopTests/ClipboardTests.swift:77:9: warning: initialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]
+    |         `- warning: initialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]
+✔ Test run with 1 test in 0 suites passed after 0.001 seconds.
+✔ Test run with 1 test in 0 suites passed after 0.001 seconds.
+✔ Test run with 1 test in 0 suites passed after 0.001 seconds.
+✔ Test run with 1 test in 0 suites passed after 0.001 seconds.
+✔ Test run with 1 test in 0 suites passed after 0.001 seconds.
+✔ Test run with 1 test in 0 suites passed after 0.001 seconds.
+✔ Test run with 1 test in 0 suites passed after 0.001 seconds.
+✔ Test run with 1 test in 0 suites passed after 0.001 seconds.
+✔ Test run with 1 test in 0 suites passed after 0.001 seconds.
+✔ Test run with 82 tests in 0 suites passed after 0.514 seconds.
+✔ Test run with 1 test in 0 suites passed after 0.001 seconds.
+== python3 -m unittest discover -s tests/scripts ==
+...............................................
+----------------------------------------------------------------------
+Ran 47 tests in 3.917s
+
+OK
+== python3 scripts/check-no-comments.py --changed main ==
+0 violations

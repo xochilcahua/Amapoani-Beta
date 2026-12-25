@@ -1,0 +1,8 @@
+| Fault | Failing test | Exit |
+| --- | --- | ---: |
+| Changed mode skips renamed and copied files | test_changed_mode_checks_copied_file_new_path | 1 |
+| Changed mode skips renamed and copied files | test_changed_mode_checks_renamed_file_new_path | 1 |
+| ANSI-C quote escapes disabled | test_ansi_c_quotes_handle_backslash_escapes | 1 |
+| Nested Swift block comment depth disabled | test_nested_block_comments_end_only_at_matching_close | 1 |
+| Swift bare regex literals disabled | test_bare_regex_literals_in_expression_positions_ignore_quotes_and_comment_markers | 1 |
+| Shell double-quoted parameter expansion disabled | test_double_quoted_parameter_expansion_handles_inner_quotes | 1 |

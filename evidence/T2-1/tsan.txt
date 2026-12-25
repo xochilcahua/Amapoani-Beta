@@ -1,0 +1,149 @@
+Building for debugging...
+[Computing dependencies]
+[Pre-planning 1 / 882]
+[Planning deferred tasks]
+[1 / 379] SpeechWorkerTests-product
+[80 / 356]
+[96 / 360] AmapoaniCore
+[138 / 383]
+[176 / 382] CapsuleLayoutTests-product
+[190 / 388]
+[208 / 386] AmapoaniDesktopTests-product
+[210 / 384] SettingsTests-product
+[229 / 397] FluidAudio
+[231 / 397] FluidAudio
+[238 / 398] AmapoaniSpeech
+[243 / 413] AmapoaniSpeech
+[247 / 413] AmapoaniSpeech
+[254 / 413] ahampo-speech-product
+[256 / 412] AudioEngineTests-product
+[261 / 414] ahampo-speech-product
+[267 / 409] ahampo-speech-product
+[275 / 402] AHAMPO-product
+[280 / 404] FluidAudio
+[282 / 404] FluidAudio
+[323 / 404]
+[332 / 413] DictationTests-product
+[360 / 419] AudioEngineTests-product
+[374 / 438] SpeechWorkerTests-product
+[387 / 438] AmapoaniSpeechTests-product
+[391 / 438] AmapoaniSpeechTests-product
+[404 / 438]
+[411 / 438] AHAMPO-product
+[416 / 430] SpeechWorkerTests-product
+[416 / 428] AmapoaniSpeechTests-product
+[418 / 428] AmapoaniSpeechTests-product
+[420 / 426] AudioEngineTests-product
+[422 / 426] AudioEngineTests-product
+Build complete! (10.82 sec)
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Audio sample snapshots" started.
+◇ Suite "Audio playback" started.
+◇ Suite "Audio capture" started.
+◇ Suite "Speech audio gate and real engines" started.
+◇ Suite "Offline audio playback" started.
+◇ Suite "Audio resampler" started.
+◇ Test "Position resets after stop, seek, and a new start" started.
+◇ Test "Capture keeps quiet audio without an energy threshold" started.
+◇ Test "Playback stores 16-bit audio and refuses mismatched sample rates" started.
+◇ Test "Two hundred rapid seeks stay bounded and end within 50 ms of the target" started.
+◇ Test "Playback honors only the latest pending seek and survives stop or pause while waiting" started.
+◇ Test "Capture stops at its frame limit" started.
+◇ Test "Finish while waiting beyond received audio ends once at the end" started.
+◇ Test "Snapshots stay correct while audio is appended concurrently" started.
+◇ Test "Playback queues at most three chunks and plays while more arrive" started.
+◇ Test "Seeking before audio waits and a zero seek clears the wait" started.
+◇ Test "Playback seeks within received audio and waits beyond it" started.
+◇ Test "Stale configuration-change callback from an old recording is ignored" started.
+➜ Test "Silence, white noise and shaped noise insert no text" skipped: "AMAPOANI_SPEECH_MODELS does not point to Parakeet"
+◇ Test "Capture survives device changes and pauses with a clear state when input is gone" started.
+◇ Test "A long snapshot copy does not hold the lock against an append" started.
+◇ Test "Stale queued completion and end signals do not affect a new start" started.
+◇ Test "After finish, seeking to or beyond the end ends once" started.
+◇ Test "Speech gate refuses only digital silence and recordings under 0.3 seconds" started.
+◇ Test "Snapshot lock time stays tiny for a 60 minute recording" started.
+◇ Test "Playback reports device failures and ignores stale completions" started.
+◇ Test "Playback handles a configuration change while configure or play is starting" started.
+◇ Test "Capture records readable 16 kHz mono samples with level and elapsed time" started.
+◇ Test "Queued loss from an old recording is not reported in a new recording" started.
+◇ Test "Time limit is 1 to 60 minutes and reports once without clearing audio" started.
+◇ Test "Audio callback allocates no memory and holds its lock under 50 microseconds" started.
+◇ Test "Queued loss callback survives reset before main actor delivery" started.
+◇ Test "Stale queued configuration change is ignored after a new start" started.
+◇ Test "Capture reports unavailable input and device start failures" started.
+◇ Test "Input disappearing during start leaves a clear non-recording state" started.
+◇ Test "Playback reports audio-time position and clamps speed to 50-200 percent" started.
+◇ Test "Default ring holds at least two seconds at 96 kHz stereo without loss" started.
+◇ Test "Capture reports failed restarts and keeps captured audio" started.
+◇ Test "Offline playback preserves pitch at 200 percent and reports audio time" started.
+◇ Test "Capture stops the device when released while recording" started.
+◇ Test "Resampler attenuates a 10 kHz tone at 48 kHz by at least 50 dB" started.
+➜ Test "Five real room recordings insert no text" skipped: "AMAPOANI_SPEECH_MODELS and AMAPOANI_ROOM_RECORDINGS are required"
+➜ Test "All 90 bake-off English clips reach the engine and return text" skipped: "AMAPOANI_SPEECH_MODELS and AMAPOANI_BAKEOFF must point to Parakeet and clips"
+◇ Test "Offline position resets after stop, seek, and a new start" started.
+◇ Test "Offline playback slows to 50 percent without changing pitch" started.
+◇ Test "Resampler keeps exact cumulative length for uneven and tiny chunks" started.
+◇ Test "Capture drops are counted, reported once on main, and reset clears them" started.
+◇ Test "Resampler resets state and rejects invalid formats" started.
+◇ Test "A configuration change during resume start is handled" started.
+◇ Test "Playback recovers from device changes without losing position or audio" started.
+◇ Test "Resampler matches length and joins across 44.1 kHz chunks" started.
+◇ Test "Queued limit from an old recording does not stop a new recording" started.
+✔ Test "Resampler resets state and rejects invalid formats" passed after 0.034 seconds.
+✔ Test "Resampler matches length and joins across 44.1 kHz chunks" passed after 0.050 seconds.
+✔ Test "Resampler keeps exact cumulative length for uneven and tiny chunks" passed after 0.067 seconds.
+✔ Test "Speech gate refuses only digital silence and recordings under 0.3 seconds" passed after 0.119 seconds.
+✔ Suite "Speech audio gate and real engines" passed after 0.119 seconds.
+✔ Test "Resampler attenuates a 10 kHz tone at 48 kHz by at least 50 dB" passed after 0.127 seconds.
+✔ Suite "Audio resampler" passed after 0.128 seconds.
+METRIC append_lock_wait_during_copy_ms=0.002
+METRIC sample_snapshot_lock_ns=3458
+✔ Test "A long snapshot copy does not hold the lock against an append" passed after 0.254 seconds.
+✔ Test "Snapshot lock time stays tiny for a 60 minute recording" passed after 0.257 seconds.
+METRIC capture_callback_allocations_extra=0
+METRIC rapid_seeks_200_ms=1.08
+✔ Test "Stale configuration-change callback from an old recording is ignored" passed after 1.901 seconds.
+✔ Test "Stale queued completion and end signals do not affect a new start" passed after 2.103 seconds.
+✔ Test "Position resets after stop, seek, and a new start" passed after 2.142 seconds.
+✔ Test "Queued loss from an old recording is not reported in a new recording" passed after 2.141 seconds.
+✔ Test "Queued loss callback survives reset before main actor delivery" passed after 2.141 seconds.
+✔ Test "Two hundred rapid seeks stay bounded and end within 50 ms of the target" passed after 2.142 seconds.
+✔ Test "Default ring holds at least two seconds at 96 kHz stereo without loss" passed after 2.371 seconds.
+✔ Test "Stale queued configuration change is ignored after a new start" passed after 2.515 seconds.
+✔ Test "Finish while waiting beyond received audio ends once at the end" passed after 2.686 seconds.
+✔ Test "Playback queues at most three chunks and plays while more arrive" passed after 2.686 seconds.
+✔ Test "Playback stores 16-bit audio and refuses mismatched sample rates" passed after 2.686 seconds.
+✔ Test "Capture stops at its frame limit" passed after 2.687 seconds.
+✔ Test "Queued limit from an old recording does not stop a new recording" passed after 2.686 seconds.
+✔ Test "Capture keeps quiet audio without an energy threshold" passed after 2.688 seconds.
+✔ Test "After finish, seeking to or beyond the end ends once" passed after 2.688 seconds.
+✔ Test "Playback honors only the latest pending seek and survives stop or pause while waiting" passed after 2.688 seconds.
+✔ Test "Playback seeks within received audio and waits beyond it" passed after 2.706 seconds.
+✔ Test "Playback reports device failures and ignores stale completions" passed after 2.706 seconds.
+✔ Test "Capture stops the device when released while recording" passed after 2.705 seconds.
+✔ Test "Capture reports unavailable input and device start failures" passed after 2.706 seconds.
+✔ Test "Seeking before audio waits and a zero seek clears the wait" passed after 2.706 seconds.
+✔ Test "Input disappearing during start leaves a clear non-recording state" passed after 2.706 seconds.
+✔ Test "Offline playback preserves pitch at 200 percent and reports audio time" passed after 2.707 seconds.
+✔ Test "Offline position resets after stop, seek, and a new start" passed after 2.707 seconds.
+✔ Test "Playback handles a configuration change while configure or play is starting" passed after 2.707 seconds.
+✔ Test "Playback reports audio-time position and clamps speed to 50-200 percent" passed after 2.707 seconds.
+✔ Test "Offline playback slows to 50 percent without changing pitch" passed after 2.707 seconds.
+✔ Suite "Offline audio playback" passed after 2.708 seconds.
+✔ Test "Playback recovers from device changes without losing position or audio" passed after 2.718 seconds.
+✔ Suite "Audio playback" passed after 2.719 seconds.
+✔ Test "Capture drops are counted, reported once on main, and reset clears them" passed after 2.752 seconds.
+✔ Test "Capture reports failed restarts and keeps captured audio" passed after 2.753 seconds.
+✔ Test "Capture records readable 16 kHz mono samples with level and elapsed time" passed after 2.774 seconds.
+✔ Test "Capture survives device changes and pauses with a clear state when input is gone" passed after 2.777 seconds.
+METRIC capture_callback_p99_us_trials=21.38,31.17,7.17,2.29,5.04,3.29,2.12,3.92,3.42
+METRIC capture_callback_p99_us_median=3.92
+✔ Test "Audio callback allocates no memory and holds its lock under 50 microseconds" passed after 2.810 seconds.
+✔ Test "A configuration change during resume start is handled" passed after 2.810 seconds.
+✔ Test "Time limit is 1 to 60 minutes and reports once without clearing audio" passed after 2.999 seconds.
+✔ Suite "Audio capture" passed after 3.000 seconds.
+✔ Test "Snapshots stay correct while audio is appended concurrently" passed after 3.343 seconds.
+✔ Suite "Audio sample snapshots" passed after 3.343 seconds.
+✔ Test run with 46 tests in 6 suites passed after 3.344 seconds.

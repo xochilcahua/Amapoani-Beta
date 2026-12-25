@@ -1,0 +1,36 @@
+== swift build 2>&1 | tail -5 ==
+[332 / 344] FluidAudio
+[334 / 344] FluidAudio
+[340 / 344] AmapoaniFeatures-product
+[340 / 344] ahampo-speech-product
+Build complete! (12.95 sec)
+== swift test 2>&1 | tail -15 ==
+◇ Test speechPlaceholderIsReady() started.
+✔ Test speechPlaceholderIsReady() passed after 0.001 seconds.
+✔ Test run with 1 test in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Test desktopPlaceholderIsReady() started.
+✔ Test desktopPlaceholderIsReady() passed after 0.001 seconds.
+✔ Test run with 1 test in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Test corePlaceholderIsReady() started.
+✔ Test corePlaceholderIsReady() passed after 0.001 seconds.
+✔ Test run with 1 test in 0 suites passed after 0.001 seconds.
+== python3 -m unittest discover -s tests/scripts ==
+...................................
+----------------------------------------------------------------------
+Ran 35 tests in 4.149s
+
+OK
+== python3 scripts/check-no-comments.py --changed main ==
+0 violations
+== python3 -B -m unittest discover -s tests/acceptance ==
+..............
+----------------------------------------------------------------------
+Ran 14 tests in 0.003s
+
+OK

@@ -1,0 +1,45 @@
+commit: 286fc2420a646460d8a43c3872cf0be3508aebec
+== swift package clean ==
+== swift build ==
+[336 / 353] AmapoaniSpeech
+[337 / 353] ahampo-speech-product
+[343 / 357] AHAMPO-product
+[345 / 357] FluidAudio
+[347 / 357] FluidAudio
+[353 / 357] AmapoaniFeatures-product
+[353 / 357] ahampo-speech-product
+Build complete! (11.81 sec)
+== swift test ==
+➜ Test "Kokoro synthesizes Spanish and mixed-language paragraphs" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+➜ Test "Kokoro cancellation stops within one chunk" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+➜ Test "Kokoro streams a 100,000-character input lazily with valid ranges" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+➜ Test "Parakeet transcribes 16 kHz audio with word times" skipped: "AMAPOANI_SPEECH_MODELS does not point to Parakeet assets"
+✔ Suite "Speech engines" passed after 0.010 seconds.
+✔ Test "SynthesisRequest carries one voice per language and validates each" passed after 0.010 seconds.
+✔ Test "A 100,000-character input plans without crashing or truncating" passed after 0.017 seconds.
+✔ Suite "Speech text planning" passed after 0.018 seconds.
+✔ Test "Fake synthesizer stops on cancellation within one chunk" passed after 0.153 seconds.
+✔ Test "Fake synthesizer records producer cancellation" passed after 0.153 seconds.
+✔ Suite "Speech contracts and fakes" passed after 0.153 seconds.
+✔ Suite "Speech follow-up" passed after 0.153 seconds.
+✔ Test run with 44 tests in 7 suites passed after 0.153 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Test desktopPlaceholderIsReady() started.
+✔ Test desktopPlaceholderIsReady() passed after 0.001 seconds.
+✔ Test run with 1 test in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Test corePlaceholderIsReady() started.
+✔ Test corePlaceholderIsReady() passed after 0.001 seconds.
+✔ Test run with 1 test in 0 suites passed after 0.001 seconds.
+== python3 -m unittest discover -s tests/scripts ==
+...............................................
+----------------------------------------------------------------------
+Ran 47 tests in 4.133s
+
+OK
+== python3 scripts/check-no-comments.py --changed main ==
+0 violations

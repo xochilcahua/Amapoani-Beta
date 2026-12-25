@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minimalist Desktop Capsule</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ease-snap: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+      /* Light Mode Tokens */
+      --cap-bg: #FFFFFF;
+      --cap-fg: #111318;
+      --cap-fg-muted: #6B7280;
+      --cap-border: #C8CBD0;
+      --cap-divider: #E5E7EB;
+      --cap-hover: #F3F4F6;
+      --cap-active: #E5E7EB;
+      --cap-shadow: 0 1px 2px rgba(0, 0, 0, 0.14), 0 4px 10px -2px rgba(0, 0, 0, 0.16);
+
+      /* Flat Signal Colors */
+      --cap-red: #D93829;
+      --cap-blue: #2563EB;
+      --cap-blue-track: #E5E7EB;
+      --cap-scroll-thumb: #D1D5DB;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --cap-bg: #15171B;
+        --cap-fg: #F4F5F7;
+        --cap-fg-muted: #8E95A2;
+        --cap-border: #3C3F46;
+        --cap-divider: #272A30;
+        --cap-hover: #22252B;
+        --cap-active: #2C3038;
+        --cap-shadow: 0 2px 4px rgba(0, 0, 0, 0.55), 0 6px 14px -2px rgba(0, 0, 0, 0.45);
+
+        --cap-red: #F05246;
+        --cap-blue: #60A5FA;
+        --cap-blue-track: #272A30;
+        --cap-scroll-thumb: #3F434D;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      height: 100vh;
+      width: 100vw;
+      background: transparent;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      overflow: hidden;
+      user-select: none;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .mono-timer {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.02em;
+      font-size: 11.5px;
+      white-space: nowrap;
+      margin-left: 8px;
+    }
+
+    /* =========================================================
+       FLOATING CAPSULE CONTAINER (BOTTOM-ANCHORED)
+       ========================================================= */
+    #capsule {
+      position: fixed;
+      background: var(--cap-bg);
+      color: var(--cap-fg);
+      border: 1px solid var(--cap-border);
+      border-radius: 6px;
+      box-shadow: var(--cap-shadow);
+      overflow: hidden;
+      z-index: 50;
+      cursor: grab;
+      transition: background-color 140ms ease, border-color 140ms ease, box-shadow 140ms ease;
+    }
+
+    #capsule.dragging {
+      cursor: grabbing;
+    }
+
+    /* Flush 3px Left Dictation Stripe */
+    .dictation-stripe {
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: var(--cap-red);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 10;
+    }
+
+    #capsule.is-dictating .dictation-stripe {
+      opacity: 1;
+    }
+
+    /* Idle Edge Ticks (2px red left, 2px blue right) */
+    .idle-tick-left,
+    .idle-tick-right {
+      position: absolute;
+      top: 8px;
+      bottom: 8px;
+      width: 2px;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 10;
+    }
+
+    .idle-tick-left {
+      left: 0;
+      background: var(--cap-red);
+    }
+
+    .idle-tick-right {
+      right: 0;
+      background: var(--cap-blue);
+    }
+
+    #capsule.is-idle .idle-tick-left,
+    #capsule.is-idle .idle-tick-right {
+      opacity: 1;
+    }
+
+    /* Layout Rows */
+    .cap-row {
+      height: 36px;
+      padding: 0 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .cap-row.dictate-pad {
+      padding-left: 12px;
+    }
+
+    .cap-row.playback-pad {
+      position: relative;
+      padding-bottom: 2px;
+    }
+
+    .cap-group {
+      display: flex;
+      align-items: center;
+      gap: 2px;
+    }
+
+    .cap-divider {
+      height: 1px;
+      background: var(--cap-divider);
+      width: 100%;
+    }
+
+    /* Bare Icon Buttons (Zero circular halos, crisp 4px hover fill) */
+    .cap-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 4px;
+      border: none;
+      background: transparent;
+      color: var(--cap-fg);
+      cursor: pointer;
+      padding: 0;
+      flex-shrink: 0;
+      transition: background-color 110ms ease, color 110ms ease;
+    }
+
+    .cap-btn:hover {
+      background: var(--cap-hover);
+    }
+
+    .cap-btn:active {
+      background: var(--cap-active);
+    }
+
+    .cap-btn.muted {
+      color: var(--cap-fg-muted);
+    }
+
+    .cap-btn.muted:hover {
+      color: var(--cap-fg);
+    }
+
+    .cap-btn svg {
+      width: 16px;
+      height: 16px;
+      display: block;
+    }
+
+    /* Fixed-Bound Drafting / Read-Along Textarea (3-4 lines max) */
+    .cap-textarea-fixed {
+      width: 100%;
+      min-height: 72px;
+      max-height: 108px;
+      height: 92px;
+      overflow-y: auto;
+      background: transparent;
+      color: var(--cap-fg);
+      border: none;
+      outline: none;
+      resize: none;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 14px;
+      line-height: 1.55;
+      padding: 10px 14px;
+      display: block;
+      user-select: text;
+      cursor: text;
+    }
+
+    /* Auto-Growing Dictation Textarea */
+    .cap-textarea-dictate {
+      width: 100%;
+      min-height: 64px;
+      max-height: 260px;
+      overflow-y: auto;
+      background: transparent;
+      color: var(--cap-fg);
+      border: none;
+      outline: none;
+      resize: none;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 14px;
+      line-height: 1.55;
+      padding: 10px 14px;
+      display: block;
+      user-select: text;
+      cursor: text;
+    }
+
+    .cap-textarea-fixed::placeholder,
+    .cap-textarea-dictate::placeholder {
+      color: var(--cap-fg-muted);
+    }
+
+    /* Read-Along Container (Same 3-4 line bounds as drafting textarea) */
+    .read-along-box {
+      min-height: 72px;
+      max-height: 108px;
+      overflow-y: auto;
+      padding: 10px 14px;
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--cap-fg);
+      cursor: text;
+      user-select: text;
+      word-wrap: break-word;
+    }
+
+    .read-along-box::-webkit-scrollbar,
+    .cap-textarea-fixed::-webkit-scrollbar,
+    .cap-textarea-dictate::-webkit-scrollbar {
+      width: 4px;
+    }
+
+    .read-along-box::-webkit-scrollbar-track,
+    .cap-textarea-fixed::-webkit-scrollbar-track,
+    .cap-textarea-dictate::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    .read-along-box::-webkit-scrollbar-thumb,
+    .cap-textarea-fixed::-webkit-scrollbar-thumb,
+    .cap-textarea-dictate::-webkit-scrollbar-thumb {
+      background: var(--cap-scroll-thumb);
+      border-radius: 2px;
+    }
+
+    /* Swiss Minimalist Read-Along Highlighting (100% spoken vs 40% unspoken) */
+    .ra-word {
+      transition: opacity 120ms ease;
+    }
+
+    .ra-word.spoken {
+      opacity: 1;
+    }
+
+    .ra-word.unspoken {
+      opacity: 0.40;
+    }
+
+    /* Flush Bottom Playback Progress Bar + Hover-to-Scrub Dot */
+    .scrub-zone {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 10px;
+      cursor: pointer;
+      z-index: 15;
+      display: flex;
+      align-items: flex-end;
+    }
+
+    .scrub-track {
+      position: relative;
+      width: 100%;
+      height: 2px;
+      background: var(--cap-blue-track);
+      transition: height 130ms var(--ease-snap);
+    }
+
+    .scrub-zone:hover .scrub-track,
+    .scrub-zone.scrubbing .scrub-track {
+      height: 4px;
+    }
+
+    .scrub-fill {
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      background: var(--cap-blue);
+      width: 0%;
+      pointer-events: none;
+    }
+
+    .scrub-dot {
+      position: absolute;
+      top: 50%;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--cap-blue);
+      transform: translate(-50%, -50%) scale(0);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 130ms var(--ease-snap), opacity 110ms ease;
+      box-shadow: 0 0 0 1.5px var(--cap-bg);
+    }
+
+    .scrub-zone:hover .scrub-dot,
+    .scrub-zone.scrubbing .scrub-dot {
+      transform: translate(-50%, -50%) scale(1);
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <div id="capsule" role="region" aria-label="Voice Dictation and Read-Along Capsule">
+    <div class="dictation-stripe" aria-hidden="true"></div>
+    <div class="idle-tick-left" aria-hidden="true"></div>
+    <div class="idle-tick-right" aria-hidden="true"></div>
+    <div id="capsuleInner"></div>
+  </div>
+
+  <script>
+    const ICONS = {
+      mic: `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5.75" y="2" width="4.5" height="7.5" rx="2.25"/><path d="M3.25 7.5a4.75 4.75 0 0 0 9.5 0"/><path d="M8 12.25V14.25"/></svg>`,
+      paste: `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3H4.25A1.25 1.25 0 0 0 3 4.25v8.5A1.25 1.25 0 0 0 4.25 14h7.5A1.25 1.25 0 0 0 13 12.75v-8.5A1.25 1.25 0 0 0 11.75 3H10"/><rect x="5.75" y="1.75" width="4.5" height="2.5" rx="0.75"/></svg>`,
+      speaker: `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.25h2.25L8 3.5v9L4.75 9.75H2.5a.5.5 0 0 1-.5-.5v-2.5a.5.5 0 0 1 .5-.5Z"/><path d="M10.75 5.75a3.25 3.25 0 0 1 0 4.5"/><path d="M12.75 3.75a6 6 0 0 1 0 8.5"/></svg>`,
+      pause: `<svg viewBox="0 0 16 16" fill="currentColor"><rect x="4" y="3" width="2.5" height="10" rx="0.6"/><rect x="9.5" y="3" width="2.5" height="10" rx="0.6"/></svg>`,
+      play: `<svg viewBox="0 0 16 16" fill="currentColor"><path d="M4.5 3.25a.6.6 0 0 1 .9-.52l7.2 4.75a.6.6 0 0 1 0 1.04l-7.2 4.75a.6.6 0 0 1-.9-.52v-9.5Z"/></svg>`,
+      stop: `<svg viewBox="0 0 16 16" fill="currentColor"><rect x="3.75" y="3.75" width="8.5" height="8.5" rx="1"/></svg>`,
+      chevUp: `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10l4-4 4 4"/></svg>`,
+      chevDown: `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l4 4 4-4"/></svg>`,
+      copy: `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="5.5" width="8" height="8" rx="1.2"/><path d="M10.5 5.5V3.75A1.25 1.25 0 0 0 9.25 2.5h-5.5A1.25 1.25 0 0 0 2.5 3.75v5.5a1.25 1.25 0 0 0 1.25 1.25H5.5"/></svg>`,
+      check: `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.25 8.5l3 3 6.5-6.5"/></svg>`,
+      clearX: `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.25 4.25l7.5 7.5m0-7.5l-7.5 7.5"/></svg>`
+    };
+
+    const DEMO_WHISPER_CHUNKS = [
+      "Since it occupies a fair amount of time ",
+      "and space in my life because I use it all the time, ",
+      "stopping dictation now opens the drafting card directly."
+    ];
+
+    const state = {
+      // 'idle' | 'dictate-compact' | 'dictate-expanded' | 'playback-compact' | 'playback-expanded'
+      mode: 'idle',
+
+      dictatingPaused: false,
+      dictationSeconds: 0,
+      dictationText: '',
+      whisperIdx: 0,
+      dictationTimerId: null,
+      whisperTimerId: null,
+
+      playbackPaused: true,
+      playbackCurrent: 0,
+      playbackTotal: 0,
+      draftText: '',
+      playbackTimerId: null,
+
+      justCopied: false,
+      isScrubbing: false
+    };
+
+    const capsule = document.getElementById('capsule');
+    const capsuleInner = document.getElementById('capsuleInner');
+
+    function fmtTime(sec) {
+      const s = Math.max(0, Math.floor(sec));
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return `${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}`;
+    }
+
+    function calcDuration(text) {
+      const trimmed = (text || '').trim();
+      if (!trimmed) return 0;
+      return Math.max(4, Math.round(trimmed.split(/\s+/).length * 0.45));
+    }
+
+    function syncDictateTextareaHeight(ta) {
+      if (!ta) return;
+      ta.style.height = 'auto';
+      ta.style.height = `${Math.min(260, Math.max(64, ta.scrollHeight))}px`;
+    }
+
+    function clearTimers() {
+      if (state.dictationTimerId) clearInterval(state.dictationTimerId);
+      if (state.whisperTimerId) clearInterval(state.whisperTimerId);
+      if (state.playbackTimerId) clearInterval(state.playbackTimerId);
+      state.dictationTimerId = null;
+      state.whisperTimerId = null;
+      state.playbackTimerId = null;
+    }
+
+    function startDictation(expanded = false) {
+      clearTimers();
+      state.mode = expanded ? 'dictate-expanded' : 'dictate-compact';
+      state.dictatingPaused = false;
+      state.dictationSeconds = 0;
+      state.dictationText = '';
+      state.whisperIdx = 0;
+
+      state.dictationTimerId = setInterval(() => {
+        if (!state.dictatingPaused) {
+          state.dictationSeconds += 1;
+          const el = capsule.querySelector('[data-dictate-timer]');
+          if (el) el.textContent = fmtTime(state.dictationSeconds);
+        }
+      }, 1000);
+
+      state.whisperTimerId = setInterval(() => {
+        if (!state.dictatingPaused && state.whisperIdx < DEMO_WHISPER_CHUNKS.length) {
+          state.dictationText += DEMO_WHISPER_CHUNKS[state.whisperIdx++];
+          const ta = capsule.querySelector('#dictateTextarea');
+          if (ta) {
+            ta.value = state.dictationText;
+            syncDictateTextareaHeight(ta);
+          }
+        }
+      }, 900);
+
+      renderCapsule();
+    }
+
+    function stopDictationToDraft() {
+      clearTimers();
+      const transcript = (state.dictationText || '').trim();
+      if (transcript) state.draftText = transcript;
+      state.playbackTotal = calcDuration(state.draftText);
+      state.playbackCurrent = 0;
+      state.playbackPaused = true;
+      state.mode = 'playback-expanded';
+      renderCapsule();
+    }
+
+    async function handleIdlePaste() {
+      clearTimers();
+      try {
+        if (navigator.clipboard && navigator.clipboard.readText) {
+          const clip = (await navigator.clipboard.readText()) || '';
+          if (clip.trim()) state.draftText = clip.trim();
+        }
+      } catch (_) {}
+
+      state.playbackTotal = calcDuration(state.draftText);
+      state.playbackCurrent = 0;
+      state.playbackPaused = true;
+      state.mode = 'playback-expanded';
+      renderCapsule();
+    }
+
+    function startPlayback(expanded = false) {
+      clearTimers();
+      state.playbackTotal = calcDuration(state.draftText);
+      if (state.playbackTotal === 0) {
+        state.playbackPaused = true;
+        state.mode = 'playback-expanded';
+        renderCapsule();
+        return;
+      }
+
+      if (state.playbackCurrent >= state.playbackTotal) state.playbackCurrent = 0;
+      state.playbackPaused = false;
+      state.mode = expanded ? 'playback-expanded' : 'playback-compact';
+
+      state.playbackTimerId = setInterval(() => {
+        if (!state.playbackPaused && !state.isScrubbing) {
+          state.playbackCurrent += 0.1;
+          if (state.playbackCurrent >= state.playbackTotal) {
+            state.playbackCurrent = state.playbackTotal;
+            state.playbackPaused = true;
+            clearTimers();
+            renderCapsule();
+            return;
+          }
+          updatePlaybackUI();
+        }
+      }, 100);
+
+      renderCapsule();
+    }
+
+    function updatePlaybackUI() {
+      const pct = state.playbackTotal > 0
+        ? Math.min(100, Math.max(0, (state.playbackCurrent / state.playbackTotal) * 100))
+        : 0;
+
+      const timerEl = capsule.querySelector('[data-playback-timer]');
+      if (timerEl) {
+        timerEl.textContent = `${fmtTime(state.playbackCurrent)} / ${fmtTime(state.playbackTotal)}`;
+      }
+
+      const fillEl = capsule.querySelector('.scrub-fill');
+      const dotEl = capsule.querySelector('.scrub-dot');
+      if (fillEl) fillEl.style.width = `${pct}%`;
+      if (dotEl) dotEl.style.left = `${pct}%`;
+
+      const raBox = capsule.querySelector('#readAlongBox');
+      if (raBox && !state.playbackPaused) {
+        const words = raBox.querySelectorAll('.ra-word');
+        const activeIdx = Math.floor((pct / 100) * words.length);
+        words.forEach((span, idx) => {
+          span.classList.toggle('spoken', idx <= activeIdx);
+          span.classList.toggle('unspoken', idx > activeIdx);
+        });
+      }
+    }
+
+    function copyTextToClipboard(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text || '').catch(() => {});
+      }
+      state.justCopied = true;
+      renderCapsule();
+      setTimeout(() => {
+        state.justCopied = false;
+        renderCapsule();
+      }, 1000);
+    }
+
+    function clampCapsuleToViewport() {
+      const rect = capsule.getBoundingClientRect();
+      const maxLeft = Math.max(12, window.innerWidth - rect.width - 12);
+      const currentLeft = parseFloat(capsule.style.left) || 0;
+      if (currentLeft > maxLeft) capsule.style.left = `${maxLeft}px`;
+      if (currentLeft < 12) capsule.style.left = '12px';
+    }
+
+    function renderCapsule() {
+      const isIdle = state.mode === 'idle';
+      const isDictating = state.mode === 'dictate-compact' || state.mode === 'dictate-expanded';
+
+      capsule.classList.toggle('is-idle', isIdle);
+      capsule.classList.toggle('is-dictating', isDictating);
+
+      const copySvg = state.justCopied ? ICONS.check : ICONS.copy;
+
+      if (state.mode === 'idle') {
+        capsule.style.width = '116px';
+        capsuleInner.innerHTML = `
+          <div class="cap-row">
+            <button class="cap-btn" id="btnIdleMic" title="Dictate">${ICONS.mic}</button>
+            <button class="cap-btn" id="btnIdlePaste" title="Paste & open drafting">${ICONS.paste}</button>
+            <button class="cap-btn" id="btnIdleSpeaker" title="Read aloud">${ICONS.speaker}</button>
+          </div>
+        `;
+      } else if (state.mode === 'dictate-compact') {
+        capsule.style.width = '210px';
+        capsuleInner.innerHTML = `
+          <div class="cap-row dictate-pad">
+            <div class="cap-group">
+              <button class="cap-btn" id="btnDictatePause" title="${state.dictatingPaused ? 'Resume' : 'Pause'}">
+                ${state.dictatingPaused ? ICONS.play : ICONS.pause}
+              </button>
+              <button class="cap-btn" id="btnDictateStop" title="Stop & open drafting">${ICONS.stop}</button>
+              <span class="mono-timer" data-dictate-timer>${fmtTime(state.dictationSeconds)}</span>
+            </div>
+            <button class="cap-btn muted" id="btnDictateExpand" title="Expand live transcript">${ICONS.chevUp}</button>
+          </div>
+        `;
+      } else if (state.mode === 'dictate-expanded') {
+        capsule.style.width = '360px';
+        capsuleInner.innerHTML = `
+          <div style="padding-left: 3px;">
+            <textarea id="dictateTextarea" class="cap-textarea-dictate" placeholder="Listening...">${state.dictationText}</textarea>
+            <div class="cap-divider"></div>
+            <div class="cap-row">
+              <div class="cap-group">
+                <button class="cap-btn" id="btnDictatePause" title="${state.dictatingPaused ? 'Resume' : 'Pause'}">
+                  ${state.dictatingPaused ? ICONS.play : ICONS.pause}
+                </button>
+                <button class="cap-btn" id="btnDictateStop" title="Stop & open drafting">${ICONS.stop}</button>
+                <span class="mono-timer" data-dictate-timer>${fmtTime(state.dictationSeconds)}</span>
+              </div>
+              <button class="cap-btn muted" id="btnDictateCollapse" title="Collapse">${ICONS.chevDown}</button>
+            </div>
+          </div>
+        `;
+        syncDictateTextareaHeight(capsule.querySelector('#dictateTextarea'));
+      } else if (state.mode === 'playback-compact') {
+        capsule.style.width = '256px';
+        capsuleInner.innerHTML = `
+          <div class="cap-row playback-pad">
+            <div class="cap-group">
+              <button class="cap-btn" id="btnPlayPause" title="${state.playbackPaused ? 'Play' : 'Pause'}">
+                ${state.playbackPaused ? ICONS.play : ICONS.pause}
+              </button>
+              <button class="cap-btn" id="btnPlayStop" title="Stop">${ICONS.stop}</button>
+              <span class="mono-timer" data-playback-timer>${fmtTime(state.playbackCurrent)} / ${fmtTime(state.playbackTotal)}</span>
+            </div>
+            <button class="cap-btn muted" id="btnPlayExpand" title="Expand Read-Along / Draft">${ICONS.chevUp}</button>
+            ${state.playbackTotal > 0 ? `
+              <div class="scrub-zone" id="scrubZone">
+                <div class="scrub-track"><div class="scrub-fill"></div><div class="scrub-dot"></div></div>
+              </div>
+            ` : ''}
+          </div>
+        `;
+        updatePlaybackUI();
+      } else if (state.mode === 'playback-expanded') {
+        capsule.style.width = '360px';
+        const isPlaying = !state.playbackPaused;
+        const topMarkup = isPlaying
+          ? `<div id="readAlongBox" class="read-along-box" title="Click anywhere to pause and edit">
+              ${state.draftText.split(/(\s+)/).map(t => t.trim() ? `<span class="ra-word">${t}</span>` : t).join('')}
+             </div>`
+          : `<textarea id="draftTextarea" class="cap-textarea-fixed" placeholder="Type or paste text to read aloud...">${state.draftText}</textarea>`;
+
+        capsuleInner.innerHTML = `
+          <div style="position: relative; padding-bottom: 2px;">
+            ${topMarkup}
+            <div class="cap-divider"></div>
+            <div class="cap-row">
+              <div class="cap-group">
+                <button class="cap-btn" id="btnPlayPause" title="${state.playbackPaused ? 'Play' : 'Pause'}">
+                  ${state.playbackPaused ? ICONS.play : ICONS.pause}
+                </button>
+                <button class="cap-btn" id="btnPlayStop" title="Reset playback">${ICONS.stop}</button>
+                <span class="mono-timer" data-playback-timer>${fmtTime(state.playbackCurrent)} / ${fmtTime(state.playbackTotal)}</span>
+              </div>
+              <div class="cap-group">
+                <button class="cap-btn muted" id="btnCopyDraft" title="Copy text">${copySvg}</button>
+                <button class="cap-btn muted" id="btnClearDraft" title="Clear text">${ICONS.clearX}</button>
+                <button class="cap-btn muted" id="btnPlayCollapse" title="Collapse">${ICONS.chevDown}</button>
+              </div>
+            </div>
+            ${state.playbackTotal > 0 ? `
+              <div class="scrub-zone" id="scrubZone">
+                <div class="scrub-track"><div class="scrub-fill"></div><div class="scrub-dot"></div></div>
+              </div>
+            ` : ''}
+          </div>
+        `;
+        updatePlaybackUI();
+      }
+
+      bindEvents();
+      clampCapsuleToViewport();
+    }
+
+    function bindEvents() {
+      const $ = (sel) => capsule.querySelector(sel);
+
+      if ($('#btnIdleMic')) $('#btnIdleMic').onclick = () => startDictation(false);
+      if ($('#btnIdlePaste')) $('#btnIdlePaste').onclick = handleIdlePaste;
+      if ($('#btnIdleSpeaker')) $('#btnIdleSpeaker').onclick = () => startPlayback(false);
+
+      if ($('#btnDictatePause')) $('#btnDictatePause').onclick = () => {
+        state.dictatingPaused = !state.dictatingPaused;
+        renderCapsule();
+      };
+      if ($('#btnDictateStop')) $('#btnDictateStop').onclick = stopDictationToDraft;
+      if ($('#btnDictateExpand')) $('#btnDictateExpand').onclick = () => { state.mode = 'dictate-expanded'; renderCapsule(); };
+      if ($('#btnDictateCollapse')) $('#btnDictateCollapse').onclick = () => { state.mode = 'dictate-compact'; renderCapsule(); };
+
+      if ($('#dictateTextarea')) {
+        $('#dictateTextarea').addEventListener('input', (e) => {
+          state.dictationText = e.target.value;
+          syncDictateTextareaHeight(e.target);
+        });
+      }
+
+      if ($('#btnPlayPause')) $('#btnPlayPause').onclick = () => {
+        if (state.playbackPaused) {
+          startPlayback(state.mode === 'playback-expanded');
+        } else {
+          state.playbackPaused = true;
+          clearTimers();
+          renderCapsule();
+        }
+      };
+
+      if ($('#btnPlayStop')) $('#btnPlayStop').onclick = () => {
+        clearTimers();
+        state.playbackCurrent = 0;
+        state.playbackPaused = true;
+        if (state.mode === 'playback-compact') state.mode = 'idle';
+        renderCapsule();
+      };
+
+      if ($('#btnPlayExpand')) $('#btnPlayExpand').onclick = () => { state.mode = 'playback-expanded'; renderCapsule(); };
+      if ($('#btnPlayCollapse')) $('#btnPlayCollapse').onclick = () => {
+        state.mode = (state.playbackPaused && state.playbackCurrent === 0) ? 'idle' : 'playback-compact';
+        renderCapsule();
+      };
+
+      if ($('#readAlongBox')) {
+        $('#readAlongBox').onclick = () => {
+          state.playbackPaused = true;
+          clearTimers();
+          renderCapsule();
+          if ($('#draftTextarea')) $('#draftTextarea').focus();
+        };
+      }
+
+      if ($('#draftTextarea')) {
+        $('#draftTextarea').addEventListener('input', (e) => {
+          state.draftText = e.target.value;
+          state.playbackTotal = calcDuration(state.draftText);
+          if (state.playbackCurrent > state.playbackTotal) state.playbackCurrent = 0;
+          const timerEl = $('[data-playback-timer]');
+          if (timerEl) timerEl.textContent = `${fmtTime(state.playbackCurrent)} / ${fmtTime(state.playbackTotal)}`;
+        });
+      }
+
+      if ($('#btnCopyDraft')) $('#btnCopyDraft').onclick = () => copyTextToClipboard(state.draftText);
+      if ($('#btnClearDraft')) $('#btnClearDraft').onclick = () => {
+        clearTimers();
+        state.draftText = '';
+        state.playbackCurrent = 0;
+        state.playbackTotal = 0;
+        state.playbackPaused = true;
+        renderCapsule();
+        if ($('#draftTextarea')) $('#draftTextarea').focus();
+      };
+
+      const scrubZone = $('#scrubZone');
+      if (scrubZone) {
+        const seekTo = (clientX) => {
+          const rect = scrubZone.getBoundingClientRect();
+          const ratio = Math.min(1, Math.max(0, (clientX - rect.left) / rect.width));
+          state.playbackCurrent = ratio * state.playbackTotal;
+          updatePlaybackUI();
+        };
+        scrubZone.addEventListener('mousedown', (e) => {
+          e.stopPropagation();
+          state.isScrubbing = true;
+          scrubZone.classList.add('scrubbing');
+          seekTo(e.clientX);
+          const onMove = (ev) => seekTo(ev.clientX);
+          const onUp = () => {
+            state.isScrubbing = false;
+            scrubZone.classList.remove('scrubbing');
+            window.removeEventListener('mousemove', onMove);
+            window.removeEventListener('mouseup', onUp);
+          };
+          window.addEventListener('mousemove', onMove);
+          window.addEventListener('mouseup', onUp);
+        });
+      }
+    }
+
+    // Bottom-anchored dragging
+    let isDragging = false, startX = 0, startY = 0, startLeft = 0, startBottom = 0;
+
+    capsule.style.left = `${Math.round(window.innerWidth / 2 - 58)}px`;
+    capsule.style.bottom = '48px';
+
+    capsule.addEventListener('mousedown', (e) => {
+      if (e.target.closest('button, textarea, #readAlongBox, #scrubZone')) return;
+      isDragging = true;
+      capsule.classList.add('dragging');
+      startX = e.clientX;
+      startY = e.clientY;
+      startLeft = parseFloat(capsule.style.left) || 0;
+      startBottom = parseFloat(capsule.style.bottom) || 48;
+    });
+
+    window.addEventListener('mousemove', (e) => {
+      if (!isDragging) return;
+      const maxLeft = Math.max(12, window.innerWidth - capsule.offsetWidth - 12);
+      const maxBottom = Math.max(12, window.innerHeight - capsule.offsetHeight - 12);
+      capsule.style.left = `${Math.min(maxLeft, Math.max(12, startLeft + (e.clientX - startX)))}px`;
+      capsule.style.bottom = `${Math.min(maxBottom, Math.max(12, startBottom - (e.clientY - startY)))}px`;
+    });
+
+    window.addEventListener('mouseup', () => {
+      isDragging = false;
+      capsule.classList.remove('dragging');
+    });
+
+    window.addEventListener('resize', clampCapsuleToViewport);
+    renderCapsule();
+  </script>
+</body>
+</html>

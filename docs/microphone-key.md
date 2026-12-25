@@ -9,7 +9,7 @@ Amapoani configures the built-in keyboard during setup and when it launches with
 ## If setup fails
 
 - **No supported built-in microphone key.** Use the displayed global shortcut. An external keyboard can send F13 once the option is successfully set up on a supported Mac.
-- **The keyboard already has a remap.** Amapoani leaves existing remaps intact. If you choose to remove the competing remap in the tool that created it, return to Amapoani and click **Try Again**.
+- **Another tool already remaps the microphone key.** Amapoani leaves that remap intact. If you choose to remove it in the tool that created it, return to Amapoani and click **Try Again**. Remaps of other keys can stay; Amapoani keeps them.
 - **macOS didn't apply the change.** Click **Try Again**. If macOS shows a permission prompt, read it and choose whether to allow the keyboard change. The global shortcut remains usable.
 - **The key opens Apple Dictation.** Verify Amapoani says **Ready**. Check **System Settings → Keyboard → Dictation** if you also assigned an Apple Dictation shortcut to that key.
 

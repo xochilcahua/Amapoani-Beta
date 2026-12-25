@@ -1,0 +1,318 @@
+{
+ "assetSet": "kokoro-base",
+ "fileCount": 62,
+ "files": [
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base-index-v3.json",
+   "sha256": "2315097dc9317a8ccaaa2111f50b6c2862964974f5f68a32c79a9795d69f68d4",
+   "size": 4139
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroAlbert.mlmodelc/analytics/coremldata.bin",
+   "sha256": "14a61873d8759a38b79c93f9021ae865f408f56301209a0168dbfc2283265ccd",
+   "size": 243
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroAlbert.mlmodelc/coremldata.bin",
+   "sha256": "c881d05cd2e43e65c8aacb63859f9df92ed2f42d9cee530cda8aeec34909a2a9",
+   "size": 433
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroAlbert.mlmodelc/model.mil",
+   "sha256": "9ef56471e669985e5d16a0c0857b319d197fc23d271ef0b4288e5cdd00fb0fc5",
+   "size": 101486
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroAlbert.mlmodelc/weights/weight.bin",
+   "sha256": "36089a39359b800d3e2c60e5e8ac9217d8f2d1010a8b9273192290e621f1fabc",
+   "size": 5718848
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroNoise_v2.mlmodelc/analytics/coremldata.bin",
+   "sha256": "53af6bf61482f6002bdb6e3a62f30774cde6e96411aebd888222a34b369f3d04",
+   "size": 243
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroNoise_v2.mlmodelc/coremldata.bin",
+   "sha256": "cb96f938858dca1e511c329dcc25950b78e6cccaf81811b3f4dd7e2879aaa990",
+   "size": 440
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroNoise_v2.mlmodelc/model.mil",
+   "sha256": "10e1c8cc333bd29678220da148916f2bce3015b265a5cf391b1866e72a2a8644",
+   "size": 93153
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroNoise_v2.mlmodelc/weights/weight.bin",
+   "sha256": "1102fc2d31dfcfe3de3978a4c78b65202ff8b0a4d55a9304213bd4e8bda66bc2",
+   "size": 4580160
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroPostAlbert.mlmodelc/analytics/coremldata.bin",
+   "sha256": "6640044c875505382edbc361cdd56f3f1c30f082953e0f9473a31ae3f71e6c43",
+   "size": 243
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroPostAlbert.mlmodelc/coremldata.bin",
+   "sha256": "334952cdfaf3d8ae6798d679dece233c95b34deff0ca67215855eb534c4d8fe6",
+   "size": 556
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroPostAlbert.mlmodelc/model.mil",
+   "sha256": "a75c0b48f24f93a49edbc4fd374152917ef52149adec8d0b7638ac40d830940a",
+   "size": 60048
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroPostAlbert.mlmodelc/weights/weight.bin",
+   "sha256": "e4f300a23cc2e05d38680d9fc94681cc722d445076d1d248f83255122ba091c8",
+   "size": 13806464
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroProsody_v2.mlmodelc/analytics/coremldata.bin",
+   "sha256": "804d7d2e9a8fed345cedb57da61bd27fdd95db22a070cfa7d42ccd4f8e80a443",
+   "size": 243
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroProsody_v2.mlmodelc/coremldata.bin",
+   "sha256": "db8776a4896f690fd254cdb68a4551c168411c9b3fb98219630215bc3c357986",
+   "size": 421
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroProsody_v2.mlmodelc/model.mil",
+   "sha256": "e6acad9f44d70b1dba0aea6a5d25ee4edf68fe8f2933399ee81f70ace61cbc8b",
+   "size": 73353
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroProsody_v2.mlmodelc/weights/weight.bin",
+   "sha256": "70eea4cd2523992fa1fea840e31ab6f4fdd69c1598e220985a2ae6ea5da1e944",
+   "size": 8513664
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroTail_v2.mlmodelc/analytics/coremldata.bin",
+   "sha256": "a06e4b91c2b8a8be3ff701558a5f1f6484921f948202663fe6df78f248d42222",
+   "size": 243
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroTail_v2.mlmodelc/coremldata.bin",
+   "sha256": "527271f6df56cc308a5f89374c92108aef7b837ab15f0ba4900d555588dbd905",
+   "size": 392
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroTail_v2.mlmodelc/metadata.json",
+   "sha256": "7708ecc145eecf8e3ef5ef8979ea7a4f77d04c8da787454c6d9190e5300fc50b",
+   "size": 1872
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroTail_v2.mlmodelc/model.mil",
+   "sha256": "b0b8fd573bac76ba7eb85730eeb25538fc7f1c666ecbf939fd4b3a4ad4495ad7",
+   "size": 7014
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroTail_v2.mlmodelc/weights/weight.bin",
+   "sha256": "8ede31ec20df7d86a124287ac12d13507651e2a693e9d4f35f0e7f92cba422c7",
+   "size": 81088
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroVocoder.mlmodelc/analytics/coremldata.bin",
+   "sha256": "1cc4f1e6436597c6d458a845570d9d0ace458813ff90f225d08e0e713496b463",
+   "size": 243
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroVocoder.mlmodelc/coremldata.bin",
+   "sha256": "deccd9b387ae214d719cc447afdbb0fb3d1ba020428713d16ee1f19dd060d150",
+   "size": 626
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroVocoder.mlmodelc/model.mil",
+   "sha256": "7a5b817c79a4e092c7bd2d55667fb25139f4436d3d81c4ddcaf69e5d41a12210",
+   "size": 308999
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroVocoder.mlmodelc/weights/weight.bin",
+   "sha256": "6d1f96eb50218ab687b12d6d862d2ae854c12b7165c3cd9b6b5cef261ef02ff1",
+   "size": 48889920
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroVocoder_v2.mlmodelc/analytics/coremldata.bin",
+   "sha256": "adef3747bd00e98eb1835a6d4f5d3255f0e7b8a4fb2c9978fd25f23f164f489b",
+   "size": 243
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroVocoder_v2.mlmodelc/coremldata.bin",
+   "sha256": "25bfff2648761222286f9030cd961a617ab877e5e46d7d609645db2496c5e447",
+   "size": 628
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroVocoder_v2.mlmodelc/metadata.json",
+   "sha256": "2e7a96ceb2ed6c639117972069a6cca3bc09580de6dfad23e001cc03f2a63913",
+   "size": 4416
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroVocoder_v2.mlmodelc/model.mil",
+   "sha256": "3553255bc5a7a5236518f1a59d5725e4c79a0189b6121af3e39716febbcc4444",
+   "size": 277524
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/base/KokoroVocoder_v2.mlmodelc/weights/weight.bin",
+   "sha256": "0a923a2f471764073d584ac9eea41b74f6e92ad39a746b3222121a2aed0eb3aa",
+   "size": 49084224
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/fast/KokoroAlbert_128.mlmodelc/analytics/coremldata.bin",
+   "sha256": "35a6447b7e735f0d704e91b9321b04d3b8b13b1017b3045ce24dc2d099c33a01",
+   "size": 243
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/fast/KokoroAlbert_128.mlmodelc/coremldata.bin",
+   "sha256": "a49604ff1c1d9c8169f86a42b9a0812797f43c811ec91fb540b1926b45b31d23",
+   "size": 186
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/fast/KokoroAlbert_128.mlmodelc/model.mil",
+   "sha256": "a84099b11baee1a965e8d63e8569060adf59eb796aa09471082f5520b99df1ec",
+   "size": 99943
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/fast/KokoroAlbert_128.mlmodelc/weights/weight.bin",
+   "sha256": "36089a39359b800d3e2c60e5e8ac9217d8f2d1010a8b9273192290e621f1fabc",
+   "size": 5718848
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/fast/KokoroAlbert_32.mlmodelc/analytics/coremldata.bin",
+   "sha256": "6a43d81626e812ea51ac6b8caa7a80359cccaf06720f66356e89949f2c158a8f",
+   "size": 243
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/fast/KokoroAlbert_32.mlmodelc/coremldata.bin",
+   "sha256": "c13c1ea9aab7c553427df7550d26435b5271a51224748e84611ed26da934444f",
+   "size": 183
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/fast/KokoroAlbert_32.mlmodelc/model.mil",
+   "sha256": "5e00c0b9e0958e253342e98b2faa6d1f9f1f6d1df67dbdd0d3eaf04a8da247b6",
+   "size": 99176
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/fast/KokoroAlbert_32.mlmodelc/weights/weight.bin",
+   "sha256": "36089a39359b800d3e2c60e5e8ac9217d8f2d1010a8b9273192290e621f1fabc",
+   "size": 5718848
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/fast/KokoroAlbert_64.mlmodelc/analytics/coremldata.bin",
+   "sha256": "ad1d84971f45bf56fbc87cb6bdc9c7b1c1ad860fd751057b45c643ede008d2cc",
+   "size": 243
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/fast/KokoroAlbert_64.mlmodelc/coremldata.bin",
+   "sha256": "8f5be20a6d5bbee10951712e5adfbc6fdc06a1d66c08eae1dbc40817b3f7cbd6",
+   "size": 183
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/fast/KokoroAlbert_64.mlmodelc/model.mil",
+   "sha256": "95a1155f500ab519861803888b8a25aa5e53ddb51bfd3fbfa7a0eab8e96f9897",
+   "size": 99304
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/fast/KokoroAlbert_64.mlmodelc/weights/weight.bin",
+   "sha256": "36089a39359b800d3e2c60e5e8ac9217d8f2d1010a8b9273192290e621f1fabc",
+   "size": 5718848
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/manifest.json",
+   "sha256": "8c832ff9daa04c638ec32e39a3edf795612a63e13ff102181e69a918a2551367",
+   "size": 28532
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/vocab.json",
+   "sha256": "8d65b0188b77eafc60751dac42bbac7ab5f5685074af44db91d1877b42dc1d7c",
+   "size": 1416
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/vocoder-v2-index-v3.json",
+   "sha256": "75799883b1dc908f18badca382fb67db774ab76a049a0425076ec96b2928cd45",
+   "size": 923
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/voices/af_heart.bin",
+   "sha256": "d583ccff3cdca2f7fae535cb998ac07e9fcb90f09737b9a41fa2734ec44a8f0b",
+   "size": 522240
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/voices/ef_dora.bin",
+   "sha256": "f66ec66bd295acb18372e37008533a9a3228483ccd294e7538d5d9294ac9a532",
+   "size": 522240
+  },
+  {
+   "path": "kokoro-82m-coreml/ANE-v3/8707eee7982d47e7d8010b20af482dff78ef3ca4/en/voices/em_alex.bin",
+   "sha256": "27809e9eafdcbcfff90a3016c697568676531de2a2c39cee29c96c7bd6b83e95",
+   "size": 522240
+  },
+  {
+   "path": "kokoro/G2PDecoder.mlmodelc/analytics/coremldata.bin",
+   "sha256": "dbf1767747fdc188222d467a45b04608b396c76c71db3abb18a5fb3680ef9827",
+   "size": 243
+  },
+  {
+   "path": "kokoro/G2PDecoder.mlmodelc/coremldata.bin",
+   "sha256": "607e960f19b4d9a30317a5a11869fcce84b300a909fcab2cc756c0d98e2dacd9",
+   "size": 545
+  },
+  {
+   "path": "kokoro/G2PDecoder.mlmodelc/metadata.json",
+   "sha256": "e54e98484fd60d26f22fd3c4e7fe87b0d92a5d2de1f958cc3c4bb36d4ae06a44",
+   "size": 3064
+  },
+  {
+   "path": "kokoro/G2PDecoder.mlmodelc/model.mil",
+   "sha256": "fe647c598e0d9454d360b8ee49a59ae57ca147fc5330863ba84ccb90dce482ad",
+   "size": 19737
+  },
+  {
+   "path": "kokoro/G2PDecoder.mlmodelc/weights/weight.bin",
+   "sha256": "cbaeb4e743359f607ab161af0c6d8a817462fdaec622ee788ef8ef952c5f8214",
+   "size": 828030
+  },
+  {
+   "path": "kokoro/G2PEncoder.mlmodelc/analytics/coremldata.bin",
+   "sha256": "cf7fbd7e7a65529b2d2bf3941e458a0ab6dff7a298bf48e205a1727c81c26a99",
+   "size": 243
+  },
+  {
+   "path": "kokoro/G2PEncoder.mlmodelc/coremldata.bin",
+   "sha256": "0f14d46ca9fd06c68b4717294575b2b99449e67d40b7a2c56f926bf05cd90b11",
+   "size": 398
+  },
+  {
+   "path": "kokoro/G2PEncoder.mlmodelc/metadata.json",
+   "sha256": "c8e0cfd7f494ac1b3662ff8f1914b2b45f79ffb2791724cdc0576981996732e1",
+   "size": 2034
+  },
+  {
+   "path": "kokoro/G2PEncoder.mlmodelc/model.mil",
+   "sha256": "8c617e569f37286b056dad800d862dc145be9a95fa9ed43857bb646ba199d7da",
+   "size": 20392
+  },
+  {
+   "path": "kokoro/G2PEncoder.mlmodelc/weights/weight.bin",
+   "sha256": "6926bcd2827d21fec82839487b987e06f85fd8a6a5bb896bc4f6062461d014ec",
+   "size": 694592
+  },
+  {
+   "path": "kokoro/es_lexicon_cache.json",
+   "sha256": "0c35e45f0384dde2fcb0e38b9a041246172f6e89491b1f26d1d8c1c9bb1d4317",
+   "size": 3894233
+  },
+  {
+   "path": "kokoro/g2p_vocab.json",
+   "sha256": "295ed64b86c2820cd665b0602ae50c6947c0e82ac643082873e0be87dca282ce",
+   "size": 1665
+  },
+  {
+   "path": "kokoro/us_lexicon_cache.json",
+   "sha256": "6b36ba313202227d6914ad32cd684a0304bd2757e9ec4158ea7bc36ec40e224e",
+   "size": 10444631
+  }
+ ],
+ "root": "Kokoro assets folder containing kokoro-82m-coreml and kokoro",
+ "totalBytes": 166575215
+}

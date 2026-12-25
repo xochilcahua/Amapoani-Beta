@@ -1,0 +1,38 @@
+commit: f633e91921e117535f223bb9c232dd759461452e
+loadavg: { 4.51 5.46 5.74 }
+== swift package clean ==
+== swift build ==
+[432 / 448] AmapoaniFeatures
+[436 / 448] FluidAudio
+[436 / 448] AHAMPO-product
+[437 / 448] AmapoaniSpeech
+[444 / 448] AmapoaniSpeech-product
+[444 / 448] ahampo-speech-product
+[447 / 448] AHAMPO-product
+Build complete! (14.62 sec)
+== swift test ==
+swift test: passed
+✔ Test run with 77 tests in 9 suites passed after 9.258 seconds.
+✔ Test run with 12 tests in 1 suite passed after 1.173 seconds.
+✔ Test run with 55 tests in 6 suites passed after 0.626 seconds.
+✔ Test run with 70 tests in 10 suites passed after 8.688 seconds.
+✔ Test run with 107 tests in 0 suites passed after 1.510 seconds.
+✔ Test run with 64 tests in 0 suites passed after 1.160 seconds.
+✔ Test run with 47 tests in 6 suites passed after 0.803 seconds.
+✔ Test run with 66 tests in 9 suites passed after 4.262 seconds.
+✔ Test run with 44 tests in 7 suites passed after 0.153 seconds.
+✔ Test run with 86 tests in 0 suites passed after 0.512 seconds.
+✔ Test run with 119 tests in 0 suites passed after 5.001 seconds.
+== swift test --filter DictationTests ==
+DictationTests: passed
+✔ Test run with 107 tests in 0 suites passed after 1.522 seconds.
+✔ Test run with 15 tests in 0 suites passed after 0.001 seconds.
+== python3 -m unittest discover -s tests/scripts ==
+...................s..................................
+----------------------------------------------------------------------
+Ran 54 tests in 4.732s
+
+OK (skipped=1)
+== python3 scripts/check-no-comments.py --changed main ==
+== loadavg end ==
+{ 9.33 7.22 6.41 }

@@ -1,0 +1,24 @@
+| Fault | Failing test | Exit |
+| --- | --- | ---: |
+| Protected clipboard is overwritten instead of reported | protectedClipboardIsReportedAndUntouched | 1 |
+| Protected clipboard is overwritten instead of reported | protectedClipboardReportsProtectionAndLeavesClipboardUntouched | 1 |
+| Chromium wake retry repeats for an already-woken process | wakeUpRetryRunsOncePerProcessAndAgainAfterPIDReuse | 1 |
+| Collapsed text field stops before page selection | cyclicParentTreeEndsCleanly | 1 |
+| Collapsed text field stops before page selection | emptyComposerWithoutPageSelectionReturnsEmptyWithoutCopy | 1 |
+| Collapsed text field stops before page selection | parentChainFortyLevelsDeepFindsWebSelection | 1 |
+| Collapsed text field stops before page selection | geckoMarkerRangeTextIsReadAndVerified | 1 |
+| Collapsed text field stops before page selection | emptyComposerWithHighlightedPageTextReturnsPageText | 1 |
+| Collapsed text field stops before page selection | parentChainSixtyFiveLevelsDeepEndsCleanly | 1 |
+| Collapsed text field stops before page selection | geckoPageMarkerIsVerifiedByCopyAndRestored | 1 |
+| Removing the microphone mapping drops unrelated mappings | mergedMappingsKeepsExistingAndEditsOnlyOwnPair | 1 |
+| Removing the microphone mapping drops unrelated mappings | configureRemovesOnlyOwnPairAndKeepsExistingMappings | 1 |
+| Parent search stops at the old 16 level limit | parentChainFortyLevelsDeepFindsWebSelection | 1 |
+| Gecko activation warm-up is skipped | geckoActivationWarmsOncePerProcessOffMainWithPermission | 1 |
+| Gecko activation warm-up is skipped | geckoAlreadyFrontmostAtStartupIsWarmed | 1 |
+| Gecko activation warm-up is skipped | geckoWarmTimeoutIsRetriedOnNextActivation | 1 |
+| Delivery skips focus recheck after Edit menu search | deliveryChecksFocusAgainAfterMenuSearchBeforePasting | 1 |
+| Capture skips original clipboard restore on lost focus | captureRestoresOriginalWhenFocusLostAfterCopy | 1 |
+| Startup Gecko warm-up is skipped | geckoWarmTimeoutIsRetriedOnNextActivation | 1 |
+| Startup Gecko warm-up is skipped | geckoAlreadyFrontmostAtStartupIsWarmed | 1 |
+| Gecko warm-up is marked prepared before AXRole is confirmed | geckoWarmTimeoutIsRetriedOnNextActivation | 1 |
+| Failed replacement does not restore owner clipboard snapshot | temporaryTextWriteFailureRestoresOriginalWithSystemPasteboard | 1 |

@@ -1,0 +1,8 @@
+| Fault | Failing test | Exit |
+| --- | --- | ---: |
+| look-ahead limit ignored | boundedAheadBuffer | 1 |
+| untimed trailing words stay dark | missingTimingWords | 1 |
+| pause does not stop playback | pauseAndResume | 1 |
+| skip list not applied | selectionRequest | 1 |
+| paragraph pause ignored | paragraphPauses | 1 |
+| stopping leaves synthesis running | stopWhileWaiting | 1 |

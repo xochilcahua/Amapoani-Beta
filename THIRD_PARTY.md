@@ -1,6 +1,18 @@
 # Third-party software and models
 
-Amapoani's source is licensed under Apache 2.0. Each dependency and model keeps its upstream license. The beta includes app source, icons and locally synthesized Kokoro audition clips. The disk image includes the app and its MIT-licensed Whisper runtime. Amapoani downloads Sherpa-ONNX, ONNX Runtime and model weights during speech setup. Local development builds can bundle the runtime from the bootstrap.
+Amapoani's source is licensed under Apache 2.0. Each dependency and model keeps its upstream license. The version 1 beta includes app source, icons and locally synthesized Kokoro audition clips. The disk image includes the app and its MIT-licensed Whisper runtime. Amapoani downloads Sherpa-ONNX, ONNX Runtime and model weights during speech setup. Local development builds can bundle the runtime from the bootstrap.
+
+## Version 2.0
+
+| Component | License and source |
+| --- | --- |
+| Parakeet Ultra (dictation) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Parakeet Ultra](https://huggingface.co/moondream/parakeet-ultra) by Moondream, based on [parakeet-tdt-0.6b-v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) by NVIDIA. Converted to Core ML by [FluidInference](https://huggingface.co/FluidInference/parakeet-ultra-coreml). Amapoani uses the converted files unchanged. |
+| Kokoro-82M (reading) | Apache 2.0. [Model card and credits](https://huggingface.co/hexgrad/Kokoro-82M) by Hexgrad. Converted to Core ML by [FluidInference](https://huggingface.co/FluidInference/kokoro-82m-coreml). |
+| FluidAudio 0.18.8 | Apache 2.0. [Source](https://github.com/FluidInference/FluidAudio) and [notices for the parts it includes](https://github.com/FluidInference/FluidAudio/tree/v0.18.8/ThirdPartyLicenses). |
+
+The app downloads the models from Hugging Face. They are not part of this repository.
+
+## Version 1
 
 | Component | License and source |
 | --- | --- |

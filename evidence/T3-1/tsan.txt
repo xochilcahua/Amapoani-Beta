@@ -1,0 +1,390 @@
+Building for debugging...
+[Computing dependencies]
+[Pre-planning 1 / 882]
+[Planning deferred tasks]
+[87 / 363]
+[91 / 365] LuxTtsG2pResources
+[104 / 389]
+[127 / 397]
+[138 / 397]
+[140 / 397] AmapoaniCore
+[153 / 423] AmapoaniUI
+[157 / 423] AmapoaniUI
+[161 / 423] AmapoaniDesktop
+[183 / 440] FluidAudio
+[186 / 440] FluidAudio
+[187 / 440] FluidAudio
+[189 / 440] FluidAudio
+[190 / 440] FluidAudio
+[191 / 440] FluidAudio
+[193 / 440] AmapoaniUI
+[195 / 440] SettingsTests-product
+[198 / 440] FluidAudio
+[206 / 440] FluidAudio-product
+[216 / 432] AmapoaniDesktopTests-product
+[221 / 435] AmapoaniCoreTests-product
+[225 / 468] SettingsTests-product
+[225 / 483] FluidAudio
+[231 / 494] SettingsTests-product
+[238 / 494] SettingsTests-product
+[244 / 494] SettingsTests-product
+[268 / 494] CapsuleLayoutTests-product
+[271 / 494] CapsuleLayoutTests-product
+[272 / 494] CapsuleLayoutTests-product
+[275 / 494] CapsuleLayoutTests-product
+[276 / 494] CapsuleLayoutTests-product
+[277 / 494] AmapoaniUI-product
+[279 / 494] AmapoaniUI-product
+[281 / 494] AmapoaniSpeech
+[283 / 494] AmapoaniSpeech
+[286 / 494] ahampo-speech-product
+[291 / 492] AmapoaniSpeech
+[291 / 492] AmapoaniFeatures
+[298 / 492] AmapoaniDesktopTests-product
+[300 / 492] AmapoaniDesktopTests-product
+[303 / 492] AmapoaniDesktopTests-product
+[305 / 492] AmapoaniDesktop-product
+[309 / 492] AmapoaniCoreTests-product
+[310 / 492] AmapoaniCoreTests-product
+/Users/owner/Amapoani_2_0/Amapoani-Beta-main/.worktrees/T3-1/tests/AmapoaniDesktopTests/ClipboardTests.swift:77:9: warning: initialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]
+ 75 |     let pasteboard = FakePasteboard(snapshot: original, changeCount: 5)
+ 76 |     let owner = ClipboardOwner(pasteboard: pasteboard, clock: FakeClock())
+ 77 |     let result = await owner.enqueueTemporaryText("Temporary", whileFocused: { true }) { owns in
+    |         `- warning: initialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]
+ 78 |         let ownedBefore = await owns()
+ 79 |         pasteboard.replaceExternally(with: outside)
+
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+[313 / 492] AmapoaniCoreTests-product
+[315 / 492] AmapoaniCoreTests-product
+[318 / 492] AmapoaniCoreTests-product
+[321 / 486] ahampo-speech-product
+[326 / 491] ahampo-speech-product
+[328 / 504] ahampo-speech-product
+[332 / 504] SettingsTests-product
+[337 / 504] AmapoaniFeatures
+[344 / 504] ReadingTests-product
+[350 / 504] AmapoaniFeatures
+[353 / 495] AHAMPO-product
+[353 / 493] AmapoaniFeatures
+[361 / 502] AmapoaniFeatures
+[363 / 502] AmapoaniDesktopTests-product
+[366 / 502] AHAMPO-product
+[367 / 502] AmapoaniDesktopTests-product
+[369 / 500] AmapoaniCoreTests-product
+[372 / 500] AmapoaniCoreTests-product
+[374 / 498] FluidAudio
+[376 / 498] FluidAudio
+[417 / 498] AppShellTests-product
+[417 / 498] AmapoaniSpeechTests-product
+[424 / 509] ahampo-speech-product
+[428 / 509] AmapoaniSpeechTests-product
+[437 / 538] AmapoaniSpeechTests-product
+[443 / 562] SpeechWorkerTests-product
+[445 / 562] DictationTests-product
+[455 / 562] AudioEngineTests-product
+[474 / 562] ModelLibraryTests-product
+[481 / 562] AppShellTests-product
+[484 / 562] ReadingTests-product
+[490 / 562] ModelLibraryTests-product
+[493 / 562] ModelLibraryTests-product
+[494 / 562] ModelLibraryTests-product
+[495 / 562] ModelLibraryTests-product
+[497 / 562] DictationTests-product
+[500 / 562] AudioEngineTests-product
+[504 / 562] DictationTests-product
+[507 / 562] DictationTests-product
+[509 / 562] AppShellTests-product
+[512 / 562] AppShellTests-product
+[513 / 562] AppShellTests-product
+[513 / 562] DictationTests-product
+[516 / 562] AppShellTests-product
+[518 / 562] AppShellTests-product
+[519 / 562] AppShellTests-product
+[523 / 562] AmapoaniSpeechTests-product
+[527 / 562] AHAMPO-product
+[528 / 560] ModelLibraryTests-product
+[531 / 560] AmapoaniSpeechTests-product
+[534 / 556] ModelLibraryTests-product
+[538 / 554] ReadingTests-product
+[540 / 552] AudioEngineTests-product
+[544 / 552] AudioEngineTests-product
+[546 / 550] AppShellTests-product
+Build complete! (18.44 sec)
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Speech worker process" started.
+◇ Test "fake-reading serves framed synthesis" started.
+✔ Test "fake-reading serves framed synthesis" passed after 2.502 seconds.
+✔ Suite "Speech worker process" passed after 2.502 seconds.
+✔ Test run with 1 test in 1 suite passed after 2.503 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Reading preparation" started.
+◇ Suite "Reading language certainty" started.
+◇ Suite "Reading coordinator playback" started.
+◇ Suite "Reading with the interaction store" started.
+◇ Suite "Real reading engine" started.
+◇ Suite "Reading text and language" started.
+◇ Test "Explicit language and voice overrides are respected in the prepared request" started.
+◇ Test "German and other unsupported text shows not available yet and never starts the engine" started.
+◇ Test "Empty text reports a quiet message" started.
+◇ Test "Paragraph pauses match the old natural and compressed tail lengths" started.
+◇ Test "A filter that removes all text reports nothing to read and keeps the Draft" started.
+◇ Test "Addresses, names, numbers, URLs and foreign greetings are not refused" started.
+◇ Test "A German, French or Japanese quote inside an article never stops the reading" started.
+◇ Test "Text is filtered and resolves language, voice and limits" started.
+◇ Test "Partially timed last words fill the remaining phrase audio" started.
+◇ Test "Draft preparation keeps text, detects Spanish voice and uses default limits" started.
+◇ Test "Clear German, French, Italian and Portuguese text is refused with its code" started.
+◇ Test "Forty short Spanish lines are all read as Spanish" started.
+◇ Test "Forty short English lines are all read as English" started.
+◇ Test "An unclear unsupported guess follows the surrounding text" started.
+◇ Test "Start plays as soon as the first chunk arrives" started.
+➜ Test "A 100,000-character passage starts sounding within 400 ms" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+◇ Test "Seek within audio updates the highlight at once and seek beyond waits" started.
+◇ Test "Reading time limit clips generated audio and ends naturally" started.
+◇ Test "Speed changes act at once without synthesizing again" started.
+◇ Test "Seek and speed while paused stay quiet until resume" started.
+◇ Test "Natural end emits final word progress and finished once" started.
+◇ Test "Pause stops playback and progress events, resume continues the same reading" started.
+◇ Test "Engine words without timing get spread over the remaining audio" started.
+◇ Test "A short phrase inherits the previous language" started.
+◇ Test "Synthesis stays about sixty seconds ahead and resumes as audio plays" started.
+◇ Test "Starting twice at once keeps only the latest reading" started.
+◇ Test "Pausing and resuming a Draft reading without edits keeps the same task" started.
+◇ Test "Preparation, stream, playback, append and seek failures fail once" started.
+◇ Test "Stopping twice is harmless and reports nothing more" started.
+◇ Test "A thousand random Draft edits never pause or change a Selection reading" started.
+◇ Test "A seek before the first chunk waits for audio and lands on it" started.
+◇ Test "Stale or wrong-order commands and empty or unsupported starts are safe" started.
+◇ Test "First sound does not wait for the whole phrase to synthesize" started.
+◇ Test "Editing the Draft while paused then pressing Play starts a fresh reading" started.
+◇ Test "Spanish is detected and German is refused with its code" started.
+◇ Test "Follow Along shows filtered text while the Draft keeps the original" started.
+◇ Test "Settings load from the stored preference keys" started.
+◇ Test "Stopping while preparation, first chunk or ahead buffer is waiting stays silent" started.
+◇ Test "A German quote inside an English Draft does not stop the reading" started.
+◇ Test "Long sentences split into phrases of at most 280 characters" started.
+◇ Test "Progress fires at every new word and more than four times a second" started.
+◇ Test "Pulling more frames than are left ends the reading with the last word first" started.
+◇ Test "Every 10 ms of played audio shows the word being spoken while the engine is busy" started.
+◇ Test "Ranges account for surrogate pairs and removed soft hyphens" started.
+◇ Test "Phrases carry exact source ranges and paragraph endings" started.
+◇ Test "A new reading stops the old synthesis, playback and events immediately" started.
+◇ Test "German draft preparation reports not available yet and leaves the Draft intact" started.
+◇ Test "Changing the voice preference applies to the next reading, not the current one" started.
+◇ Test "Natural end clears the reading and failures show a message without touching the Draft" started.
+◇ Test "Empty and whitespace-only text produce no phrases" started.
+➜ Test "Real-time reading with the system clock keeps the shown word within 100 ms" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+➜ Test "Real engine first scheduled audio meets loaded and unloaded limits" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+✔ Test "Explicit language and voice overrides are respected in the prepared request" passed after 0.001 seconds.
+➜ Test "Real engine highlights a five-minute passage within 100 ms across seeks and speed changes" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+➜ Test "Real engine phrase joins have no clicks or unintended gaps" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+✔ Suite "Real reading engine" passed after 0.001 seconds.
+✔ Test "Empty and whitespace-only text produce no phrases" passed after 0.005 seconds.
+✔ Test "Phrases carry exact source ranges and paragraph endings" passed after 0.005 seconds.
+✔ Test "Ranges account for surrogate pairs and removed soft hyphens" passed after 0.005 seconds.
+✔ Test "Long sentences split into phrases of at most 280 characters" passed after 0.006 seconds.
+✔ Test "A short phrase inherits the previous language" passed after 0.033 seconds.
+✔ Test "An unclear unsupported guess follows the surrounding text" passed after 0.035 seconds.
+✔ Test "A filter that removes all text reports nothing to read and keeps the Draft" passed after 0.039 seconds.
+✔ Test "Empty text reports a quiet message" passed after 0.039 seconds.
+✔ Test "Spanish is detected and German is refused with its code" passed after 0.041 seconds.
+✔ Test "Clear German, French, Italian and Portuguese text is refused with its code" passed after 0.047 seconds.
+✔ Test "Draft preparation keeps text, detects Spanish voice and uses default limits" passed after 0.050 seconds.
+✔ Test "Addresses, names, numbers, URLs and foreign greetings are not refused" passed after 0.051 seconds.
+✔ Test "Text is filtered and resolves language, voice and limits" passed after 0.081 seconds.
+✔ Test "Settings load from the stored preference keys" passed after 0.115 seconds.
+✔ Suite "Reading text and language" passed after 0.116 seconds.
+✔ Test "Forty short English lines are all read as English" passed after 0.116 seconds.
+✔ Test "Forty short Spanish lines are all read as Spanish" passed after 0.119 seconds.
+✔ Test "German and other unsupported text shows not available yet and never starts the engine" passed after 0.226 seconds.
+✔ Suite "Reading preparation" passed after 0.226 seconds.
+✔ Test "German draft preparation reports not available yet and leaves the Draft intact" passed after 0.289 seconds.
+✔ Test "Stopping twice is harmless and reports nothing more" passed after 0.301 seconds.
+✔ Test "A German, French or Japanese quote inside an article never stops the reading" passed after 0.308 seconds.
+✔ Suite "Reading language certainty" passed after 0.309 seconds.
+✔ Test "A thousand random Draft edits never pause or change a Selection reading" passed after 0.321 seconds.
+✔ Test "Follow Along shows filtered text while the Draft keeps the original" passed after 0.322 seconds.
+✔ Test "First sound does not wait for the whole phrase to synthesize" passed after 0.323 seconds.
+✔ Test "Start plays as soon as the first chunk arrives" passed after 0.327 seconds.
+✔ Test "Pulling more frames than are left ends the reading with the last word first" passed after 0.334 seconds.
+✔ Test "Speed changes act at once without synthesizing again" passed after 0.342 seconds.
+✔ Test "Stale or wrong-order commands and empty or unsupported starts are safe" passed after 0.347 seconds.
+✔ Test "Changing the voice preference applies to the next reading, not the current one" passed after 0.373 seconds.
+✔ Test "Starting twice at once keeps only the latest reading" passed after 0.387 seconds.
+✔ Test "Pausing and resuming a Draft reading without edits keeps the same task" passed after 0.404 seconds.
+✔ Test "Paragraph pauses match the old natural and compressed tail lengths" passed after 0.408 seconds.
+✔ Test "Editing the Draft while paused then pressing Play starts a fresh reading" passed after 0.408 seconds.
+✔ Test "Seek and speed while paused stay quiet until resume" passed after 0.428 seconds.
+✔ Test "A seek before the first chunk waits for audio and lands on it" passed after 0.428 seconds.
+✔ Test "Natural end emits final word progress and finished once" passed after 0.431 seconds.
+✔ Test "Natural end clears the reading and failures show a message without touching the Draft" passed after 0.441 seconds.
+✔ Suite "Reading with the interaction store" passed after 0.442 seconds.
+✔ Test "Pause stops playback and progress events, resume continues the same reading" passed after 0.442 seconds.
+✔ Test "Partially timed last words fill the remaining phrase audio" passed after 0.448 seconds.
+✔ Test "Engine words without timing get spread over the remaining audio" passed after 0.448 seconds.
+✔ Test "Progress fires at every new word and more than four times a second" passed after 0.448 seconds.
+✔ Test "Reading time limit clips generated audio and ends naturally" passed after 0.454 seconds.
+✔ Test "A German quote inside an English Draft does not stop the reading" passed after 0.455 seconds.
+✔ Test "A new reading stops the old synthesis, playback and events immediately" passed after 0.477 seconds.
+✔ Test "Preparation, stream, playback, append and seek failures fail once" passed after 0.536 seconds.
+✔ Test "Synthesis stays about sixty seconds ahead and resumes as audio plays" passed after 0.545 seconds.
+✔ Test "Stopping while preparation, first chunk or ahead buffer is waiting stays silent" passed after 0.564 seconds.
+METRIC fake_delay_max_ms=31.33 samples=2130 compared=15
+✔ Test "Every 10 ms of played audio shows the word being spoken while the engine is busy" passed after 0.584 seconds.
+✔ Test "Seek within audio updates the highlight at once and seek beyond waits" passed after 0.877 seconds.
+✔ Suite "Reading coordinator playback" passed after 0.877 seconds.
+✔ Test run with 54 tests in 6 suites passed after 0.878 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Test messageCardWidensUpTo360BalancedAndStaysOnScreen() started.
+◇ Test followAlongScrollKeepsInsetsAndWholeLines() started.
+◇ Test longestAppMessagesAreReadableInFullUpToThreeLines() started.
+◇ Test expandedTextAreaGrowsFrom72To108ThenScrolls() started.
+◇ Test selectionReadingShowsDraftForNotesAndKeepsReadingControls() started.
+◇ Test editingDraftDuringSelectionReadingOnlyEmitsDraftActions() started.
+✔ Test longestAppMessagesAreReadableInFullUpToThreeLines() passed after 0.086 seconds.
+✔ Test expandedTextAreaGrowsFrom72To108ThenScrolls() passed after 0.306 seconds.
+✔ Test followAlongScrollKeepsInsetsAndWholeLines() passed after 0.315 seconds.
+✔ Test selectionReadingShowsDraftForNotesAndKeepsReadingControls() passed after 0.322 seconds.
+✔ Test messageCardWidensUpTo360BalancedAndStaysOnScreen() passed after 0.330 seconds.
+✔ Test editingDraftDuringSelectionReadingOnlyEmitsDraftActions() passed after 0.389 seconds.
+✔ Test run with 6 tests in 0 suites passed after 0.389 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "AppShellFaults" started.
+◇ Suite "AppShell" started.
+◇ Suite "Reading requests from the shell" started.
+◇ Test doubleReadAloudStartsOnlyOneReading() started.
+◇ Test serviceReadFiltersItsText() started.
+◇ Test editedDraftWhilePausedRestartsFreshReadingSnapshot() started.
+◇ Test followAlongShowsTheFilteredTextAndMarksItsWords() started.
+◇ Test readAloudFiltersTheDraftAndKeepsItsOriginal() started.
+◇ Test readAloudFiltersTheSelectionWithTheSkipList() started.
+◇ Test skipListThatRemovesEverythingShowsMessageAndKeepsDraft() started.
+✔ Test serviceReadFiltersItsText() passed after 0.026 seconds.
+✔ Test readAloudFiltersTheSelectionWithTheSkipList() passed after 0.043 seconds.
+✔ Test readAloudFiltersTheDraftAndKeepsItsOriginal() passed after 0.043 seconds.
+✔ Test editedDraftWhilePausedRestartsFreshReadingSnapshot() passed after 0.045 seconds.
+✔ Suite "AppShell" passed after 0.046 seconds.
+✔ Test skipListThatRemovesEverythingShowsMessageAndKeepsDraft() passed after 0.046 seconds.
+✔ Test doubleReadAloudStartsOnlyOneReading() passed after 0.056 seconds.
+✔ Suite "AppShellFaults" passed after 0.056 seconds.
+✔ Test followAlongShowsTheFilteredTextAndMarksItsWords() passed after 0.056 seconds.
+✔ Suite "Reading requests from the shell" passed after 0.056 seconds.
+✔ Test run with 7 tests in 3 suites passed after 0.057 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Test parentChainSixtyFiveLevelsDeepEndsCleanly() started.
+◇ Test passwordFieldSelectionIsRefused() started.
+◇ Test timedOutAccessibilityCallEnds() started.
+◇ Test selectedTextInFocusedFieldIsReadDirectly() started.
+◇ Test releaseOnQuitWhileConfigureIsReadingPreventsSetAndDoubleQuitDoesNotDoubleWait() started.
+◇ Test secureInputRefusesSelectionReading() started.
+◇ Test cyclicParentTreeEndsCleanly() started.
+◇ Test parentChainFortyLevelsDeepFindsWebSelection() started.
+◇ Test emptyComposerWithHighlightedPageTextReturnsPageText() started.
+◇ Test emptyComposerWithoutPageSelectionReturnsEmptyWithoutCopy() started.
+◇ Test missingAccessibilityTrustReportsPermissionMissing() started.
+✔ Test secureInputRefusesSelectionReading() passed after 0.001 seconds.
+✔ Test missingAccessibilityTrustReportsPermissionMissing() passed after 0.001 seconds.
+✔ Test passwordFieldSelectionIsRefused() passed after 0.002 seconds.
+✔ Test selectedTextInFocusedFieldIsReadDirectly() passed after 0.002 seconds.
+✔ Test timedOutAccessibilityCallEnds() passed after 0.002 seconds.
+✔ Test emptyComposerWithHighlightedPageTextReturnsPageText() passed after 0.002 seconds.
+✔ Test emptyComposerWithoutPageSelectionReturnsEmptyWithoutCopy() passed after 0.002 seconds.
+✔ Test cyclicParentTreeEndsCleanly() passed after 0.002 seconds.
+✔ Test parentChainFortyLevelsDeepFindsWebSelection() passed after 0.003 seconds.
+✔ Test parentChainSixtyFiveLevelsDeepEndsCleanly() passed after 0.004 seconds.
+✔ Test releaseOnQuitWhileConfigureIsReadingPreventsSetAndDoubleQuitDoesNotDoubleWait() passed after 0.514 seconds.
+✔ Test run with 11 tests in 0 suites passed after 0.515 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Test manualViewSwitchDoesNotPauseDraftReading() started.
+◇ Test filteredReadingTextDefaultsToIdentity() started.
+◇ Test staleReadingEventsAreRefused() started.
+◇ Test readingFinishedLeavesExpandedDraftViewWhenItStartedExpanded() started.
+◇ Test selectionReadingExpandsIntoDraftAndKeepsDraftSeparate() started.
+◇ Test selectionReadingPauseAndPlayResumeTheSameReadingAfterEdits() started.
+◇ Test draftReadingStartsInFollowAlongAndClickPausesIntoDraftEditing() started.
+◇ Test editingDraftDuringSelectionReadingNeverDisturbsIt() started.
+◇ Test changedDraftAfterButtonPauseRequestsFreshReading() started.
+◇ Test showFollowAlongAndShowDraftSwitchSelectionViewsByHand() started.
+◇ Test capsuleActionsAndViewStateExposeManualReadingViewAndSource() started.
+◇ Test randomWordsWithDecomposedAccentsMapExactly() started.
+◇ Test readingFilterApply(source:characters:terms:expected:) started.
+◇ Test pauseButtonKeepsFollowAlongOnScreenAndResumesAnywhere() started.
+◇ Test readingFilterSettingsRoundTrip() started.
+◇ Test emptyReadingRequestIsRefused() started.
+◇ Test filteredReadingRangesPointBackAfterTermRemoval() started.
+◇ Test readingProgressSeekSpeedFinishFailStopAndRestart() started.
+◇ Test draftReadingClickThenEditThenPlayRequestsFreshDraftReading() started.
+◇ Test decomposedAccentSentenceMapsEveryWordExactly() started.
+◇ Test draftReadingComparesDraftNotFilteredReadingText() started.
+◇ Test readingFilterStoresUnderCurrentKeys() started.
+◇ Test filteredReadingRangesStayInOriginalBounds() started.
+◇ Test clickingSelectionReadingTextNeverPausesOrCopiesTextIntoDraft() started.
+◇ Test restoredDraftResumesSameReading() started.
+◇ Test case passing 4 arguments source → "Apple apples pineapple Apple_1", characters → "", terms → " apple 
+
+", expected → "apples pineapple Apple_1" to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test filteredReadingRangesPointBackToOriginalCharacters() started.
+◇ Test case passing 4 arguments source → "Newsletter: Subscribe NOW
+
+Next section.", characters → "", terms → "subscribe now", expected → "Newsletter: 
+
+Next section." to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "Keep C++ but drop only x. [tip]", characters → "", terms → "[tip]
+x", expected → "Keep C++ but drop only ." to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "C++ ★", characters → "+★", terms → "c++", expected → "" to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "Keep ★ # this •", characters → "★ # •", terms → "", expected → "Keep this" to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "Ignore ★ me and ignore AD me.", characters → "★", terms → "ignore me
+ad", expected → "and ." to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "  Keep  this 
+
+exact. ", characters → "", terms → "", expected → "  Keep  this 
+
+exact. " to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "Sun★rise. 🧑🏽‍💻 Done", characters → "★🧑🏽‍💻", terms → "", expected → "Sun rise. Done" to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "CAFÉ and cafe and café", characters → "", terms → "café", expected → "and cafe and" to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "The se­cret is out.", characters → "", terms → "secret", expected → "The is out." to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "Some digits A1 1 and symbols 2", characters → "1", terms → "2", expected → "Some digits A and symbols" to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "click here and click
+here", characters → "", terms → "click here", expected → "and click
+here" to readingFilterApply(source:characters:terms:expected:) started.
+◇ Test case passing 4 arguments source → "like	subscribe", characters → "", terms → "like subscribe", expected → "" to readingFilterApply(source:characters:terms:expected:) started.
+✔ Test filteredReadingTextDefaultsToIdentity() passed after 0.003 seconds.
+✔ Test filteredReadingRangesStayInOriginalBounds() passed after 0.003 seconds.
+✔ Test decomposedAccentSentenceMapsEveryWordExactly() passed after 0.003 seconds.
+✔ Test staleReadingEventsAreRefused() passed after 0.004 seconds.
+✔ Test manualViewSwitchDoesNotPauseDraftReading() passed after 0.004 seconds.
+✔ Test readingFinishedLeavesExpandedDraftViewWhenItStartedExpanded() passed after 0.003 seconds.
+✔ Test changedDraftAfterButtonPauseRequestsFreshReading() passed after 0.003 seconds.
+✔ Test capsuleActionsAndViewStateExposeManualReadingViewAndSource() passed after 0.003 seconds.
+✔ Test draftReadingClickThenEditThenPlayRequestsFreshDraftReading() passed after 0.003 seconds.
+✔ Test showFollowAlongAndShowDraftSwitchSelectionViewsByHand() passed after 0.003 seconds.
+✔ Test editingDraftDuringSelectionReadingNeverDisturbsIt() passed after 0.003 seconds.
+✔ Test draftReadingStartsInFollowAlongAndClickPausesIntoDraftEditing() passed after 0.003 seconds.
+✔ Test selectionReadingPauseAndPlayResumeTheSameReadingAfterEdits() passed after 0.003 seconds.
+✔ Test pauseButtonKeepsFollowAlongOnScreenAndResumesAnywhere() passed after 0.003 seconds.
+✔ Test readingProgressSeekSpeedFinishFailStopAndRestart() passed after 0.003 seconds.
+✔ Test selectionReadingExpandsIntoDraftAndKeepsDraftSeparate() passed after 0.004 seconds.
+✔ Test clickingSelectionReadingTextNeverPausesOrCopiesTextIntoDraft() passed after 0.003 seconds.
+✔ Test draftReadingComparesDraftNotFilteredReadingText() passed after 0.003 seconds.
+✔ Test filteredReadingRangesPointBackToOriginalCharacters() passed after 0.003 seconds.
+✔ Test emptyReadingRequestIsRefused() passed after 0.003 seconds.
+✔ Test restoredDraftResumesSameReading() passed after 0.003 seconds.
+✔ Test filteredReadingRangesPointBackAfterTermRemoval() passed after 0.003 seconds.
+✔ Test readingFilterApply(source:characters:terms:expected:) with 13 test cases passed after 0.004 seconds.
+✔ Test readingFilterStoresUnderCurrentKeys() passed after 0.006 seconds.
+✔ Test readingFilterSettingsRoundTrip() passed after 0.006 seconds.
+✔ Test randomWordsWithDecomposedAccentsMapExactly() passed after 0.226 seconds.
+✔ Test run with 26 tests in 0 suites passed after 0.227 seconds.

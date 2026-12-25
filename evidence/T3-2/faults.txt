@@ -1,0 +1,13 @@
+commit: aac0a3e42143ae8b8521584e7a7e23c6f8d64480
+loadavg: { 13.69 8.98 10.59 }
+| Fault | Failing test | Exit |
+| --- | --- | ---: |
+| Compact dictation runs expanded previews | previewsOnlyRunForExpandedDictation | 1 |
+| Retry resends committed audio | retrySendsOnlyUncommittedAudioSoNothingIsDoubled | 1 |
+| Delivery skips the second destination check | destinationIsCheckedAgainBeforeDelivery | 1 |
+| Failed preview leaves preview busy forever | twoFailedPreviewsInARowDoNotStopLaterPreviews | 1 |
+| Short recording is sent to the engine | shortRecordingUnderPointThreeSecondsEndsQuietly | 1 |
+| Recording engine failure drops the kept recording | engineFailureDuringSegmentWhileRecordingKeepsAudio | 1 |
+| Segment failure is not retried silently | segmentFailureRetriesSilentlyWhileRecording | 1 |
+| Foreign text is kept without a repair | segmentForeignTextIsRepaired | 1 |
+| Time limit loses the app's message | textLimitEndsRecordingNormallyAndKeepsText | 1 |

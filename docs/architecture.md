@@ -1,4 +1,6 @@
-# Proposed architecture
+# Architecture of version 1
+
+This describes the first version. For version 2.0, see the [decisions](adr/) and the layout in [AGENTS.md](../AGENTS.md).
 
 The Apple Silicon macOS release uses AppKit. Rocky Linux is the next portability target, with Windows possible later. Keep the interaction rules, model catalog, and audio timeline portable. Ship one English voice and one selected English-capable Whisper checkpoint.
 

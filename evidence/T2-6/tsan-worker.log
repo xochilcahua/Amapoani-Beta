@@ -1,0 +1,177 @@
+Building for debugging...
+[Computing dependencies]
+[1 / 4]
+[10 / 28] AudioEngineTests-product
+Build complete! (0.81 sec)
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Speech worker framing and clock" started.
+◇ Suite "Worker timing measurements" started.
+◇ Suite "Speech worker process" started.
+◇ Suite "Worker model preparer" started.
+◇ Suite "Review regression faults" started.
+◇ Suite "Real speech workers" started.
+◇ Suite "Review round two" started.
+◇ Suite "Speech worker environment" started.
+◇ Suite "Speech engine pool" started.
+◇ Test "A worker is started, brought to ready and stopped" started.
+◇ Test "Header is versioned and fields round-trip in little endian" started.
+◇ Test "Malformed payloads are rejected" started.
+◇ Test "Encoder refuses payloads above the maximum frame size" started.
+◇ Test "Chunk audio travels as raw little-endian samples, not JSON numbers" started.
+◇ Test "Fake synthesizer waits for its consumer without dropping audio" started.
+◇ Test "writing a frame to a closed pipe throws instead of raising SIGPIPE" started.
+◇ Test "System monotonic clock counts sleep using CLOCK_MONOTONIC_RAW" started.
+◇ Test "fake-reading serves framed synthesis" started.
+◇ Test "Only the listed variables reach the worker" started.
+◇ Test "Reader rejects bad versions, kinds, flags, truncation and oversize" started.
+➜ Test "Real reading and dictation workers serve frames with explicit model folders" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro and Parakeet assets"
+◇ Test "Synthesis and transcription requests round-trip" started.
+➜ Test "Measure hung worker stop latency" skipped: "AMAPOANI_SPEECH_MEASURE is not set"
+◇ Test "An empty environment stays empty" started.
+◇ Test "Injected clock only advances when told" started.
+◇ Test "reading and dictation clients satisfy the speech protocols" started.
+✔ Test "An empty environment stays empty" passed after 0.001 seconds.
+✔ Test "Injected clock only advances when told" passed after 0.001 seconds.
+✔ Test "Header is versioned and fields round-trip in little endian" passed after 0.001 seconds.
+➜ Test "Measure first sound process boundary latency" skipped: "AMAPOANI_SPEECH_MEASURE is not set or models are missing"
+✔ Test "Only the listed variables reach the worker" passed after 0.001 seconds.
+✔ Suite "Worker timing measurements" passed after 0.001 seconds.
+➜ Test "The process boundary adds at most 30 ms to first sound" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+✔ Suite "Speech worker environment" passed after 0.001 seconds.
+✔ Suite "Real speech workers" passed after 0.001 seconds.
+✔ Test "Chunk audio travels as raw little-endian samples, not JSON numbers" passed after 0.001 seconds.
+✔ Test "Synthesis and transcription requests round-trip" passed after 0.002 seconds.
+✔ Test "Reader rejects bad versions, kinds, flags, truncation and oversize" passed after 0.003 seconds.
+✔ Test "writing a frame to a closed pipe throws instead of raising SIGPIPE" passed after 0.006 seconds.
+◇ Test "an EPIPE write reports a worker failure and leaves the app alive" started.
+✔ Test "Malformed payloads are rejected" passed after 0.006 seconds.
+✔ Test "Encoder refuses payloads above the maximum frame size" passed after 0.012 seconds.
+✔ Test "System monotonic clock counts sleep using CLOCK_MONOTONIC_RAW" passed after 0.022 seconds.
+✔ Suite "Speech worker framing and clock" passed after 0.022 seconds.
+✔ Test "an EPIPE write reports a worker failure and leaves the app alive" passed after 0.051 seconds.
+◇ Test "fifty worker cycles close descriptors and leave no zombies" started.
+✔ Test "reading and dictation clients satisfy the speech protocols" passed after 0.854 seconds.
+◇ Test "two concurrent preparations spawn one worker" started.
+✔ Test "A worker is started, brought to ready and stopped" passed after 0.887 seconds.
+◇ Test "A worker that crashes ends in a clear error with no process left" started.
+✔ Test "two concurrent preparations spawn one worker" passed after 0.148 seconds.
+◇ Test "cancelling during start-up prevents the spawn" started.
+✔ Test "cancelling during start-up prevents the spawn" passed after 0.001 seconds.
+◇ Test "cancelling one of two waiters leaves the other worker starting" started.
+✔ Test "cancelling one of two waiters leaves the other worker starting" passed after 0.225 seconds.
+◇ Test "cancelling while the worker loads stops the spawned process" started.
+✔ Test "cancelling while the worker loads stops the spawned process" passed after 0.132 seconds.
+◇ Test "a hung worker is gone within 500 ms" started.
+✔ Test "Fake synthesizer waits for its consumer without dropping audio" passed after 1.410 seconds.
+◇ Test "Fake cancellation while waiting ends the producer at once" started.
+✔ Test "Fake cancellation while waiting ends the producer at once" passed after 0.080 seconds.
+◇ Test "Worker memory stays bounded with a held consumer on 100,000 characters" started.
+✔ Test "a hung worker is gone within 500 ms" passed after 0.321 seconds.
+◇ Test "stopping while waiting for a hung request ends it within 500 ms" started.
+✔ Test "stopping while waiting for a hung request ends it within 500 ms" passed after 0.393 seconds.
+◇ Test "pool stops only processes it started" started.
+✔ Test "Worker memory stays bounded with a held consumer on 100,000 characters" passed after 0.852 seconds.
+◇ Test "resetFailure recovers from pre-flight loading when called twice at once" started.
+✔ Test "fake-reading serves framed synthesis" passed after 2.626 seconds.
+◇ Test "fake-dictation serves framed transcription" started.
+✔ Test "A worker that crashes ends in a clear error with no process left" passed after 2.075 seconds.
+◇ Test "A worker that reports an error frame ends in a clear error" started.
+✔ Test "resetFailure recovers from pre-flight loading when called twice at once" passed after 0.779 seconds.
+◇ Test "resetFailure during spawned loading stops the worker" started.
+✔ Test "resetFailure during spawned loading stops the worker" passed after 0.135 seconds.
+◇ Test "resetFailure in unloaded state is safe twice at once" started.
+✔ Test "A worker that reports an error frame ends in a clear error" passed after 0.389 seconds.
+◇ Test "A worker that hangs is stopped after the timeout" started.
+✔ Test "resetFailure in unloaded state is safe twice at once" passed after 0.129 seconds.
+◇ Test "resetFailure in ready state keeps the worker and is safe twice" started.
+✔ Test "resetFailure in ready state keeps the worker and is safe twice" passed after 0.151 seconds.
+◇ Test "resetFailure in failed state opens the circuit when called twice" started.
+✔ Test "A worker that hangs is stopped after the timeout" passed after 0.607 seconds.
+◇ Test "Cancelling preparation stops the worker and throws CancellationError" started.
+✔ Test "Cancelling preparation stops the worker and throws CancellationError" passed after 0.361 seconds.
+◇ Test "A pool start runs preparation first, and a start while preparing waits for it" started.
+✔ Test "pool stops only processes it started" passed after 2.287 seconds.
+◇ Test "a crashed worker is replaced and the next request succeeds" started.
+✔ Test "fake-dictation serves framed transcription" passed after 2.102 seconds.
+◇ Test "worker exits by itself when its input closes" started.
+✔ Test "A pool start runs preparation first, and a start while preparing waits for it" passed after 0.654 seconds.
+◇ Test "Cancelling a pool start during preparation leaves no worker" started.
+✔ Test "Cancelling a pool start during preparation leaves no worker" passed after 0.382 seconds.
+◇ Test "Unloading during preparation ends the start without leaving a worker" started.
+✔ Test "Unloading during preparation ends the start without leaving a worker" passed after 0.697 seconds.
+✔ Suite "Worker model preparer" passed after 6.055 seconds.
+✔ Test "a crashed worker is replaced and the next request succeeds" passed after 2.251 seconds.
+◇ Test "three crashes in a minute report failed and stop restarting" started.
+✔ Test "worker exits by itself when its input closes" passed after 4.204 seconds.
+◇ Test "truncated messages end in an error and exit, never a hang" started.
+✔ Test "resetFailure in failed state opens the circuit when called twice" passed after 8.342 seconds.
+✔ Suite "Review round two" passed after 11.882 seconds.
+✔ Test "three crashes in a minute report failed and stop restarting" passed after 6.254 seconds.
+◇ Test "crash window uses the injected clock" started.
+✔ Test "truncated messages end in an error and exit, never a hang" passed after 4.144 seconds.
+◇ Test "oversized messages end in an error without allocating the payload" started.
+✔ Test "oversized messages end in an error without allocating the payload" passed after 2.075 seconds.
+◇ Test "random messages end in an error and exit" started.
+✔ Test "random messages end in an error and exit" passed after 2.081 seconds.
+◇ Test "malformed request payloads return an error and keep serving" started.
+✔ Test "malformed request payloads return an error and keep serving" passed after 2.120 seconds.
+◇ Test "fake startup failure sends an error and exits" started.
+✔ Test "fake startup failure sends an error and exits" passed after 2.088 seconds.
+◇ Test "unknown mode is refused" started.
+✔ Test "crash window uses the injected clock" passed after 10.424 seconds.
+◇ Test "startup errors are reported and three startup crashes stop retries" started.
+✔ Test "unknown mode is refused" passed after 2.059 seconds.
+◇ Test "missing model folder is refused" started.
+✔ Test "missing model folder is refused" passed after 2.061 seconds.
+◇ Test "shutdown frame ends the worker cleanly" started.
+✔ Test "shutdown frame ends the worker cleanly" passed after 2.063 seconds.
+◇ Test "unexpected client frame returns an error and keeps serving" started.
+✔ Test "unexpected client frame returns an error and keeps serving" passed after 2.078 seconds.
+✔ Suite "Speech worker process" passed after 29.708 seconds.
+✔ Test "startup errors are reported and three startup crashes stop retries" passed after 6.428 seconds.
+◇ Test "missing executable fails the engine" started.
+✔ Test "missing executable fails the engine" passed after 0.001 seconds.
+◇ Test "unload selects engines and restarts cleanly" started.
+✔ Test "unload selects engines and restarts cleanly" passed after 0.401 seconds.
+◇ Test "synthesize before prepare starts the worker" started.
+✔ Test "synthesize before prepare starts the worker" passed after 0.135 seconds.
+◇ Test "failed half-way stream ends with an error and the next request works" started.
+✔ Test "failed half-way stream ends with an error and the next request works" passed after 0.139 seconds.
+◇ Test "a request error is returned and the worker keeps serving" started.
+✔ Test "a request error is returned and the worker keeps serving" passed after 0.132 seconds.
+◇ Test "invalid audio sample rate fails without killing the worker" started.
+✔ Test "invalid audio sample rate fails without killing the worker" passed after 0.133 seconds.
+◇ Test "late frames of a cancelled request are dropped" started.
+✔ Test "late frames of a cancelled request are dropped" passed after 0.739 seconds.
+◇ Test "two requests at once both finish with their own frames" started.
+✔ Test "two requests at once both finish with their own frames" passed after 0.350 seconds.
+◇ Test "stopping while a transcription waits ends it with an error" started.
+✔ Test "stopping while a transcription waits ends it with an error" passed after 0.247 seconds.
+◇ Test "preparation failure reports failed without spawning and can retry" started.
+✔ Test "preparation failure reports failed without spawning and can retry" passed after 0.131 seconds.
+◇ Test "cancelling a transcription returns CancellationError and keeps the worker" started.
+✔ Test "cancelling a transcription returns CancellationError and keeps the worker" passed after 0.366 seconds.
+◇ Test "chunks stream before the worker finishes the whole request" started.
+✔ Test "chunks stream before the worker finishes the whole request" passed after 0.510 seconds.
+✔ Suite "Speech engine pool" passed after 33.015 seconds.
+✔ Test "fifty worker cycles close descriptors and leave no zombies" passed after 40.697 seconds.
+◇ Test "back-pressure bounds buffered audio and drops no chunks" started.
+✔ Test "back-pressure bounds buffered audio and drops no chunks" passed after 7.481 seconds.
+◇ Test "cancel and stop work at once while audio is back-pressured" started.
+✔ Test "cancel and stop work at once while audio is back-pressured" passed after 1.746 seconds.
+◇ Test "loading worker exits within one second when its input closes" started.
+✔ Test "loading worker exits within one second when its input closes" passed after 2.655 seconds.
+◇ Test "loading worker exits within one second when its parent is killed" started.
+✔ Test "loading worker exits within one second when its parent is killed" passed after 2.090 seconds.
+◇ Test "sixty minutes of fake dictation streams in audio frames and measures memory" started.
+✔ Test "sixty minutes of fake dictation streams in audio frames and measures memory" passed after 2.149 seconds.
+◇ Test "blocking pipe I/O does not occupy cooperative threads" started.
+✔ Test "blocking pipe I/O does not occupy cooperative threads" passed after 1.993 seconds.
+◇ Test "resetFailure opens the circuit for the next user try" started.
+✔ Test "resetFailure opens the circuit for the next user try" passed after 8.243 seconds.
+◇ Test "normal-run timing limits stay at 500 ms while sanitizer timeouts scale" started.
+✔ Test "normal-run timing limits stay at 500 ms while sanitizer timeouts scale" passed after 0.001 seconds.
+✔ Suite "Review regression faults" passed after 67.116 seconds.
+✔ Test run with 77 tests in 9 suites passed after 67.116 seconds.

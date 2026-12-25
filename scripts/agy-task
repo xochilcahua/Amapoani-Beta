@@ -1,0 +1,134 @@
+#!/usr/bin/env python3
+"""Run one Antigravity worker turn under the shared command rules.
+
+  agy-task run <model> <worktree> <brief.md> [--conversation <id>] [--timeout 10m]
+
+Prints the conversation id, the response and every denied action. Exits non-zero when an action
+was denied or the call failed. The rules come from agent-rules.json beside this script and are
+sent for this session only. A command in neither list is refused, because nobody can answer a
+permission question in headless mode. The rules guard against mistakes; they are not a sandbox.
+
+.env files are denied by path, as found when the session starts.
+"""
+import argparse, fnmatch, json, os, subprocess, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+AGY = os.path.expanduser("~/.gemini/bin/agy")
+MODELS = ("gemini-helium-medium", "gemini-helium-high", "gemini-4-neon-medium")
+MAX_WILDCARD_WORDS = 200
+
+
+def shared_rules():
+    """The command rules oc-task also uses, from agent-rules.json."""
+    with open(os.path.join(HERE, "agent-rules.json")) as f:
+        shared = json.load(f)
+    shared["allow_commands"] = [c.replace("{scripts}", HERE) for c in shared["allow_commands"]]
+    return shared
+
+
+def command_rules(command):
+    """agy matches a command by its leading words and has no wildcard that spans several of them,
+    so "find * -delete" becomes one regex rule for each number of words the * may stand for."""
+    words = command.split()
+    if "*" not in words:
+        return [f"command({command})"]
+    at = words.index("*")
+    return [f"command(regex:{' '.join(words[:at] + ['.*'] * n + words[at + 1:])})"
+            for n in range(1, MAX_WILDCARD_WORDS + 1)]
+
+
+def denied_files(tree, patterns):
+    found = []
+    for folder, folders, files in os.walk(tree):
+        folders[:] = [d for d in folders if d != ".git"]
+        for name in files:
+            path = os.path.join(folder, name)
+            if any(fnmatch.fnmatchcase(os.path.relpath(path, tree), p) for p in patterns):
+                found.append(path)
+    return sorted(found)
+
+
+def settings(tree):
+    shared = shared_rules()
+    allow = [r for c in shared["allow_commands"] for r in command_rules(c)]
+    deny = [r for c in shared["deny_commands"] for r in command_rules(c)]
+    deny += [f"read_file({p})" for p in denied_files(os.path.realpath(tree), shared["deny_reads"])]
+    return dict(toolPermission="request-review", allowNonWorkspaceAccess=False,
+                permissions=dict(allow=allow, deny=deny))
+
+
+def command(model, tree, prompt, conversation, timeout):
+    """--mode stops headless agy picking "auto", which can approve commands in neither list;
+    --no-server keeps a shared server from ignoring this session's settings."""
+    argv = [AGY, "-p", prompt, "--model", model, "--output-format", "stream-json", "--print-timeout", timeout,
+            "--mode", "accept-edits", "--no-server", "--add-dir", tree,
+            "--settings", json.dumps(settings(tree))]
+    return argv + (["--conversation", conversation] if conversation else [])
+
+
+def read_stream(out):
+    """The final result and the refused tool calls. agy's own denied_actions leaves out calls
+    refused by a deny rule, so those are taken from the failed tool steps."""
+    reply, refused = None, {}
+    for line in out.splitlines():
+        if not line.strip():
+            continue
+        try:
+            event = json.loads(line)
+        except ValueError:
+            return None, list(refused.values())
+        if not isinstance(event, dict) or not isinstance(event.get("event"), str):
+            return None, list(refused.values())
+        try:
+            if event["event"] == "result":
+                reply = event.get("result")
+            elif event["event"] == "step_update":
+                step = event["step_update"]
+                info = step.get("tool_info") or {}
+                message = (info.get("error") or {}).get("message", "")
+                if message.startswith("permission check failed"):
+                    refused[step["step_index"]] = dict(tool=step.get("tool_name"), parameters=info.get("parameters"),
+                                                       reason=message.splitlines()[0])
+        except (KeyError, TypeError, AttributeError):
+            pass
+    return reply, list(refused.values())
+
+
+def main(a):
+    parser = argparse.ArgumentParser(prog="agy-task", description=__doc__,
+                                     formatter_class=argparse.RawDescriptionHelpFormatter)
+    run = parser.add_subparsers(dest="action", required=True).add_parser("run")
+    run.add_argument("model", choices=MODELS)
+    run.add_argument("worktree")
+    run.add_argument("brief")
+    run.add_argument("--conversation")
+    run.add_argument("--timeout", default="10m")
+    args = parser.parse_args(a)
+    tree = os.path.realpath(args.worktree)
+    if not os.path.isdir(tree):
+        sys.exit(f"missing worktree {args.worktree}")
+    with open(args.brief) as f:
+        prompt = f.read()
+    done = subprocess.run(command(args.model, tree, prompt, args.conversation, args.timeout),
+                          cwd=tree, stdin=subprocess.DEVNULL, capture_output=True, text=True)
+    reply, denied = read_stream(done.stdout)
+    if not isinstance(reply, dict):
+        print(f"agy failed with exit code {done.returncode}:\n{(done.stderr or done.stdout)[-2000:]}", file=sys.stderr)
+        return 1
+    status = reply.get("status")
+    denied = denied or reply.get("denied_actions") or []
+    print(f"conversation: {reply.get('conversation_id')}")
+    print(f"response:\n{reply.get('response', '')}")
+    print(f"denied_actions: {len(denied)}")
+    for action in denied:
+        print(f"  {json.dumps(action)}")
+    if done.stderr.strip():
+        print(done.stderr.strip()[-2000:], file=sys.stderr)
+    if done.returncode or status != "SUCCESS":
+        print(f"agy failed: status {status}, exit code {done.returncode}, {reply.get('error', '')}", file=sys.stderr)
+        return 1
+    return 2 if denied else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

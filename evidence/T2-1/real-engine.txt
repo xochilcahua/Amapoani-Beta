@@ -1,0 +1,38 @@
+commit: df1c69f157dd18ead53f34bd725e7d61f4a0ce91
+loadavg: { 2.97 3.85 4.29 }
+Building for debugging...
+[Computing dependencies]
+[1 / 107] SettingsTests-product
+[19 / 63] LuxTtsG2pResources
+[30 / 68] FluidAudio
+[33 / 68] AmapoaniSpeech
+[35 / 68] AmapoaniSpeech
+Build complete! (1.69 sec)
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Speech audio gate and real engines" started.
+➜ Test "Five real room recordings insert no text" skipped: "AMAPOANI_SPEECH_MODELS and AMAPOANI_ROOM_RECORDINGS are required"
+◇ Test "All 90 bake-off English clips reach the engine and return text" started.
+◇ Test "Speech gate refuses only digital silence and recordings under 0.3 seconds" started.
+◇ Test "Silence, white noise and shaped noise insert no text" started.
+[08:04:09.718] [INFO] [FluidAudio.AsrModels] Loaded vocabulary with 8192 tokens from /Users/owner/Amapoani_2_0/Amapoani-Beta-main/.worktrees/T2-1/work/bakeoff/models/parakeet-ultra/parakeet_vocab.json
+[08:04:09.720] [INFO] [FluidAudio.AsrModels] Loaded vocabulary with 8192 tokens from /Users/owner/Amapoani_2_0/Amapoani-Beta-main/.worktrees/T2-1/work/bakeoff/models/parakeet-ultra/parakeet_vocab.json
+✔ Test "Speech gate refuses only digital silence and recordings under 0.3 seconds" passed after 0.013 seconds.
+NOISE name=white_-60 duration_s=3.0 rms_dbfs=-60.0 peak_dbfs=-55.2 words=0 text=""
+NOISE name=white_-45 duration_s=3.0 rms_dbfs=-45.0 peak_dbfs=-40.2 words=0 text=""
+NOISE name=white_-30 duration_s=3.0 rms_dbfs=-30.0 peak_dbfs=-25.2 words=0 text=""
+NOISE name=hum duration_s=4.0 rms_dbfs=-32.7 peak_dbfs=-27.1 words=0 text=""
+NOISE name=fan duration_s=4.0 rms_dbfs=-16.6 peak_dbfs=-4.1 words=0 text=""
+NOISE name=clicks duration_s=4.0 rms_dbfs=-41.9 peak_dbfs=-7.3 words=0 text=""
+✔ Test "Silence, white noise and shaped noise insert no text" passed after 1.478 seconds.
+[08:04:11.560] [DEBUG] [FluidAudio.ChunkProcessor] ChunkProcessor using worker pool of size 4
+[08:04:11.929] [INFO] [FluidAudio.ASR] Empty decode of 2.8 s of speech recovered with the preprocessorFull+trimmedTail length policy (#909): 4 tokens
+[08:04:12.788] [DEBUG] [FluidAudio.ChunkProcessor] ChunkProcessor using worker pool of size 4
+[08:04:13.930] [DEBUG] [FluidAudio.ChunkProcessor] ChunkProcessor using worker pool of size 4
+[08:04:16.436] [DEBUG] [FluidAudio.ChunkProcessor] ChunkProcessor using worker pool of size 4
+[08:04:16.589] [DEBUG] [FluidAudio.ChunkProcessor] ChunkProcessor using worker pool of size 4
+METRIC clips_total=90 clips_reached_engine=90 clips_with_text=90 min_rms_dbfs=-69.5 median_rms_dbfs=-60.3
+✔ Test "All 90 bake-off English clips reach the engine and return text" passed after 7.016 seconds.
+✔ Suite "Speech audio gate and real engines" passed after 7.016 seconds.
+✔ Test run with 4 tests in 1 suite passed after 7.016 seconds.

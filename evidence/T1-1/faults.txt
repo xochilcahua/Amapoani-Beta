@@ -1,0 +1,10 @@
+| Fault | Failing test | Exit |
+| --- | --- | ---: |
+| stale reading task ID accepted | staleReadingEventsAreRefused | 1 |
+| preferences idle minutes not clamped | everyKeyHandlesMinusOneZeroAndNineNinetyNine | 1 |
+| closing typographic quote gets a stray space | insertDictationAddsNoSpaceBeforeClosingPunctuation | 1 |
+| paste at cursor does not create an undo step | pasteAtCursorInsertsAndOneUndoRestores | 1 |
+| automatic unload keeps the draft | automaticUnloadRunsAfterTheIntervalWhenHidden | 1 |
+| undo does nothing | randomDraftSequencesMatchIndependentModel | 1 |
+| compact segments discarded | randomDraftSequencesMatchIndependentModel | 1 |
+| wrong selectDraft | randomDraftSequencesMatchIndependentModel | 1 |

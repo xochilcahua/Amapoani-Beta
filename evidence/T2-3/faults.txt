@@ -1,0 +1,35 @@
+commit: 6057bcc42b1274d279996cac380ecfa6aa4b76b2
+load average: { 2.71 3.30 4.32 }
+| Fault | Failing test | Exit |
+| --- | --- | ---: |
+| Resume ignores the existing partial and sends no Range header | Interrupted downloads resume with HTTP ranges | 1 |
+| Resume ignores the existing partial and sends no Range header | Cancellation during download keeps partial bytes for resume | 1 |
+| Resume ignores the existing partial and sends no Range header | HTTP 416 drops the partial and retries once from zero | 1 |
+| Corrupt download accepted without checksum verification | Corrupt downloads are rejected and leave the working copy intact | 1 |
+| Preparation is not rerun after a system update | Preparation reruns after a system update and is skipped otherwise | 1 |
+| Preparation is not rerun after a system update | A system update recompiles only when loading fails | 1 |
+| Hash cache ignores modification time | Fingerprint records path, device, inode, size and both time fields | 1 |
+| Hash cache ignores modification time | Hashes are reused until path, inode, size or time changes | 1 |
+| Removal deletes the whole folder instead of only receipt files | Crash between intent and final receipt recovers without help | 1 |
+| Removal deletes the whole folder instead of only receipt files | Every unrelated Whisper, Kokoro v1.0 and receipt file keeps its hash | 1 |
+| Removal deletes the whole folder instead of only receipt files | Removal only deletes files listed in our receipt | 1 |
+| Removal deletes the whole folder instead of only receipt files | Removal deletes owned partial downloads and leaves foreign files alone | 1 |
+| Removal deletes the whole folder instead of only receipt files | A user folder's compiled bundles count when they load | 1 |
+| Removal deletes the whole folder instead of only receipt files | A converted voice pack on disk satisfies a missing published voice JSON | 1 |
+| Removal deletes the whole folder instead of only receipt files | Converted voice JSON is deleted after success and output matches fixed bytes | 1 |
+| Removal deletes the whole folder instead of only receipt files | Own staging leftovers are cleaned on prepare and remove while partials resume | 1 |
+| Crash recovery loses the pending intention before a move | Crash between intent and final receipt recovers without help | 1 |
+| Symlink check below the model root is disabled | Symlinks below our root are refused before writing | 1 |
+| Legacy macOS reading set loses the fast Kokoro files | Catalog lists published source files with explicit hash kinds | 1 |
+| Legacy macOS reading set loses the fast Kokoro files | Catalog covers required Kokoro entries for macOS 15, 26 and 27 exactly | 1 |
+| Legacy macOS reading set loses the fast Kokoro files | A major version change adds missing files and reports it | 1 |
+| Capability lock no longer blocks a second instance | Two library instances serialise through a capability lock | 1 |
+| Voice rows are written in reverse order | Voice rows convert to exact bytes and match FluidAudio's loader | 1 |
+| Voice rows are written in reverse order | Converted voice JSON is deleted after success and output matches fixed bytes | 1 |
+| HTTP 416 no longer retries once from zero | HTTP 416 drops the partial and retries once from zero | 1 |
+| Retry-After limit is ignored | Retry-After is honoured with a limit for 429 and 5xx | 1 |
+| HTTP 404 is reported as an unexpected page | Not found, disk full, no connection and unexpected page have different reasons | 1 |
+| Staging cleanup leaves orphaned compile and copy leftovers | Interrupted downloads resume with HTTP ranges | 1 |
+| Staging cleanup leaves orphaned compile and copy leftovers | Cancellation during download keeps partial bytes for resume | 1 |
+| Staging cleanup leaves orphaned compile and copy leftovers | HTTP 416 drops the partial and retries once from zero | 1 |
+| Staging cleanup leaves orphaned compile and copy leftovers | Own staging leftovers are cleaned on prepare and remove while partials resume | 1 |

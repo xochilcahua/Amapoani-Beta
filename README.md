@@ -1,29 +1,33 @@
 # Amapoani
 
-Amapoani is a keyboard-first read-aloud and dictation capsule for Apple Silicon Macs. It reads selected text or a draft with Kokoro and transcribes speech with Whisper. English and Spanish work offline after speech setup.
+Amapoani reads text aloud and types what you say, on your Mac, without sending anything to a server. It is a small capsule you control with the keyboard, for **Apple Silicon Macs with macOS 15 or later**.
 
-![Amapoani’s expanded draft capsule in dark mode](docs/images/capsule.png)
+- **Read aloud:** select text in any app and press **Control–S**. English and Spanish, with the language chosen per sentence.
+- **Dictate:** press **Control–D**, speak, and press it again. The text goes into the app where you started. English, Spanish, German and 22 other European languages.
+- **Draft:** **Control–T** opens the capsule to follow the reading or edit a draft.
+- **Your words:** skip symbols and phrases when reading, and replace words when dictating.
 
-## Get started
+Reading uses [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) and dictation uses [Parakeet Ultra](https://huggingface.co/moondream/parakeet-ultra), both through [FluidAudio](https://github.com/FluidInference/FluidAudio) on the Apple Neural Engine. The app downloads them once, about 850 MB, and works offline afterwards.
 
-1. Download **Amapoani-macos-arm64.dmg** from the [current beta release](https://github.com/xochilcahua/Amapoani-Beta/releases).
-2. Open the disk image, drag **Amapoani** into **Applications**, then open the installed copy.
-3. In **Models**, choose **Set Up Speech**. Setup downloads the verified runtime and any missing models. Existing compatible models can be reused.
+## Start
 
-This beta requires an Apple Silicon Mac with macOS 14 or later. It is ad hoc signed and has no Apple notarization. If Apple blocks the first open, see the [first-launch guide](docs/setup.md#approve-the-first-launch).
+- [Install and set up](docs/setup.md)
+- [Using Amapoani](docs/guide.md), with all shortcuts
+- [Microphone key](docs/microphone-key.md)
+- [Build and test](docs/build.md)
 
-Press **Option–Shift–Space** to summon the capsule. In **Settings → Shortcuts**, turn on **Show or hide with the microphone key** to use the built-in microphone key instead.
+## For developers
 
-## Documentation
-
-| Guide | What it covers |
+| Document | Purpose |
 | --- | --- |
-| [Install and set up](docs/setup.md) | Disk image, first launch, speech models, browser permissions, updates and removal |
-| [Using Amapoani](docs/guide.md) | Reading, dictation, transcript review, shortcuts and all Settings tabs |
-| [Microphone key](docs/microphone-key.md) | Automatic setup, ready and error states, and legacy remaps |
-| [Build and test](docs/build.md) | Source builds, disk images and regression checks |
-| [Architecture](docs/architecture.md) | AppKit, Rust session state, speech workers and desktop integration |
+| [AGENTS.md](AGENTS.md) | Rules, layout and checks |
+| [GLOSSARY.md](GLOSSARY.md) | The words used in the code |
+| [docs/adr/](docs/adr/) | Decisions and their reasons |
+| [docs/audits/](docs/audits/) | Code audits with open findings |
+| [docs/roadmap.md](docs/roadmap.md) | How version 2.0 was built |
+
+`Sources/` is version 2.0. The folders `app/`, `core/` and `speech/` hold version 1 and are not part of the build. Plans for later updates are in the [issues](https://github.com/xochilcahua/Amapoani-Beta/issues).
 
 ## License
 
-[Apache 2.0](LICENSE) covers the source. The Amapoani name and artwork are reserved under the [brand terms](BRAND.md). The speech engines and models retain their [upstream licenses](THIRD_PARTY.md).
+[Apache 2.0](LICENSE) covers the source code. The Amapoani name and artwork are reserved under [BRAND.md](BRAND.md). Libraries and models keep their own licenses ([THIRD_PARTY.md](THIRD_PARTY.md)). Model files are never part of this repository.

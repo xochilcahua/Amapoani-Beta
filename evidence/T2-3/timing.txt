@@ -1,0 +1,13 @@
+timing limit: cancelled waiter returns within 1.0 s
+test: ModelLibraryDownloadTests/stopWhileWaiting
+start load average: { 6.34 6.80 5.79 }
+✔ Test "Cancelling a waiter stops only that waiter; the other still finishes" passed after 0.123 seconds.
+✔ Test "Cancelling a waiter stops only that waiter; the other still finishes" passed after 0.128 seconds.
+✔ Test "Cancelling a waiter stops only that waiter; the other still finishes" passed after 0.128 seconds.
+✔ Test "Cancelling a waiter stops only that waiter; the other still finishes" passed after 0.128 seconds.
+✔ Test "Cancelling a waiter stops only that waiter; the other still finishes" passed after 0.128 seconds.
+✔ Test "Cancelling a waiter stops only that waiter; the other still finishes" passed after 0.128 seconds.
+✔ Test "Cancelling a waiter stops only that waiter; the other still finishes" passed after 0.128 seconds.
+✔ Test "Cancelling a waiter stops only that waiter; the other still finishes" passed after 0.127 seconds.
+✔ Test "Cancelling a waiter stops only that waiter; the other still finishes" passed after 0.129 seconds.
+end load average: { 5.64 6.58 5.74 }

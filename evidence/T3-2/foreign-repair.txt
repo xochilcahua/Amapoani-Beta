@@ -1,0 +1,13 @@
+commit: 08ba5e478f3457fff3a1b01a4d2693a13963f3d7
+loadavg: { 5.33 5.58 6.27 }
+METRIC AMP level=0.2 language=en clips=90 foreign_before=3 foreign_after=0 repaired=3 replaced_worse=0 reference_words=1928 errors_before=320 errors_after=262 wer_before=0.1660 wer_after=0.1359
+METRIC AMP foreign_clips level=0.2 language=en ["10938576782105608041.wav", "11596505942268625598.wav", "10233995782544396174.wav"]
+METRIC AMP level=0.1 language=en clips=90 foreign_before=6 foreign_after=0 repaired=6 replaced_worse=0 reference_words=1928 errors_before=792 errors_after=671 wer_before=0.4108 wer_after=0.3480
+METRIC AMP foreign_clips level=0.1 language=en ["10335587906469246566.wav", "10938576782105608041.wav", "12239464249642485259.wav", "1036771894648013441.wav", "12200368278244671662.wav", "1270296314827012368.wav"]
+METRIC AMP level=0.05 language=en clips=90 foreign_before=5 foreign_after=0 repaired=5 replaced_worse=0 reference_words=1928 errors_before=1159 errors_after=1085 wer_before=0.6011 wer_after=0.5628
+METRIC AMP foreign_clips level=0.05 language=en ["10335587906469246566.wav", "12164368102080603077.wav", "1038214857203833067.wav", "11525263464519603482.wav", "125194026787628519.wav"]
+METRIC AMP level=0.2 language=es clips=90 foreign_before=0 foreign_after=0 repaired=0 replaced_worse=0 reference_words=2337 errors_before=89 errors_after=89 wer_before=0.0381 wer_after=0.0381
+METRIC AMP level=0.1 language=es clips=90 foreign_before=0 foreign_after=0 repaired=0 replaced_worse=0 reference_words=2337 errors_before=91 errors_after=91 wer_before=0.0389 wer_after=0.0389
+METRIC AMP level=0.05 language=es clips=90 foreign_before=0 foreign_after=0 repaired=0 replaced_worse=0 reference_words=2337 errors_before=90 errors_after=90 wer_before=0.0385 wer_after=0.0385
+✔ Test run with 1 test in 0 suites passed after 46.420 seconds.
+loadavg end: { 5.61 5.62 6.24 }

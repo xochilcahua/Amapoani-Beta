@@ -1,0 +1,46 @@
+label: baseline-before-engine-change
+worker: /Users/owner/Amapoani_2_0/Amapoani-Beta-main/.worktrees/T2-2/.build/release/ahampo-speech
+load_average: { 7.99 8.50 6.65 }
+| Measure | Result |
+| --- | ---: |
+| First sound median (ms), 5 runs | 117.4 |
+| Total synthesis median (ms), 5 runs | 2804.7 |
+| Chunks per passage | 25 |
+| 100k held consumer first chunk (ms) | 125.3 |
+| 100k worker RSS before/held/delta (MB) | 699.7 / 728.9 / 29.3 |
+
+label: after-engine-backpressure
+worker: /Users/owner/Amapoani_2_0/Amapoani-Beta-main/.worktrees/T2-2/.build/release/ahampo-speech
+load_average: { 9.91 5.95 5.70 }
+| Measure | Result |
+| --- | ---: |
+| First sound median (ms), 5 runs | 112.8 |
+| Total synthesis median (ms), 5 runs | 2817.8 |
+| Chunks per passage | 25 |
+| 100k held consumer first chunk (ms) | 5.8 |
+| 100k held worker RSS delta, 400 chunks (MB) | 10.1 |
+| 100k held worker RSS delta, 4000 chunks (MB) | 10.7 |
+
+label: after-engine-backpressure-2
+worker: /Users/owner/Amapoani_2_0/Amapoani-Beta-main/.worktrees/T2-2/.build/release/ahampo-speech
+load_average: { 5.95 5.45 5.53 }
+| Measure | Result |
+| --- | ---: |
+| First sound median (ms), 5 runs | 114.3 |
+| Total synthesis median (ms), 5 runs | 2782.4 |
+| Chunks per passage | 25 |
+| 100k held consumer first chunk (ms) | 7.5 |
+| 100k held worker RSS delta, 400 chunks (MB) | 10.6 |
+| 100k held worker RSS delta, 4000 chunks (MB) | 10.8 |
+
+label: after-engine-backpressure-3
+worker: /Users/owner/Amapoani_2_0/Amapoani-Beta-main/.worktrees/T2-2/.build/release/ahampo-speech
+load_average: { 6.11 5.50 5.54 }
+| Measure | Result |
+| --- | ---: |
+| First sound median (ms), 5 runs | 111.0 |
+| Total synthesis median (ms), 5 runs | 2811.7 |
+| Chunks per passage | 25 |
+| 100k held consumer first chunk (ms) | 5.9 |
+| 100k held worker RSS delta, 400 chunks (MB) | 10.8 |
+| 100k held worker RSS delta, 4000 chunks (MB) | 10.8 |

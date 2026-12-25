@@ -1,0 +1,12 @@
+| Fault | Failing test | Exit |
+| --- | --- | ---: |
+| Resampler drops to minimum converter quality | Resampler attenuates a 10 kHz tone at 48 kHz by at least 50 dB | 1 |
+| Pre-engine gate reintroduces an energy threshold | Speech gate refuses only digital silence and recordings under 0.3 seconds | 1 |
+| Playback accepts a mismatched sample rate | Playback stores 16-bit audio and refuses mismatched sample rates | 1 |
+| Playback queues more than three chunks | Playback queues at most three chunks and plays while more arrive | 1 |
+| Capture clears recorded audio on a device change | Capture survives device changes and pauses with a clear state when input is gone | 1 |
+| Capture time limit is not clamped to 1-60 minutes | Time limit is 1 to 60 minutes and reports once without clearing audio | 1 |
+| Output configuration change during start is handled reentrantly | Playback handles a configuration change while configure or play is starting | 1 |
+| Seeking to the end after finish waits instead of ending | After finish, seeking to or beyond the end ends once | 1 |
+| Loss callback ignores the recording number | Queued loss from an old recording is not reported in a new recording | 1 |
+| Stale output configuration epoch is accepted | Stale queued configuration change is ignored after a new start | 1 |

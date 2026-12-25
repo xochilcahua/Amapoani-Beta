@@ -1,0 +1,31 @@
+commit: f633e91921e117535f223bb9c232dd759461452e
+loadavg: { 6.09 6.47 6.10 }
+METRIC PEAK group=below_0.0005 clips=66 reference_words=1342 raw_wer=0.9359 gain_wer=0.0447 raw_noise_wer=1.0000 gain_noise_wer=1.0000 raw_errors=1256 gain_errors=60 raw_noise_errors=1342 gain_noise_errors=1342
+METRIC PEAK group=0.0005_to_0.001 clips=55 reference_words=1164 raw_wer=0.5558 gain_wer=0.0473 raw_noise_wer=1.0000 gain_noise_wer=0.9931 raw_errors=647 gain_errors=55 raw_noise_errors=1164 gain_noise_errors=1156
+METRIC PEAK group=0.001_to_0.002 clips=46 reference_words=1016 raw_wer=0.2136 gain_wer=0.0679 raw_noise_wer=0.9242 gain_noise_wer=0.8376 raw_errors=217 gain_errors=69 raw_noise_errors=939 gain_noise_errors=851
+METRIC PEAK group=0.002_to_0.005 clips=21 reference_words=459 raw_wer=0.1634 gain_wer=0.1525 raw_noise_wer=0.6100 gain_noise_wer=0.4401 raw_errors=75 gain_errors=70 raw_noise_errors=280 gain_noise_errors=202
+METRIC PEAK group=0.005_to_0.01 clips=5 reference_words=105 raw_wer=0.0476 gain_wer=0.0476 raw_noise_wer=0.1429 gain_noise_wer=0.1333 raw_errors=5 gain_errors=5 raw_noise_errors=15 gain_noise_errors=14
+METRIC PEAK group=0.01_to_0.05 clips=162 reference_words=4013 raw_wer=0.0416 gain_wer=0.0429 raw_noise_wer=0.0434 gain_noise_wer=0.0439 raw_errors=167 gain_errors=172 raw_noise_errors=174 gain_noise_errors=176
+✔ Test run with 1 test in 0 suites passed after 152.202 seconds.
+METRIC NOISE cases=144 raw_with_text=10 gained_with_text=9 gained_only=1
+METRIC NOISE raw sweep-50-0.3s: What?
+METRIC NOISE raw brown-45-0.5s: Yeah.
+METRIC NOISE raw sweep-50-0.5s: What?
+METRIC NOISE raw hum-40-0.8s: Okay.
+METRIC NOISE raw sweep-50-0.8s: Who
+METRIC NOISE raw sweep-50-1.0s: Who
+METRIC NOISE raw hum-40-2.0s: Okay.
+METRIC NOISE raw sweep-50-2.0s: Who
+METRIC NOISE raw white-70-8.0s: Esta mañana temprano, mayor signa.
+METRIC NOISE raw white-70-10.0s: Por ello, los permisos de travesía para toda una varía de tasas e pasas al consumo.
+METRIC NOISE gained sweep-50-0.3s: What?
+METRIC NOISE gained brown-45-0.5s: Yeah.
+METRIC NOISE gained sweep-50-0.5s: WHAAA
+METRIC NOISE gained hum-40-0.8s: Okay.
+METRIC NOISE gained sweep-50-0.8s: WHAAAAAAA
+METRIC NOISE gained sweep-50-1.0s: Who
+METRIC NOISE gained hum-40-2.0s: Okay.
+METRIC NOISE gained sweep-50-2.0s: Whoo
+METRIC NOISE gained sweep-50-5.0s: Yeah
+✔ Test run with 1 test in 0 suites passed after 52.076 seconds.
+loadavg end: { 4.82 5.54 5.77 }

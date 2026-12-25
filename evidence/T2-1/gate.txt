@@ -1,0 +1,89 @@
+commit: df1c69f157dd18ead53f34bd725e7d61f4a0ce91
+loadavg: { 3.25 4.14 4.44 }
+== swift package clean ==
+== swift build ==
+[342 / 358] FluidAudio
+[344 / 360] ahampo-speech-product
+[349 / 362] FluidAudio
+[350 / 362] FluidAudio
+[352 / 362] FluidAudio
+[358 / 362] AmapoaniSpeech-product
+[358 / 362] ahampo-speech-product
+Build complete! (10.66 sec)
+== swift test ==
+➜ Test "Kokoro synthesizes Spanish and mixed-language paragraphs" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+➜ Test "Kokoro cancellation stops within one chunk" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+➜ Test "Kokoro streams a 100,000-character input lazily with valid ranges" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+➜ Test "Parakeet transcribes 16 kHz audio with word times" skipped: "AMAPOANI_SPEECH_MODELS does not point to Parakeet assets"
+✔ Suite "Speech engines" passed after 0.010 seconds.
+✔ Test "SynthesisRequest carries one voice per language and validates each" passed after 0.010 seconds.
+✔ Test "A 100,000-character input plans without crashing or truncating" passed after 0.017 seconds.
+✔ Suite "Speech text planning" passed after 0.018 seconds.
+✔ Test "Fake synthesizer records producer cancellation" passed after 0.144 seconds.
+✔ Test "Fake synthesizer stops on cancellation within one chunk" passed after 0.144 seconds.
+✔ Suite "Speech follow-up" passed after 0.145 seconds.
+✔ Suite "Speech contracts and fakes" passed after 0.144 seconds.
+✔ Test run with 44 tests in 7 suites passed after 0.145 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Test desktopPlaceholderIsReady() started.
+✔ Test desktopPlaceholderIsReady() passed after 0.001 seconds.
+✔ Test run with 1 test in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Test corePlaceholderIsReady() started.
+✔ Test corePlaceholderIsReady() passed after 0.001 seconds.
+✔ Test run with 1 test in 0 suites passed after 0.001 seconds.
+== swift test --filter AudioEngineTests ==
+✔ Test "Offline position resets after stop, seek, and a new start" passed after 0.513 seconds.
+✔ Suite "Offline audio playback" passed after 0.514 seconds.
+✔ Test "Stale queued configuration change is ignored after a new start" passed after 0.619 seconds.
+✔ Test "Queued loss callback survives reset before main actor delivery" passed after 0.619 seconds.
+✔ Test "Stale configuration-change callback from an old recording is ignored" passed after 0.619 seconds.
+✔ Test "Default ring holds at least two seconds at 96 kHz stereo without loss" passed after 0.620 seconds.
+✔ Test "Playback reports audio-time position and clamps speed to 50-200 percent" passed after 0.621 seconds.
+✔ Test "Playback reports device failures and ignores stale completions" passed after 0.621 seconds.
+✔ Test "Queued loss from an old recording is not reported in a new recording" passed after 0.620 seconds.
+✔ Test "Playback recovers from device changes without losing position or audio" passed after 0.621 seconds.
+✔ Test "Queued limit from an old recording does not stop a new recording" passed after 0.621 seconds.
+✔ Test "Playback seeks within received audio and waits beyond it" passed after 0.621 seconds.
+✔ Test "Two hundred rapid seeks stay bounded and end within 50 ms of the target" passed after 0.621 seconds.
+✔ Test "Seeking before audio waits and a zero seek clears the wait" passed after 0.621 seconds.
+✔ Test "Finish while waiting beyond received audio ends once at the end" passed after 0.621 seconds.
+✔ Test "Playback stores 16-bit audio and refuses mismatched sample rates" passed after 0.621 seconds.
+✔ Test "Playback handles a configuration change while configure or play is starting" passed after 0.621 seconds.
+✔ Test "Playback honors only the latest pending seek and survives stop or pause while waiting" passed after 0.621 seconds.
+✔ Test "After finish, seeking to or beyond the end ends once" passed after 0.621 seconds.
+✔ Test "Position resets after stop, seek, and a new start" passed after 0.621 seconds.
+✔ Test "Capture reports unavailable input and device start failures" passed after 0.621 seconds.
+✔ Test "Input disappearing during start leaves a clear non-recording state" passed after 0.621 seconds.
+✔ Test "Capture stops the device when released while recording" passed after 0.621 seconds.
+✔ Test "Playback queues at most three chunks and plays while more arrive" passed after 0.621 seconds.
+✔ Suite "Audio playback" passed after 0.621 seconds.
+✔ Test "Capture keeps quiet audio without an energy threshold" passed after 0.642 seconds.
+✔ Test "Capture stops at its frame limit" passed after 0.651 seconds.
+METRIC capture_callback_p99_us_trials=4.33,1.29,0.75,0.50,0.75,0.62,0.50,1.04,2.12
+METRIC capture_callback_p99_us_median=0.75
+✔ Test "Audio callback allocates no memory and holds its lock under 50 microseconds" passed after 0.651 seconds.
+✔ Test "Capture drops are counted, reported once on main, and reset clears them" passed after 0.652 seconds.
+✔ Test "Capture reports failed restarts and keeps captured audio" passed after 0.669 seconds.
+✔ Test "Capture records readable 16 kHz mono samples with level and elapsed time" passed after 0.687 seconds.
+✔ Test "Capture survives device changes and pauses with a clear state when input is gone" passed after 0.693 seconds.
+✔ Test "A configuration change during resume start is handled" passed after 0.695 seconds.
+✔ Test "Time limit is 1 to 60 minutes and reports once without clearing audio" passed after 0.743 seconds.
+✔ Suite "Audio capture" passed after 0.744 seconds.
+✔ Test "Snapshots stay correct while audio is appended concurrently" passed after 0.799 seconds.
+✔ Suite "Audio sample snapshots" passed after 0.799 seconds.
+✔ Test run with 46 tests in 6 suites passed after 0.799 seconds.
+== python3 -m unittest discover -s tests/scripts ==
+...............................................
+----------------------------------------------------------------------
+Ran 47 tests in 3.725s
+
+OK
+== python3 scripts/check-no-comments.py --changed main ==
+0 violations
+== loadavg end ==
+{ 5.21 4.59 4.60 }

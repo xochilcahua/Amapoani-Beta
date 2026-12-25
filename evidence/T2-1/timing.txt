@@ -1,0 +1,97 @@
+commit: df1c69f157dd18ead53f34bd725e7d61f4a0ce91
+== release capture callback budget ==
+Building for production...
+[Computing dependencies]
+[Pre-planning 1 / 882]
+[Planning deferred tasks]
+[69 / 390] AmapoaniCoreTests-product
+[180 / 390]
+[188 / 395] AmapoaniCore
+[217 / 412] AmapoaniDesktop
+[232 / 431]
+[246 / 476] MachTaskSelfWrapper
+[257 / 476]
+[260 / 476]
+[268 / 476]
+[274 / 476]
+[284 / 476]
+[297 / 476]
+[301 / 476] AmapoaniCoreTests-product
+[310 / 476]
+[311 / 476]
+[313 / 476] AmapoaniUI
+[335 / 479] CapsuleLayoutTests-product
+[339 / 481] CapsuleLayoutTests-product
+[349 / 481] CapsuleLayoutTests-product
+[377 / 522]
+[384 / 522]
+[392 / 522]
+[395 / 522]
+[398 / 522]
+[399 / 522] FluidAudio
+[406 / 523] AmapoaniSpeech
+[411 / 529]
+[413 / 529] AmapoaniSpeech
+[440 / 536] AmapoaniFeatures
+[460 / 540] ReadingTests-product
+[460 / 540] AppShellTests-product
+[468 / 544] AudioEngineTests-product
+[496 / 550] AHAMPO-product
+[498 / 550] ModelLibraryTests-product
+[515 / 550] AHAMPO-product
+[520 / 550] DictationTests-product
+[527 / 550] AHAMPO-product
+[532 / 550] AmapoaniSpeechTests-product
+[537 / 550] AmapoaniSpeechTests-product
+[539 / 550] AmapoaniSpeechTests-product
+[541 / 550] AudioEngineTests-product
+[546 / 550] AudioEngineTests-product
+[548 / 550] AudioEngineTests-product
+Build complete! (77.24 sec)
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Audio capture" started.
+◇ Test "Audio callback allocates no memory and holds its lock under 50 microseconds" started.
+METRIC capture_callback_allocations_extra=0
+METRIC capture_callback_p99_us_trials=4.54,1.71,4.12,4.58,3.54,3.88,2.83,2.17,3.71
+METRIC capture_callback_p99_us_median=3.71
+✔ Test "Audio callback allocates no memory and holds its lock under 50 microseconds" passed after 0.062 seconds.
+✔ Suite "Audio capture" passed after 0.062 seconds.
+✔ Test run with 1 test in 1 suite passed after 0.062 seconds.
+== release rapid seeks ==
+Building for production...
+[Computing dependencies]
+[1 / 4]
+[19 / 22] AmapoaniSpeechTests-product
+Build complete! (0.69 sec)
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Audio playback" started.
+◇ Test "Two hundred rapid seeks stay bounded and end within 50 ms of the target" started.
+METRIC rapid_seeks_200_ms=0.09
+✔ Test "Two hundred rapid seeks stay bounded and end within 50 ms of the target" passed after 0.028 seconds.
+✔ Suite "Audio playback" passed after 0.028 seconds.
+✔ Test run with 1 test in 1 suite passed after 0.028 seconds.
+== release sample snapshot lock ==
+Building for production...
+[Computing dependencies]
+[1 / 4]
+Build complete! (0.46 sec)
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Audio sample snapshots" started.
+◇ Test "A long snapshot copy does not hold the lock against an append" started.
+◇ Test "Snapshot lock time stays tiny for a 60 minute recording" started.
+◇ Test "Snapshots stay correct while audio is appended concurrently" started.
+METRIC append_lock_wait_during_copy_ms=0.000
+METRIC sample_snapshot_lock_ns=125
+✔ Test "A long snapshot copy does not hold the lock against an append" passed after 0.047 seconds.
+✔ Test "Snapshot lock time stays tiny for a 60 minute recording" passed after 0.047 seconds.
+✔ Test "Snapshots stay correct while audio is appended concurrently" passed after 0.128 seconds.
+✔ Suite "Audio sample snapshots" passed after 0.128 seconds.
+✔ Test run with 3 tests in 1 suite passed after 0.128 seconds.
+== loadavg ==
+{ 2.97 3.85 4.29 }

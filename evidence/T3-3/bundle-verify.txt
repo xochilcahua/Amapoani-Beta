@@ -1,0 +1,14 @@
+=== Structure Checks ===
+AppDelegate.swift lines: 231 (limit <250): PASS
+AppShell.swift default cases: False: PASS
+
+=== Self-Test Bundle Copy Checks (under work/selftest-proof) ===
+PASS healthy (9 runs from /tmp) median_ms=148.52 min_ms=140.49 max_ms=447.64 load_avg=[14.91, 9.55, 8.19]
+{"bundleIdentifier":"local.ahampo.preview","cwd":"\/private\/tmp","durationMs":63,"executable":"\/Users\/owner\/Amapoani_2_0\/Amapoani-Beta-main\/.worktrees\/T3-3\/work\/selftest-proof\/good\/Amapoani.app\/Contents\/MacOS\/AHAMPO","licensesPresent":true,"ok":true,"resources":{"appIconLoaded":true,"iconsLoaded":4,"voiceSamplesLoaded":6},"shell":{"finalState":"idle","mainQueueResponded":true,"panelKey":false,"panelVisible":false,"realCapsuleHost":true,"statesChecked":true},"speechWorker":{"dictationCompleted":true,"found":true,"mode":"fake","readingChunks":1,"remainingChildren":0,"started":true,"unloaded":true}}
+PASS hanging-worker rc=1 elapsed_ms=5717.2 reason=speech worker timed out
+PASS missing-worker rc=1 elapsed_ms=742.9 reason=missing speech worker: ahampo-speech
+PASS missing-file rc=1 elapsed_ms=786.6 reason=missing resource: AppIcon.icns
+PASS sigterm-clean-exit rc=0 elapsed_ms=6.1 output={"ok":true,"signal":"SIGTERM","terminatedCleanly":true}
+
+=== Note ===
+scripts/bundle-app.sh was not executed in this round per session rule; orchestrator runs it.

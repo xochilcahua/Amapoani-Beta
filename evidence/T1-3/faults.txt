@@ -1,0 +1,10 @@
+| Fault | Failing test | Exit |
+| --- | --- | ---: |
+| Short paragraph no longer inherits the previous language | Paragraphs detect English and Spanish and short paragraphs inherit | 1 |
+| German is spoken as English instead of refused | German and other unsupported languages are refused | 1 |
+| German is spoken as English instead of refused | Kokoro refuses German before loading | 1 |
+| UTF-16 base offset is dropped from aligned word ranges | Ranges account for UTF-16 surrogate pairs and base offsets | 1 |
+| UTF-16 base offset is dropped from aligned word ranges | URLs and question marks stay in one sentence and one word | 1 |
+| Unknown voice reports the wrong error | Kokoro rejects unknown voices and unsupported languages before loading | 1 |
+| Unknown voice reports the wrong error | SynthesisRequest carries one voice per language and validates each | 1 |
+| Parakeet accepts an invalid sample rate | Parakeet validates sample rate and short audio without loading | 1 |

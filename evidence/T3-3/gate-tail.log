@@ -1,0 +1,45 @@
+[312 / 401] SpeechWorkerTests-product
+[316 / 401] AmapoaniSpeechTests-product
+[319 / 401] AmapoaniSpeechTests-product
+[320 / 401] AppShellTests-product
+[323 / 401] SpeechWorkerTests-product
+[328 / 401] AmapoaniDesktopTests-product
+[330 / 401] AmapoaniDesktopTests-product
+[335 / 401] AmapoaniDesktopTests-product
+[336 / 401] AmapoaniCoreTests-product
+/Users/owner/Amapoani_2_0/Amapoani-Beta-main/.worktrees/T3-3/tests/AmapoaniDesktopTests/ClipboardTests.swift:77:9: [1;33mwarning: [1;39minitialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-usage\NoUsage]8;;\]
+ [0;36m75 |[0;0m     let pasteboard = FakePasteboard(snapshot: original, changeCount: 5)
+ [0;36m76 |[0;0m     let owner = ClipboardOwner(pasteboard: pasteboard, clock: FakeClock())
+ [0;36m77 |[0;0m     let result = await owner.enqueueTemporaryText("Temporary", whileFocused: { true }) { owns in
+    [0;36m|[0;0m         `- [1;33mwarning: [1;39minitialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-usage\NoUsage]8;;\]
+ [0;36m78 |[0;0m         let ownedBefore = await owns()
+ [0;36m79 |[0;0m         pasteboard.replaceExternally(with: outside)
+
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+[342 / 401] AppShellTests-product
+[346 / 401] AmapoaniSpeechTests-product
+[349 / 401] AmapoaniSpeechTests-product
+[350 / 401] CapsuleLayoutTests-product
+[359 / 401] AmapoaniSpeechTests-product
+[362 / 401]
+[370 / 401] ReadingTests-product
+[378 / 401]
+[387 / 401] AudioEngineTests-product
+[389 / 401] AmapoaniCoreTests-product
+[391 / 401] AmapoaniDesktopTests-product
+[395 / 401] AmapoaniCoreTests-product
+[397 / 401] AmapoaniCoreTests-product
+Build complete! (9.56 sec)
+PASS
+
+=== python3 -m unittest discover -s tests/scripts ===
+...................s..................................
+----------------------------------------------------------------------
+Ran 54 tests in 4.166s
+
+OK (skipped=1)
+PASS
+
+=== python3 scripts/check-no-comments.py --changed main ===
+PASS
+

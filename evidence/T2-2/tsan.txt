@@ -1,0 +1,44 @@
+commit: 9edcfb42e5c537670f770c4e9d3e11e346e328bd
+load_average: { 9.41 9.74 7.51 }
+== swift package clean ==
+== swift test --sanitize=thread --filter SpeechWorkerTests ==
+◇ Test "synthesize before prepare starts the worker" started.
+✔ Test "synthesize before prepare starts the worker" passed after 0.129 seconds.
+◇ Test "failed half-way stream ends with an error and the next request works" started.
+✔ Test "failed half-way stream ends with an error and the next request works" passed after 0.133 seconds.
+◇ Test "a request error is returned and the worker keeps serving" started.
+✔ Test "a request error is returned and the worker keeps serving" passed after 0.129 seconds.
+◇ Test "invalid audio sample rate fails without killing the worker" started.
+✔ Test "invalid audio sample rate fails without killing the worker" passed after 0.128 seconds.
+◇ Test "late frames of a cancelled request are dropped" started.
+✔ Test "late frames of a cancelled request are dropped" passed after 0.692 seconds.
+◇ Test "two requests at once both finish with their own frames" started.
+✔ Test "two requests at once both finish with their own frames" passed after 0.321 seconds.
+◇ Test "stopping while a transcription waits ends it with an error" started.
+✔ Test "stopping while a transcription waits ends it with an error" passed after 0.230 seconds.
+◇ Test "preparation failure reports failed without spawning and can retry" started.
+✔ Test "preparation failure reports failed without spawning and can retry" passed after 0.128 seconds.
+◇ Test "cancelling a transcription returns CancellationError and keeps the worker" started.
+✔ Test "cancelling a transcription returns CancellationError and keeps the worker" passed after 0.360 seconds.
+◇ Test "chunks stream before the worker finishes the whole request" started.
+✔ Test "chunks stream before the worker finishes the whole request" passed after 0.452 seconds.
+✔ Suite "Speech engine pool" passed after 32.510 seconds.
+✔ Test "fifty worker cycles close descriptors and leave no zombies" passed after 39.920 seconds.
+◇ Test "back-pressure bounds buffered audio and drops no chunks" started.
+✔ Test "back-pressure bounds buffered audio and drops no chunks" passed after 7.366 seconds.
+◇ Test "cancel and stop work at once while audio is back-pressured" started.
+✔ Test "cancel and stop work at once while audio is back-pressured" passed after 1.719 seconds.
+◇ Test "loading worker exits within one second when its input closes" started.
+✔ Test "loading worker exits within one second when its input closes" passed after 2.635 seconds.
+◇ Test "loading worker exits within one second when its parent is killed" started.
+✔ Test "loading worker exits within one second when its parent is killed" passed after 2.098 seconds.
+◇ Test "sixty minutes of fake dictation streams in audio frames and measures memory" started.
+✔ Test "sixty minutes of fake dictation streams in audio frames and measures memory" passed after 2.162 seconds.
+◇ Test "blocking pipe I/O does not occupy cooperative threads" started.
+✔ Test "blocking pipe I/O does not occupy cooperative threads" passed after 1.978 seconds.
+◇ Test "resetFailure opens the circuit for the next user try" started.
+✔ Test "resetFailure opens the circuit for the next user try" passed after 8.248 seconds.
+◇ Test "normal-run timing limits stay at 500 ms while sanitizer timeouts scale" started.
+✔ Test "normal-run timing limits stay at 500 ms while sanitizer timeouts scale" passed after 0.001 seconds.
+✔ Suite "Review regression faults" passed after 66.215 seconds.
+✔ Test run with 67 tests in 7 suites passed after 66.215 seconds.

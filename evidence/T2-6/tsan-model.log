@@ -1,0 +1,275 @@
+Building for debugging...
+[Computing dependencies]
+[Pre-planning 1 / 882]
+[Planning deferred tasks]
+[80 / 356]
+[84 / 358] LuxTtsG2pResources
+[98 / 389]
+[119 / 390]
+[131 / 390]
+[133 / 390] AmapoaniCore
+[148 / 416] MachTaskSelfWrapper
+[152 / 416] AmapoaniUI
+[164 / 433] FluidAudio
+[174 / 433] FluidAudio
+[179 / 433] FluidAudio
+[181 / 433] FluidAudio
+[181 / 433] AmapoaniUI
+[183 / 433] FluidAudio
+[184 / 433] FluidAudio
+[185 / 433] SettingsTests-product
+[186 / 433] FluidAudio
+[190 / 433] FluidAudio
+[192 / 433] FluidAudio
+[204 / 428] AmapoaniCore-product
+[213 / 428] AmapoaniCore-product
+[219 / 458] AmapoaniCoreTests-product
+[220 / 469] AmapoaniDesktopTests-product
+[222 / 486] CapsuleLayoutTests-product
+[222 / 486] FluidAudio
+[232 / 486] SettingsTests-product
+[261 / 486] CapsuleLayoutTests-product
+[265 / 486] CapsuleLayoutTests-product
+[266 / 486] SettingsTests-product
+[269 / 486] CapsuleLayoutTests-product
+[270 / 486] CapsuleLayoutTests-product
+[272 / 486] CapsuleLayoutTests-product
+[274 / 486] AmapoaniSpeech
+[275 / 486] AmapoaniSpeech
+[277 / 486] AmapoaniSpeech
+[278 / 486] AmapoaniSpeech
+[280 / 485] ahampo-speech-product
+[284 / 490] ahampo-speech-product
+[287 / 490] ahampo-speech-product
+[290 / 490] AmapoaniSpeech
+[293 / 490] AmapoaniSpeech
+[295 / 491] AmapoaniFeatures
+[307 / 493] ReadingTests-product
+[310 / 493] ahampo-speech-product
+[312 / 493] AmapoaniDesktopTests-product
+[314 / 493] CapsuleLayoutTests-product
+[317 / 493] AmapoaniCoreTests-product
+/Users/owner/Amapoani_2_0/Amapoani-Beta-main/.worktrees/T2-6/tests/AmapoaniDesktopTests/ClipboardTests.swift:77:9: warning: initialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]
+ 75 |     let pasteboard = FakePasteboard(snapshot: original, changeCount: 5)
+ 76 |     let owner = ClipboardOwner(pasteboard: pasteboard, clock: FakeClock())
+ 77 |     let result = await owner.enqueueTemporaryText("Temporary", whileFocused: { true }) { owns in
+    |         `- warning: initialization of immutable value 'result' was never used; consider replacing with assignment to '_' or removing it [#NoUsage]
+ 78 |         let ownedBefore = await owns()
+ 79 |         pasteboard.replaceExternally(with: outside)
+
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+[319 / 493] AmapoaniCoreTests-product
+[320 / 493] CapsuleLayoutTests-product
+[325 / 493] AmapoaniCoreTests-product
+[327 / 493] AmapoaniCoreTests-product
+[330 / 493] AmapoaniCoreTests-product
+[330 / 493] AHAMPO-product
+[332 / 478] SettingsTests-product
+[336 / 480] AHAMPO-product
+[341 / 476] AmapoaniCoreTests-product
+[341 / 476] AmapoaniSpeech
+[341 / 476] AmapoaniDesktopTests-product
+[343 / 476] AmapoaniCoreTests-product
+[345 / 476] AmapoaniSpeech
+[366 / 474] SpeechWorkerTests-product
+[377 / 474] ReadingTests-product
+[384 / 474] DictationTests-product
+[387 / 474] AppShellTests-product
+[387 / 474] ahampo-speech-product
+[390 / 474] AHAMPO-product
+[400 / 483] DictationTests-product
+[423 / 483] AudioEngineTests-product
+[434 / 528] AmapoaniSpeechTests-product
+[436 / 528] SpeechWorkerTests-product
+[439 / 528] SpeechWorkerTests-product
+[442 / 528] AudioEngineTests-product
+[452 / 528] SpeechWorkerTests-product
+[459 / 528] AmapoaniSpeechTests-product
+[463 / 528] ModelLibraryTests-product
+[465 / 528] ModelLibraryTests-product
+[471 / 528] ModelLibraryTests-product
+[472 / 528] ModelLibraryTests-product
+[474 / 528] ModelLibraryTests-product
+[475 / 528] ModelLibraryTests-product
+[476 / 528] ModelLibraryTests-product
+[477 / 528] ModelLibraryTests-product
+[478 / 528] ModelLibraryTests-product
+[480 / 528] AmapoaniSpeechTests-product
+[482 / 528] AmapoaniSpeechTests-product
+[484 / 528] AmapoaniSpeechTests-product
+[485 / 528] AmapoaniSpeechTests-product
+[486 / 528] AmapoaniSpeechTests-product
+[487 / 528] AmapoaniSpeechTests-product
+[492 / 528] AmapoaniCoreTests-product
+[495 / 528] AmapoaniSpeechTests-product
+[496 / 528] AmapoaniCoreTests-product
+[496 / 520] AmapoaniSpeechTests-product
+[496 / 520] AudioEngineTests-product
+[500 / 520] AmapoaniSpeechTests-product
+[502 / 520] AudioEngineTests-product
+[508 / 520] AudioEngineTests-product
+[508 / 516] AmapoaniSpeechTests-product
+[511 / 516] ModelLibraryTests-product
+[512 / 512] AllIncludingTests
+Build complete! (19.86 sec)
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Model library verification" started.
+◇ Suite "Voice samples and catalog models" started.
+◇ Suite "Model library downloads and preparation" started.
+◇ Suite "Model library compilation and generation" started.
+◇ Suite "Model library safety and removal" started.
+◇ Suite "Model catalog" started.
+◇ Suite "Model library settings support" started.
+◇ Suite "Model download cancellation" started.
+◇ Suite "Model hash cache" started.
+◇ Suite "Model library review fixes" started.
+◇ Test modelLibraryPlaceholderIsReady() started.
+◇ Test "Downloads pinned revisions visibly, prepares once and releases its URL session" started.
+◇ Test "Every unrelated Whisper, Kokoro v1.0 and receipt file keeps its hash" started.
+◇ Test "Published sources are compiled once, published, recorded and reusable" started.
+◇ Test "A later prepare in the same process only checks file identity" started.
+◇ Test "Fake model library satisfies the shared contract" started.
+◇ Test "Bundled voice samples exist as compressed m4a files and decode" started.
+◇ Test "Hashes are reused until path, inode, size or time changes" started.
+◇ Test "Catalog maps published paths to local engine paths" started.
+◇ Test "Fingerprint records path, device, inode, size and both time fields" started.
+◇ Test "Catalog lists published source files with explicit hash kinds" started.
+◇ Test "A download that ends before its continuation exists still resumes" started.
+◇ Test "Catalog entries exist in the saved Hugging Face lists" started.
+◇ Test "Disk usage is reported per model and drops to zero after removal" started.
+◇ Test "Missing files and directories are rejected" started.
+◇ Test "Fresh hashes bypass the cache" started.
+◇ Test "Crash between intent and final receipt recovers without help" started.
+✔ Test modelLibraryPlaceholderIsReady() passed after 0.001 seconds.
+◇ Test "Hashing runs off the main thread even when requested from the main actor" started.
+✔ Test "Catalog entries exist in the saved Hugging Face lists" passed after 0.001 seconds.
+✔ Test "Catalog maps published paths to local engine paths" passed after 0.001 seconds.
+✔ Test "Fingerprint records path, device, inode, size and both time fields" passed after 0.001 seconds.
+✔ Test "Missing files and directories are rejected" passed after 0.002 seconds.
+✔ Test "Fake model library satisfies the shared contract" passed after 0.002 seconds.
+✔ Test "Fresh hashes bypass the cache" passed after 0.003 seconds.
+✔ Test "Hashing runs off the main thread even when requested from the main actor" passed after 0.003 seconds.
+✔ Test "Catalog lists published source files with explicit hash kinds" passed after 0.006 seconds.
+✔ Suite "Model catalog" passed after 0.006 seconds.
+✔ Test "Hashes are reused until path, inode, size or time changes" passed after 0.009 seconds.
+✔ Suite "Model hash cache" passed after 0.010 seconds.
+✔ Test "A download that ends before its continuation exists still resumes" passed after 0.012 seconds.
+◇ Test "A download that succeeds before its continuation exists delivers the byte count" started.
+✔ Test "A download that succeeds before its continuation exists delivers the byte count" passed after 0.003 seconds.
+◇ Test "One thousand cancels at random moments all end" started.
+✔ Test "Bundled voice samples exist as compressed m4a files and decode" passed after 0.059 seconds.
+➜ Test "Voice conversion matches the existing FluidAudio voice packs byte for byte" skipped: "AMAPOANI_SPEECH_MODELS is not set"
+➜ Test "Library downloads published sources, compiles, converts and all six voices speak" skipped: "AMAPOANI_SPEECH_MODELS is not set"
+➜ Test "Generate voice sample wavs for the script" skipped: "AMAPOANI_SPEECH_MODELS or AMAPOANI_VOICE_SAMPLE_OUTPUT is not set"
+✔ Suite "Voice samples and catalog models" passed after 0.060 seconds.
+✔ Test "Disk usage is reported per model and drops to zero after removal" passed after 0.066 seconds.
+◇ Test "Search locations can change while the library runs" started.
+✔ Test "Downloads pinned revisions visibly, prepares once and releases its URL session" passed after 0.077 seconds.
+◇ Test "Interrupted downloads resume with HTTP ranges" started.
+✔ Test "A later prepare in the same process only checks file identity" passed after 0.081 seconds.
+◇ Test "A new launch trusts an unchanged receipt, starts no worker and verifies later" started.
+✔ Test "Every unrelated Whisper, Kokoro v1.0 and receipt file keeps its hash" passed after 0.087 seconds.
+◇ Test "Removal only deletes files listed in our receipt" started.
+✔ Test "Removal only deletes files listed in our receipt" passed after 0.023 seconds.
+◇ Test "Removal deletes owned partial downloads and leaves foreign files alone" started.
+✔ Test "A new launch trusts an unchanged receipt, starts no worker and verifies later" passed after 0.035 seconds.
+◇ Test "A damaged file with unchanged identity is reported by the background check" started.
+✔ Test "Crash between intent and final receipt recovers without help" passed after 0.120 seconds.
+◇ Test "Crash during compile publish or derived generation recovers without recompiling" started.
+✔ Test "Published sources are compiled once, published, recorded and reusable" passed after 0.122 seconds.
+◇ Test "Failed compilation keeps sources and retries from them" started.
+✔ Test "Removal deletes owned partial downloads and leaves foreign files alone" passed after 0.054 seconds.
+◇ Test "Default configuration points at the shared folder and caches" started.
+✔ Test "A damaged file with unchanged identity is reported by the background check" passed after 0.048 seconds.
+✔ Test "Default configuration points at the shared folder and caches" passed after 0.001 seconds.
+◇ Test "A changed file takes the full way again" started.
+◇ Test "A foreign file at a catalog path is never overwritten or removed" started.
+✔ Test "Interrupted downloads resume with HTTP ranges" passed after 0.089 seconds.
+◇ Test "Corrupt downloads are rejected and leave the working copy intact" started.
+✔ Test "A foreign file at a catalog path is never overwritten or removed" passed after 0.003 seconds.
+◇ Test "A malformed or path-escaping receipt never deletes anything" started.
+✔ Test "Failed compilation keeps sources and retries from them" passed after 0.062 seconds.
+◇ Test "Generated index files match FluidAudio's expected shape" started.
+✔ Test "Corrupt downloads are rejected and leave the working copy intact" passed after 0.027 seconds.
+◇ Test "Free space is checked before any network request" started.
+✔ Test "Free space is checked before any network request" passed after 0.001 seconds.
+◇ Test "Existing local and Hugging Face files are copied read-only" started.
+✔ Test "A malformed or path-escaping receipt never deletes anything" passed after 0.030 seconds.
+◇ Test "A receipt entry that names a directory is refused before deleting anything" started.
+✔ Test "A changed file takes the full way again" passed after 0.050 seconds.
+◇ Test "Another macOS build takes the full way again" started.
+✔ Test "A receipt entry that names a directory is refused before deleting anything" passed after 0.025 seconds.
+◇ Test "A symlinked model folder is refused without touching its target" started.
+✔ Test "A symlinked model folder is refused without touching its target" passed after 0.002 seconds.
+✔ Suite "Model library safety and removal" passed after 0.227 seconds.
+✔ Test "Existing local and Hugging Face files are copied read-only" passed after 0.031 seconds.
+◇ Test "Preparation reruns after a system update and is skipped otherwise" started.
+✔ Test "Preparation reruns after a system update and is skipped otherwise" passed after 0.022 seconds.
+◇ Test "One capability is ready while the other is still preparing" started.
+✔ Test "Another macOS build takes the full way again" passed after 0.038 seconds.
+◇ Test "An empty compiled bundle names the bundle and what is missing" started.
+✔ Test "Generated index files match FluidAudio's expected shape" passed after 0.074 seconds.
+◇ Test "A user folder's compiled bundle is never adopted" started.
+✔ Test "A user folder's compiled bundle is never adopted" passed after 0.022 seconds.
+◇ Test "A local compiled bundle whose weights differ from the pinned files is not adopted" started.
+✔ Test "One capability is ready while the other is still preparing" passed after 0.033 seconds.
+◇ Test "Concurrent prepare calls share one download and one preparation" started.
+✔ Test "An empty compiled bundle names the bundle and what is missing" passed after 0.039 seconds.
+✔ Suite "Model library verification" passed after 0.293 seconds.
+✔ Test "A local compiled bundle whose weights differ from the pinned files is not adopted" passed after 0.015 seconds.
+◇ Test "A system update recompiles from sources instead of adopting a local bundle" started.
+✔ Test "A system update recompiles from sources instead of adopting a local bundle" passed after 0.062 seconds.
+◇ Test "A system update recompiles only when loading fails" started.
+✔ Test "Crash during compile publish or derived generation recovers without recompiling" passed after 0.245 seconds.
+◇ Test "Symlinks below our root are refused before writing" started.
+✔ Test "Symlinks below our root are refused before writing" passed after 0.004 seconds.
+◇ Test "Catalog covers required Kokoro entries for macOS 15, 26 and 27 exactly" started.
+✔ Test "Catalog covers required Kokoro entries for macOS 15, 26 and 27 exactly" passed after 0.001 seconds.
+◇ Test "A major version change adds missing files and reports it" started.
+✔ Test "Concurrent prepare calls share one download and one preparation" passed after 0.128 seconds.
+◇ Test "Cancellation during download keeps partial bytes for resume" started.
+✔ Test "A system update recompiles only when loading fails" passed after 0.070 seconds.
+◇ Test "A converted voice pack on disk satisfies a missing published voice JSON" started.
+✔ Test "A converted voice pack on disk satisfies a missing published voice JSON" passed after 0.017 seconds.
+✔ Suite "Model library compilation and generation" passed after 0.448 seconds.
+✔ Test "Cancellation during download keeps partial bytes for resume" passed after 0.040 seconds.
+◇ Test "Failure halfway keeps installed files and retry skips them" started.
+✔ Test "Search locations can change while the library runs" passed after 2.023 seconds.
+✔ Suite "Model library settings support" passed after 2.090 seconds.
+✔ Test "Failure halfway keeps installed files and retry skips them" passed after 2.033 seconds.
+◇ Test "Cancelling a waiter stops only that waiter; the other still finishes" started.
+✔ Test "Cancelling a waiter stops only that waiter; the other still finishes" passed after 0.113 seconds.
+◇ Test "Cancelling the first waiter keeps the operation for the second" started.
+✔ Test "Cancelling the first waiter keeps the operation for the second" passed after 0.105 seconds.
+◇ Test "Cancelling the last waiter during preparation leaves a retryable failure" started.
+✔ Test "Cancelling the last waiter during preparation leaves a retryable failure" passed after 0.037 seconds.
+◇ Test "Removing during preparation is refused, then works in order" started.
+✔ Test "Removing during preparation is refused, then works in order" passed after 0.035 seconds.
+◇ Test "An already cancelled prepare does not start work" started.
+✔ Test "An already cancelled prepare does not start work" passed after 0.016 seconds.
+◇ Test "Preparation errors become actionable failed states" started.
+✔ Test "Preparation errors become actionable failed states" passed after 0.018 seconds.
+✔ Suite "Model library downloads and preparation" passed after 2.815 seconds.
+✔ Test "One thousand cancels at random moments all end" passed after 4.749 seconds.
+✔ Suite "Model download cancellation" passed after 4.766 seconds.
+✔ Test "A major version change adds missing files and reports it" passed after 9.811 seconds.
+◇ Test "Two library instances serialise through a capability lock" started.
+✔ Test "Two library instances serialise through a capability lock" passed after 0.171 seconds.
+◇ Test "Voice rows convert to exact bytes and match FluidAudio's loader" started.
+✔ Test "Voice rows convert to exact bytes and match FluidAudio's loader" passed after 0.160 seconds.
+◇ Test "Converted voice JSON is deleted after success and output matches fixed bytes" started.
+✔ Test "Converted voice JSON is deleted after success and output matches fixed bytes" passed after 0.150 seconds.
+◇ Test "HTTP 416 drops the partial and retries once from zero" started.
+✔ Test "HTTP 416 drops the partial and retries once from zero" passed after 0.065 seconds.
+◇ Test "Retry-After is honoured with a limit for 429 and 5xx" started.
+✔ Test "Retry-After is honoured with a limit for 429 and 5xx" passed after 0.061 seconds.
+◇ Test "Not found, disk full, no connection and unexpected page have different reasons" started.
+✔ Test "Not found, disk full, no connection and unexpected page have different reasons" passed after 0.032 seconds.
+◇ Test "Own staging leftovers are cleaned on prepare and remove while partials resume" started.
+✔ Test "Own staging leftovers are cleaned on prepare and remove while partials resume" passed after 0.067 seconds.
+◇ Test "Generated index files decode with FluidAudio's decoder" started.
+✔ Test "Generated index files decode with FluidAudio's decoder" passed after 0.045 seconds.
+✔ Suite "Model library review fixes" passed after 10.940 seconds.
+✔ Test run with 70 tests in 10 suites passed after 10.940 seconds.

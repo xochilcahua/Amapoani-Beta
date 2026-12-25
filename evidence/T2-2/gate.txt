@@ -1,0 +1,77 @@
+commit: 9edcfb42e5c537670f770c4e9d3e11e346e328bd
+load_average: { 12.11 9.92 7.42 }
+== swift package clean ==
+== swift build ==
+[346 / 362] ahampo-speech-product
+[349 / 364] FluidAudio
+[351 / 364] ahampo-speech-product
+[352 / 364] FluidAudio
+[354 / 364] FluidAudio
+[360 / 364] AmapoaniFeatures-product
+[360 / 364] ahampo-speech-product
+Build complete! (11.77 sec)
+== swift test ==
+◇ Test "Kokoro refuses German before loading" started.
+✔ Test "Paragraphs detect English and Spanish and short paragraphs inherit" passed after 0.008 seconds.
+✔ Test "German and other unsupported languages are refused" passed after 0.008 seconds.
+✔ Test "Sentences carry UTF-16 ranges in the original text" passed after 0.008 seconds.
+✔ Test "Kokoro refuses German before loading" passed after 0.001 seconds.
+◇ Test "Kokoro returns no chunks for empty, symbol-only and emoji-only text" started.
+✔ Test "Kokoro returns no chunks for empty, symbol-only and emoji-only text" passed after 0.001 seconds.
+◇ Test "Parakeet validates sample rate and short audio without loading" started.
+✔ Test "Parakeet validates sample rate and short audio without loading" passed after 0.001 seconds.
+➜ Test "Kokoro synthesizes timed audio with source ranges" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+➜ Test "Kokoro synthesizes Spanish and mixed-language paragraphs" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+➜ Test "Kokoro cancellation stops within one chunk" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+➜ Test "Kokoro streams a 100,000-character input lazily with valid ranges" skipped: "AMAPOANI_SPEECH_MODELS does not point to Kokoro assets"
+➜ Test "Parakeet transcribes 16 kHz audio with word times" skipped: "AMAPOANI_SPEECH_MODELS does not point to Parakeet assets"
+✔ Suite "Speech engines" passed after 0.010 seconds.
+✔ Test "SynthesisRequest carries one voice per language and validates each" passed after 0.010 seconds.
+✔ Test "A 100,000-character input plans without crashing or truncating" passed after 0.018 seconds.
+✔ Suite "Speech text planning" passed after 0.019 seconds.
+✔ Test "Fake synthesizer stops on cancellation within one chunk" passed after 0.142 seconds.
+✔ Test "Fake synthesizer records producer cancellation" passed after 0.142 seconds.
+✔ Suite "Speech contracts and fakes" passed after 0.142 seconds.
+✔ Suite "Speech follow-up" passed after 0.142 seconds.
+✔ Test run with 44 tests in 7 suites passed after 0.142 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Test desktopPlaceholderIsReady() started.
+✔ Test desktopPlaceholderIsReady() passed after 0.001 seconds.
+✔ Test run with 1 test in 0 suites passed after 0.001 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Test corePlaceholderIsReady() started.
+✔ Test corePlaceholderIsReady() passed after 0.001 seconds.
+✔ Test run with 1 test in 0 suites passed after 0.001 seconds.
+== swift test --filter SpeechWorkerTests ==
+◇ Test "chunks stream before the worker finishes the whole request" started.
+✔ Test "chunks stream before the worker finishes the whole request" passed after 0.352 seconds.
+✔ Suite "Speech engine pool" passed after 2.612 seconds.
+✔ Test "back-pressure bounds buffered audio and drops no chunks" passed after 2.650 seconds.
+◇ Test "cancel and stop work at once while audio is back-pressured" started.
+✔ Test "cancel and stop work at once while audio is back-pressured" passed after 1.398 seconds.
+◇ Test "loading worker exits within one second when its input closes" started.
+✔ Test "loading worker exits within one second when its input closes" passed after 0.211 seconds.
+◇ Test "loading worker exits within one second when its parent is killed" started.
+✔ Test "loading worker exits within one second when its parent is killed" passed after 0.062 seconds.
+◇ Test "sixty minutes of fake dictation streams in audio frames and measures memory" started.
+✔ Test "sixty minutes of fake dictation streams in audio frames and measures memory" passed after 0.439 seconds.
+◇ Test "blocking pipe I/O does not occupy cooperative threads" started.
+✔ Test "blocking pipe I/O does not occupy cooperative threads" passed after 1.992 seconds.
+◇ Test "resetFailure opens the circuit for the next user try" started.
+✔ Test "resetFailure opens the circuit for the next user try" passed after 0.082 seconds.
+◇ Test "normal-run timing limits stay at 500 ms while sanitizer timeouts scale" started.
+✔ Test "normal-run timing limits stay at 500 ms while sanitizer timeouts scale" passed after 0.001 seconds.
+✔ Suite "Review regression faults" passed after 8.833 seconds.
+✔ Test run with 67 tests in 7 suites passed after 8.834 seconds.
+== python3 -m unittest discover -s tests/scripts ==
+...............................................
+----------------------------------------------------------------------
+Ran 47 tests in 3.897s
+
+OK
+== python3 scripts/check-no-comments.py --changed main ==
+0 violations

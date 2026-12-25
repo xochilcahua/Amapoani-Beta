@@ -1,0 +1,19 @@
+| Fault | Failing test | Exit |
+| --- | --- | ---: |
+| Frame version check is skipped | Reader rejects bad versions, kinds, flags, truncation and oversize | 1 |
+| Truncated payload is accepted | Reader rejects bad versions, kinds, flags, truncation and oversize | 1 |
+| Cancelling during start-up still spawns the worker | cancelling during start-up prevents the spawn | 1 |
+| Crash circuit breaker never opens | three crashes in a minute report failed and stop restarting | 1 |
+| Crash window ignores the injected clock | crash window uses the injected clock | 1 |
+| A failed worker is never retried | a crashed worker is replaced and the next request succeeds | 1 |
+| Stopping waits past the 500 ms limit after SIGTERM | a hung worker is gone within 500 ms | 1 |
+| Writing to a dead worker can raise SIGPIPE | test process terminated by signal 13 | 1 |
+| Worker output descriptor is never closed | fifty worker cycles close descriptors and leave no zombies | 1 |
+| Synthesis stream buffers without a limit | back-pressure bounds buffered audio and drops no chunks | 1 |
+| Loading worker ignores closed input and dead parent | loading worker exits within one second when its input closes | 1 |
+| Dictation sends all audio in one oversized frame | sixty minutes of fake dictation streams in audio frames and measures memory | 1 |
+| Blocking pipe writes run on cooperative tasks | test run timed out while cooperative threads were blocked | 124 |
+| Normal-run timing limit is doubled | normal-run timing limits stay at 500 ms while sanitizer timeouts scale | 1 |
+| Engine synthesizer buffers without a limit | Fake synthesizer waits for its consumer without dropping audio | 1 |
+| Reset during loading leaves the worker loading | resetFailure recovers from pre-flight loading when called twice at once | 1 |
+| Circuit reset no longer clears the failure | resetFailure opens the circuit for the next user try | 1 |

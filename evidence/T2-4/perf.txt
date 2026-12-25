@@ -1,0 +1,18 @@
+commit 55a3f1c
+uptime  8:50  up 13 days,  6:45, 1 user, load averages: 8.77 8.01 6.22
+build release -O, passage 20000 characters, 300 consecutive word steps per trial, 9 trials
+trial median 0.015 ms p95 0.026 ms max 0.070 ms
+trial median 0.015 ms p95 0.025 ms max 0.036 ms
+trial median 0.015 ms p95 0.026 ms max 0.035 ms
+trial median 0.014 ms p95 0.025 ms max 0.035 ms
+trial median 0.015 ms p95 0.029 ms max 0.045 ms
+trial median 0.015 ms p95 0.030 ms max 0.055 ms
+trial median 0.014 ms p95 0.025 ms max 0.032 ms
+trial median 0.014 ms p95 0.025 ms max 0.034 ms
+trial median 0.014 ms p95 0.025 ms max 0.036 ms
+steps 2700
+median 0.015 ms
+p95 0.025 ms
+max 0.070 ms
+median of 9 trial medians 0.015 ms
+uptime  8:50  up 13 days,  6:45, 1 user, load averages: 8.77 8.01 6.22

@@ -1,0 +1,241 @@
+sandbox profile: (version 1)(allow default)(deny network*)
+models folder: /Users/owner/Amapoani_2_0/Amapoani-Beta-main/.worktrees/T1-3/work/bakeoff
+network probe inside sandbox: blocked
+Test Suite 'All tests' started at 2026-12-23 06:19:42.492.
+Test Suite 'All tests' passed at 2026-12-23 06:19:42.494.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite "Minimal asset sets" started.
+◇ Test "Base Kokoro assets are the default" started.
+✔ Test "Base Kokoro assets are the default" passed after 0.001 seconds.
+◇ Test "Manifests list only compiled models and loose files with sizes and hashes" started.
+✔ Test "Manifests list only compiled models and loose files with sizes and hashes" passed after 0.001 seconds.
+◇ Test "Engines load and run from folders holding only the manifest files" started.
+[06:19:42.521] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:19:52.377] [INFO] [FluidAudio.G2PModel] Loaded G2P vocab (55 graphemes, 50 phonemes)
+[06:19:53.574] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 1196 ms
+[06:19:53.590] [INFO] [FluidAudio.G2PModel] Loaded G2P CoreML models
+[06:19:54.244] [INFO] [FluidAudio.LexiconAssetCache] Loaded lexicon cache: 178546 entries
+[06:19:54.602] [INFO] [FluidAudio.LexiconDerivedCache] Wrote derived lexicon cache us_lexicon_cache.derived-6b36ba313202227d-5dec3abd57d6a2f2.bin (4139554 bytes)
+[06:19:55.073] [INFO] [FluidAudio.KokoroAneManager] Prewarmed v3 stages (ms): Albert_128=4 Albert_32=3 Albert_64=1 Alignment=53 Noise=136 PostAlbert=9 Prosody=16 Tail=9 Vocoder=169
+[06:19:55.073] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:19:55.185] [INFO] [FluidAudio.KokoroAneModelStore] Loaded voice pack 'em_alex'
+[06:19:55.196] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 10 ms
+[06:19:55.366] [INFO] [FluidAudio.KokoroAneModelStore] Loaded Spanish lexicon (51539 exceptions)
+[06:19:55.805] [INFO] [FluidAudio.KokoroAneManager] Prewarmed v3 stages (ms): Albert_128=4 Albert_32=2 Albert_64=1 Alignment=54 Noise=140 PostAlbert=7 Prosody=14 Tail=9 Vocoder=162
+[06:19:56.053] [INFO] [FluidAudio.AsrModels] Loaded vocabulary with 8192 tokens from /var/folders/fp/dw3t3ss97_v2g_sddtsrz7y00000gn/T/amapoani-minimal-assets-52118C67-1DFA-4235-BFF5-8026627D8634/parakeet/parakeet_vocab.json
+✔ Test "Engines load and run from folders holding only the manifest files" passed after 23.294 seconds.
+✔ Suite "Minimal asset sets" passed after 23.297 seconds.
+◇ Test speechPlaceholderIsReady() started.
+✔ Test speechPlaceholderIsReady() passed after 0.001 seconds.
+◇ Suite "Source text alignment" started.
+◇ Test "Expanded numbers map back to visible source characters" started.
+✔ Test "Expanded numbers map back to visible source characters" passed after 0.001 seconds.
+◇ Test "Times, ordinals and percent map to visible source text" started.
+✔ Test "Times, ordinals and percent map to visible source text" passed after 0.001 seconds.
+◇ Test "Spanish expansions map back to source characters" started.
+✔ Test "Spanish expansions map back to source characters" passed after 0.001 seconds.
+◇ Test "Ranges account for UTF-16 surrogate pairs and base offsets" started.
+✔ Test "Ranges account for UTF-16 surrogate pairs and base offsets" passed after 0.001 seconds.
+◇ Test "Identical text keeps a word-for-word mapping" started.
+✔ Test "Identical text keeps a word-for-word mapping" passed after 0.001 seconds.
+✔ Suite "Source text alignment" passed after 0.001 seconds.
+◇ Suite "Speech contracts and fakes" started.
+◇ Test "Contracts round-trip through Codable" started.
+✔ Test "Contracts round-trip through Codable" passed after 0.001 seconds.
+◇ Test "UTF16 ranges validate and slice" started.
+✔ Test "UTF16 ranges validate and slice" passed after 0.001 seconds.
+◇ Test "Fake synthesizer streams chunks with words" started.
+✔ Test "Fake synthesizer streams chunks with words" passed after 0.001 seconds.
+◇ Test "Fake synthesizer stops on cancellation within one chunk" started.
+✔ Test "Fake synthesizer stops on cancellation within one chunk" passed after 0.153 seconds.
+◇ Test "Fake synthesizer surfaces validation and preparation errors" started.
+✔ Test "Fake synthesizer surfaces validation and preparation errors" passed after 0.001 seconds.
+◇ Test "Fake transcriber validates sample rate and records requests" started.
+✔ Test "Fake transcriber validates sample rate and records requests" passed after 0.001 seconds.
+✔ Suite "Speech contracts and fakes" passed after 0.155 seconds.
+◇ Suite "Speech engines" started.
+◇ Test "Kokoro reports missing assets with file names" started.
+✔ Test "Kokoro reports missing assets with file names" passed after 0.004 seconds.
+◇ Test "Parakeet reports missing assets with file names" started.
+✔ Test "Parakeet reports missing assets with file names" passed after 0.001 seconds.
+◇ Test "Kokoro rejects unknown voices and unsupported languages before loading" started.
+✔ Test "Kokoro rejects unknown voices and unsupported languages before loading" passed after 0.001 seconds.
+◇ Test "Kokoro refuses German before loading" started.
+✔ Test "Kokoro refuses German before loading" passed after 0.001 seconds.
+◇ Test "Kokoro returns no chunks for empty, symbol-only and emoji-only text" started.
+✔ Test "Kokoro returns no chunks for empty, symbol-only and emoji-only text" passed after 0.001 seconds.
+◇ Test "Parakeet validates sample rate and short audio without loading" started.
+✔ Test "Parakeet validates sample rate and short audio without loading" passed after 0.001 seconds.
+◇ Test "Kokoro synthesizes timed audio with source ranges" started.
+[06:20:05.963] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:20:06.178] [INFO] [FluidAudio.G2PModel] Loaded G2P vocab (55 graphemes, 50 phonemes)
+[06:20:06.182] [INFO] [FluidAudio.G2PModel] Loaded G2P CoreML models
+[06:20:06.195] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 17 ms
+[06:20:06.445] [INFO] [FluidAudio.LexiconAssetCache] Loaded lexicon cache: 178546 entries (derived us_lexicon_cache.derived-6b36ba313202227d-5dec3abd57d6a2f2.bin)
+[06:20:07.132] [INFO] [FluidAudio.KokoroAneManager] Prewarmed v3 stages (ms): Albert_128=4 Albert_32=4 Albert_64=2 Alignment=55 Noise=164 PostAlbert=42 Prosody=88 Tail=13 Vocoder=268
+[06:20:07.132] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:20:07.241] [INFO] [FluidAudio.KokoroAneModelStore] Loaded voice pack 'em_alex'
+[06:20:07.252] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 10 ms
+[06:20:07.427] [INFO] [FluidAudio.KokoroAneModelStore] Loaded Spanish lexicon (51539 exceptions)
+[06:20:07.869] [INFO] [FluidAudio.KokoroAneManager] Prewarmed v3 stages (ms): Albert_128=2 Albert_32=1 Albert_64=1 Alignment=55 Noise=145 PostAlbert=7 Prosody=14 Tail=9 Vocoder=161
+✔ Test "Kokoro synthesizes timed audio with source ranges" passed after 2.240 seconds.
+◇ Test "Kokoro synthesizes Spanish and mixed-language paragraphs" started.
+[06:20:08.203] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:20:08.318] [INFO] [FluidAudio.G2PModel] Loaded G2P vocab (55 graphemes, 50 phonemes)
+[06:20:08.319] [INFO] [FluidAudio.G2PModel] Loaded G2P CoreML models
+[06:20:08.331] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 12 ms
+[06:20:08.561] [INFO] [FluidAudio.LexiconAssetCache] Loaded lexicon cache: 178546 entries (derived us_lexicon_cache.derived-6b36ba313202227d-5dec3abd57d6a2f2.bin)
+[06:20:09.021] [INFO] [FluidAudio.KokoroAneManager] Prewarmed v3 stages (ms): Albert_128=3 Albert_32=3 Albert_64=1 Alignment=54 Noise=148 PostAlbert=8 Prosody=16 Tail=9 Vocoder=171
+[06:20:09.021] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:20:09.130] [INFO] [FluidAudio.KokoroAneModelStore] Loaded voice pack 'em_alex'
+[06:20:09.141] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 10 ms
+[06:20:09.303] [INFO] [FluidAudio.KokoroAneModelStore] Loaded Spanish lexicon (51539 exceptions)
+[06:20:09.743] [INFO] [FluidAudio.KokoroAneManager] Prewarmed v3 stages (ms): Albert_128=5 Albert_32=3 Albert_64=2 Alignment=55 Noise=138 PostAlbert=8 Prosody=14 Tail=9 Vocoder=164
+✔ Test "Kokoro synthesizes Spanish and mixed-language paragraphs" passed after 2.207 seconds.
+◇ Test "Kokoro cancellation stops within one chunk" started.
+[06:20:10.411] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:20:10.538] [INFO] [FluidAudio.G2PModel] Loaded G2P vocab (55 graphemes, 50 phonemes)
+[06:20:10.539] [INFO] [FluidAudio.G2PModel] Loaded G2P CoreML models
+[06:20:10.552] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 14 ms
+[06:20:10.794] [INFO] [FluidAudio.LexiconAssetCache] Loaded lexicon cache: 178546 entries (derived us_lexicon_cache.derived-6b36ba313202227d-5dec3abd57d6a2f2.bin)
+[06:20:11.257] [INFO] [FluidAudio.KokoroAneManager] Prewarmed v3 stages (ms): Albert_128=3 Albert_32=1 Albert_64=2 Alignment=61 Noise=139 PostAlbert=9 Prosody=16 Tail=11 Vocoder=174
+[06:20:11.257] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:20:11.369] [INFO] [FluidAudio.KokoroAneModelStore] Loaded voice pack 'em_alex'
+[06:20:11.380] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 11 ms
+[06:20:11.551] [INFO] [FluidAudio.KokoroAneModelStore] Loaded Spanish lexicon (51539 exceptions)
+[06:20:12.002] [INFO] [FluidAudio.KokoroAneManager] Prewarmed v3 stages (ms): Albert_128=3 Albert_32=1 Albert_64=1 Alignment=56 Noise=138 PostAlbert=7 Prosody=13 Tail=10 Vocoder=173
+✔ Test "Kokoro cancellation stops within one chunk" passed after 1.893 seconds.
+◇ Test "Kokoro streams a 100,000-character input lazily with valid ranges" started.
+[06:20:12.304] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:20:12.431] [INFO] [FluidAudio.G2PModel] Loaded G2P vocab (55 graphemes, 50 phonemes)
+[06:20:12.432] [INFO] [FluidAudio.G2PModel] Loaded G2P CoreML models
+[06:20:12.444] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 13 ms
+[06:20:12.689] [INFO] [FluidAudio.LexiconAssetCache] Loaded lexicon cache: 178546 entries (derived us_lexicon_cache.derived-6b36ba313202227d-5dec3abd57d6a2f2.bin)
+[06:20:13.186] [INFO] [FluidAudio.KokoroAneManager] Prewarmed v3 stages (ms): Albert_128=3 Albert_32=2 Albert_64=2 Alignment=57 Noise=157 PostAlbert=9 Prosody=17 Tail=11 Vocoder=193
+[06:20:13.186] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:20:13.297] [INFO] [FluidAudio.KokoroAneModelStore] Loaded voice pack 'em_alex'
+[06:20:13.308] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 10 ms
+[06:20:13.484] [INFO] [FluidAudio.KokoroAneModelStore] Loaded Spanish lexicon (51539 exceptions)
+[06:20:13.931] [INFO] [FluidAudio.KokoroAneManager] Prewarmed v3 stages (ms): Albert_128=3 Albert_32=1 Albert_64=1 Alignment=56 Noise=141 PostAlbert=8 Prosody=14 Tail=10 Vocoder=165
+✔ Test "Kokoro streams a 100,000-character input lazily with valid ranges" passed after 1.775 seconds.
+◇ Test "Parakeet transcribes 16 kHz audio with word times" started.
+[06:20:14.085] [INFO] [FluidAudio.AsrModels] Loaded vocabulary with 8192 tokens from /Users/owner/Amapoani_2_0/Amapoani-Beta-main/.worktrees/T1-3/work/bakeoff/models/parakeet-ultra/parakeet_vocab.json
+✔ Test "Parakeet transcribes 16 kHz audio with word times" passed after 0.361 seconds.
+✔ Suite "Speech engines" passed after 8.487 seconds.
+◇ Suite "Speech follow-up" started.
+◇ Test "SynthesisRequest carries one voice per language and validates each" started.
+✔ Test "SynthesisRequest carries one voice per language and validates each" passed after 0.005 seconds.
+◇ Test "URLs and question marks stay in one sentence and one word" started.
+✔ Test "URLs and question marks stay in one sentence and one word" passed after 0.001 seconds.
+◇ Test "Every visible word of the input is covered by a range" started.
+✔ Test "Every visible word of the input is covered by a range" passed after 0.001 seconds.
+◇ Test "Kokoro uses the voice for each language" started.
+[06:20:14.449] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:20:14.573] [INFO] [FluidAudio.G2PModel] Loaded G2P vocab (55 graphemes, 50 phonemes)
+[06:20:14.574] [INFO] [FluidAudio.G2PModel] Loaded G2P CoreML models
+[06:20:14.586] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 13 ms
+[06:20:14.825] [INFO] [FluidAudio.LexiconAssetCache] Loaded lexicon cache: 178546 entries (derived us_lexicon_cache.derived-6b36ba313202227d-5dec3abd57d6a2f2.bin)
+[06:20:15.287] [INFO] [FluidAudio.KokoroAneManager] Prewarmed v3 stages (ms): Albert_128=3 Albert_32=1 Albert_64=2 Alignment=55 Noise=142 PostAlbert=8 Prosody=16 Tail=10 Vocoder=179
+[06:20:15.287] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:20:15.397] [INFO] [FluidAudio.KokoroAneModelStore] Loaded voice pack 'em_alex'
+[06:20:15.408] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 10 ms
+[06:20:15.577] [INFO] [FluidAudio.KokoroAneModelStore] Loaded Spanish lexicon (51539 exceptions)
+[06:20:16.016] [INFO] [FluidAudio.KokoroAneManager] Prewarmed v3 stages (ms): Albert_128=2 Albert_32=1 Albert_64=1 Alignment=56 Noise=137 PostAlbert=7 Prosody=14 Tail=9 Vocoder=165
+✔ Test "Kokoro uses the voice for each language" passed after 2.438 seconds.
+◇ Test "Stream failures become SpeechError and cancellation stays CancellationError" started.
+[06:20:16.888] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:20:17.002] [INFO] [FluidAudio.G2PModel] Loaded G2P vocab (55 graphemes, 50 phonemes)
+[06:20:17.003] [INFO] [FluidAudio.G2PModel] Loaded G2P CoreML models
+[06:20:17.013] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 11 ms
+[06:20:17.242] [INFO] [FluidAudio.LexiconAssetCache] Loaded lexicon cache: 178546 entries (derived us_lexicon_cache.derived-6b36ba313202227d-5dec3abd57d6a2f2.bin)
+[06:20:17.691] [INFO] [FluidAudio.KokoroAneManager] Prewarmed v3 stages (ms): Albert_128=5 Albert_32=2 Albert_64=1 Alignment=53 Noise=134 PostAlbert=8 Prosody=15 Tail=9 Vocoder=176
+[06:20:17.691] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:20:17.795] [INFO] [FluidAudio.KokoroAneModelStore] Loaded voice pack 'em_alex'
+[06:20:17.804] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 9 ms
+[06:20:17.960] [INFO] [FluidAudio.KokoroAneModelStore] Loaded Spanish lexicon (51539 exceptions)
+[06:20:18.384] [INFO] [FluidAudio.KokoroAneManager] Prewarmed v3 stages (ms): Albert_128=4 Albert_32=2 Albert_64=2 Alignment=54 Noise=129 PostAlbert=7 Prosody=13 Tail=8 Vocoder=162
+[06:20:18.448] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:20:18.554] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 9 ms
+[06:20:18.779] [INFO] [FluidAudio.LexiconAssetCache] Loaded lexicon cache: 178546 entries (derived us_lexicon_cache.derived-6b36ba313202227d-5dec3abd57d6a2f2.bin)
+[06:20:19.207] [INFO] [FluidAudio.KokoroAneManager] Prewarmed v3 stages (ms): Albert_128=4 Albert_32=2 Albert_64=1 Alignment=53 Noise=139 PostAlbert=7 Prosody=13 Tail=8 Vocoder=158
+[06:20:19.208] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:20:19.308] [INFO] [FluidAudio.KokoroAneModelStore] Loaded voice pack 'em_alex'
+[06:20:19.317] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 9 ms
+[06:20:19.472] [INFO] [FluidAudio.KokoroAneModelStore] Loaded Spanish lexicon (51539 exceptions)
+[06:20:19.898] [INFO] [FluidAudio.KokoroAneManager] Prewarmed v3 stages (ms): Albert_128=4 Albert_32=2 Albert_64=1 Alignment=53 Noise=132 PostAlbert=7 Prosody=13 Tail=8 Vocoder=160
+✔ Test "Stream failures become SpeechError and cancellation stays CancellationError" passed after 3.125 seconds.
+◇ Test "Cancelling prepare leaves a usable engine" started.
+[06:20:20.014] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:20:20.126] [INFO] [FluidAudio.G2PModel] Loaded G2P vocab (55 graphemes, 50 phonemes)
+[06:20:20.127] [INFO] [FluidAudio.G2PModel] Loaded G2P CoreML models
+[06:20:20.137] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 11 ms
+[06:20:20.355] [INFO] [FluidAudio.LexiconAssetCache] Loaded lexicon cache: 178546 entries (derived us_lexicon_cache.derived-6b36ba313202227d-5dec3abd57d6a2f2.bin)
+[06:20:20.377] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:20:20.487] [INFO] [FluidAudio.G2PModel] Loaded G2P vocab (55 graphemes, 50 phonemes)
+[06:20:20.488] [INFO] [FluidAudio.G2PModel] Loaded G2P CoreML models
+[06:20:20.498] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 11 ms
+[06:20:20.717] [INFO] [FluidAudio.LexiconAssetCache] Loaded lexicon cache: 178546 entries (derived us_lexicon_cache.derived-6b36ba313202227d-5dec3abd57d6a2f2.bin)
+[06:20:21.150] [INFO] [FluidAudio.KokoroAneManager] Prewarmed v3 stages (ms): Albert_128=3 Albert_32=2 Albert_64=2 Alignment=54 Noise=132 PostAlbert=8 Prosody=15 Tail=8 Vocoder=167
+[06:20:21.150] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:20:21.251] [INFO] [FluidAudio.KokoroAneModelStore] Loaded voice pack 'em_alex'
+[06:20:21.260] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 9 ms
+[06:20:21.423] [INFO] [FluidAudio.KokoroAneModelStore] Loaded Spanish lexicon (51539 exceptions)
+[06:20:21.854] [INFO] [FluidAudio.KokoroAneManager] Prewarmed v3 stages (ms): Albert_128=2 Albert_32=1 Albert_64=1 Alignment=55 Noise=134 PostAlbert=8 Prosody=14 Tail=9 Vocoder=160
+✔ Test "Cancelling prepare leaves a usable engine" passed after 1.932 seconds.
+◇ Test "The producer itself stops after cancellation" started.
+[06:20:21.946] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:20:22.059] [INFO] [FluidAudio.G2PModel] Loaded G2P vocab (55 graphemes, 50 phonemes)
+[06:20:22.060] [INFO] [FluidAudio.G2PModel] Loaded G2P CoreML models
+[06:20:22.070] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 11 ms
+[06:20:22.311] [INFO] [FluidAudio.LexiconAssetCache] Loaded lexicon cache: 178546 entries (derived us_lexicon_cache.derived-6b36ba313202227d-5dec3abd57d6a2f2.bin)
+[06:20:22.761] [INFO] [FluidAudio.KokoroAneManager] Prewarmed v3 stages (ms): Albert_128=2 Albert_32=1 Albert_64=1 Alignment=55 Noise=142 PostAlbert=9 Prosody=16 Tail=9 Vocoder=169
+[06:20:22.761] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:20:22.867] [INFO] [FluidAudio.KokoroAneModelStore] Loaded voice pack 'em_alex'
+[06:20:22.877] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 9 ms
+[06:20:23.044] [INFO] [FluidAudio.KokoroAneModelStore] Loaded Spanish lexicon (51539 exceptions)
+[06:20:23.487] [INFO] [FluidAudio.KokoroAneManager] Prewarmed v3 stages (ms): Albert_128=2 Albert_32=3 Albert_64=1 Alignment=55 Noise=140 PostAlbert=7 Prosody=14 Tail=10 Vocoder=166
+✔ Test "The producer itself stops after cancellation" passed after 1.700 seconds.
+◇ Test "Fake synthesizer records producer cancellation" started.
+✔ Test "Fake synthesizer records producer cancellation" passed after 0.148 seconds.
+✔ Suite "Speech follow-up" passed after 9.353 seconds.
+◇ Suite "Speech network isolation" started.
+◇ Test "Kokoro missing assets fail with missingAssets and no network" started.
+✔ Test "Kokoro missing assets fail with missingAssets and no network" passed after 0.002 seconds.
+◇ Test "Parakeet missing assets fail with missingAssets and no network" started.
+✔ Test "Parakeet missing assets fail with missingAssets and no network" passed after 0.001 seconds.
+◇ Test "Kokoro with present assets makes no network request" started.
+[06:20:23.799] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:20:23.921] [INFO] [FluidAudio.G2PModel] Loaded G2P vocab (55 graphemes, 50 phonemes)
+[06:20:23.922] [INFO] [FluidAudio.G2PModel] Loaded G2P CoreML models
+[06:20:23.933] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 11 ms
+[06:20:24.173] [INFO] [FluidAudio.LexiconAssetCache] Loaded lexicon cache: 178546 entries (derived us_lexicon_cache.derived-6b36ba313202227d-5dec3abd57d6a2f2.bin)
+[06:20:24.620] [INFO] [FluidAudio.KokoroAneManager] Prewarmed v3 stages (ms): Albert_128=5 Albert_32=1 Albert_64=2 Alignment=54 Noise=136 PostAlbert=8 Prosody=16 Tail=9 Vocoder=171
+[06:20:24.620] [INFO] [FluidAudio.KokoroAneModelStore] Vocoder precision automatic: float16 (KokoroVocoder.mlmodelc) below 640 acoustic frames, float32 (KokoroVocoder_v2.mlmodelc) from there on, per pass: the Vocoder's cpuAndNeuralEngine route runs the flexible fp16 graph on the Core ML CPU path, which corrupts the opening of long passes (#1135)
+[06:20:24.725] [INFO] [FluidAudio.KokoroAneModelStore] Loaded voice pack 'em_alex'
+[06:20:24.735] [INFO] [FluidAudio.KokoroAneModelStore] Loaded the v3 base Albert in 9 ms
+[06:20:24.902] [INFO] [FluidAudio.KokoroAneModelStore] Loaded Spanish lexicon (51539 exceptions)
+[06:20:25.337] [INFO] [FluidAudio.KokoroAneManager] Prewarmed v3 stages (ms): Albert_128=2 Albert_32=1 Albert_64=1 Alignment=54 Noise=141 PostAlbert=7 Prosody=14 Tail=9 Vocoder=159
+✔ Test "Kokoro with present assets makes no network request" passed after 1.812 seconds.
+◇ Test "Parakeet with present assets makes no network request" started.
+[06:20:25.615] [INFO] [FluidAudio.AsrModels] Loaded vocabulary with 8192 tokens from /Users/owner/Amapoani_2_0/Amapoani-Beta-main/.worktrees/T1-3/work/bakeoff/models/parakeet-ultra/parakeet_vocab.json
+✔ Test "Parakeet with present assets makes no network request" passed after 0.178 seconds.
+✔ Suite "Speech network isolation" passed after 1.995 seconds.
+◇ Suite "Speech text planning" started.
+◇ Test "Paragraphs detect English and Spanish and short paragraphs inherit" started.
+✔ Test "Paragraphs detect English and Spanish and short paragraphs inherit" passed after 0.002 seconds.
+◇ Test "German and other unsupported languages are refused" started.
+✔ Test "German and other unsupported languages are refused" passed after 0.002 seconds.
+◇ Test "Empty, symbol-only and emoji-only text yields no paragraphs" started.
+✔ Test "Empty, symbol-only and emoji-only text yields no paragraphs" passed after 0.001 seconds.
+◇ Test "Forced language overrides detection" started.
+✔ Test "Forced language overrides detection" passed after 0.001 seconds.
+◇ Test "Sentences carry UTF-16 ranges in the original text" started.
+✔ Test "Sentences carry UTF-16 ranges in the original text" passed after 0.002 seconds.
+◇ Test "A 100,000-character input plans without crashing or truncating" started.
+✔ Test "A 100,000-character input plans without crashing or truncating" passed after 0.013 seconds.
+✔ Suite "Speech text planning" passed after 0.021 seconds.
+✔ Test run with 44 tests in 7 suites passed after 43.313 seconds.
+AmapoaniSpeechTests passed under sandbox with network denied
